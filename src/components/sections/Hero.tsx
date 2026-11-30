@@ -114,7 +114,7 @@ const Hero = () => {
             Agents
           </h1>
           <p className="text-[13.5px] text-foreground/95 leading-relaxed font-sans max-w-[320px]">
-            Engineering autonomous AI agents, WebRTC voice assistants, and full-stack SaaS platforms built to scale business operations.
+            Engineering autonomous multi-agent systems, deterministic RAG pipelines, and full-stack SaaS platforms built to scale business operations.
           </p>
         </div>
 
@@ -196,7 +196,7 @@ const Hero = () => {
             <span className="text-secondary font-black">&amp; Autonomous Systems</span>
           </h1>
           <p className="text-[13.5px] text-foreground/90 leading-relaxed font-sans max-w-xs mx-auto">
-            Engineering autonomous AI agents, WebRTC voice assistants, and full-stack SaaS platforms built to scale business operations.
+            Engineering autonomous multi-agent systems, deterministic RAG pipelines, and full-stack SaaS platforms built to scale business operations.
           </p>
         </div>
         <div className="flex gap-4 items-center">

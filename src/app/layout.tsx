@@ -21,6 +21,9 @@ const cormorantGaramond = Cormorant_Garamond({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://yusrasaleem.dev"),
+  alternates: {
+    canonical: "/",
+  },
   title: {
     default: "Yusra Saleem | AI Systems Architect & Full-Stack Engineer",
     template: "%s | Yusra Saleem",
@@ -68,6 +71,45 @@ export const metadata: Metadata = {
   },
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yusrasaleem.dev/#person",
+      "name": "Yusra Saleem",
+      "jobTitle": "Full-Stack & AI Systems Engineer",
+      "url": "https://yusrasaleem.dev",
+      "image": "https://yusrasaleem.dev/yusra_profile1.png",
+      "sameAs": [
+        "https://github.com/Yusra-Saleem",
+        "https://linkedin.com/in/yusra-saleem-dev",
+        "https://x.com/yusrasaleem_dev",
+        "https://instagram.com/yusrasaleem.dev"
+      ],
+      "knowsAbout": [
+        "Autonomous AI Agents",
+        "OpenAI Agents SDK",
+        "Model Context Protocol (MCP)",
+        "Next.js 15",
+        "Python FastAPI",
+        "PostgreSQL",
+        "Qdrant Vector DB",
+        "Deterministic RAG",
+        "Full-Stack SaaS Architecture"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yusrasaleem.dev/#website",
+      "url": "https://yusrasaleem.dev",
+      "name": "Yusra Saleem — Autonomous AI & Systems Architect Portfolio Console",
+      "description": "High-performance portfolio console showcasing full-stack SaaS architectures, multi-agent frameworks, and verified technical capabilities.",
+      "publisher": { "@id": "https://yusrasaleem.dev/#person" }
+    }
+  ]
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -79,6 +121,10 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} ${cormorantGaramond.variable} dark`}
     >
       <body suppressHydrationWarning className="min-h-screen bg-background text-foreground selection:bg-accent selection:text-background antialiased relative">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         {children}
       </body>
     </html>
