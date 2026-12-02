@@ -16,29 +16,29 @@ const PROBLEM_SOLUTIONS: ProblemSolution[] = [
     id: "manual-tasks",
     title: "Repetitive Copy-Pasting & Manual Tasks",
     target: "For Operations, Sales & Admin Teams",
-    problem: "Your team wastes 15 to 20 hours every week manually copying leads, updating spreadsheets, and re-entering data between tools, causing frequent costly human errors and slow turnaround.",
-    solution: "I engineer 24/7 background AI agents that automatically extract, validate, and synchronize records across all your tools in real time, completely eliminating routine manual work."
+    problem: "Teams lose hours every week copying leads, updating spreadsheets, and moving information between tools by hand, which often creates mistakes and delays.",
+    solution: "I build background Python and n8n workflows that read incoming data, validate fields, and update your tools automatically without manual data entry."
   },
   {
     id: "ai-crashing",
-    title: "AI Demos Crashing in Production",
-    target: "For SaaS Founders & Technical Leads",
-    problem: "Raw LLM prompts fail on edge cases, hallucinate unpredictably, and return malformed JSON that breaks live production databases and crashes user sessions.",
-    solution: "I build production-grade AI systems with strict Pydantic V2 schemas, deterministic fallback routes, and automated self-healing guardrails ensuring 99.9% uptime and zero hallucinations."
+    title: "Unreliable AI Scripts Failing on Real Data",
+    target: "For Founders & Technical Teams",
+    problem: "Basic LLM prompts often return broken formatting or unexpected text when real users test them, causing errors in databases and frontend pages.",
+    solution: "I use Pydantic schemas, OpenAI Agents SDK guardrails, and clear fallback checks so AI outputs stay structured and safe for your database."
   },
   {
     id: "tools-sync",
-    title: "Tools Not Syncing (Payments, CRM, DBs)",
-    target: "For Multi-Platform & E-Commerce Businesses",
-    problem: "Customer signups and payment transactions require tedious manual copying into CRMs, databases, and marketing platforms, leaving data trapped in isolated silos.",
-    solution: "I build real-time webhook microservices that instantly process events and synchronize payments, user records, and databases in under 200ms across all your platforms."
+    title: "Tools Not Syncing (Payments, CMS & Databases)",
+    target: "For E-Commerce & Web Businesses",
+    problem: "Customer orders, product updates, and form submissions stay stuck in separate platforms when your website, CMS, and database are not connected.",
+    solution: "I connect Next.js, Sanity CMS, Stripe webhooks, and PostgreSQL with clean backend APIs so orders, content, and user records stay in sync."
   },
   {
     id: "after-hours-leads",
-    title: "Losing Inbound Leads After-Hours",
-    target: "For Agencies, Consultancies & Service Businesses",
-    problem: "High-intent prospective clients reaching out outside business hours wait 8 to 12 hours for an email reply, resulting in cold leads and lost revenue to faster competitors.",
-    solution: "I deploy a 24/7 conversational AI concierge trained on your documentation that instantly answers technical questions, qualifies inbound leads, and books meetings automatically."
+    title: "Slow Manual Search Through Docs & Inquiries",
+    target: "For Product & Documentation Teams",
+    problem: "Visitors and team members struggle to find answers inside large PDFs, guides, and multi-page documentation when everything requires manual searching.",
+    solution: "I build Qdrant vector search and FastAPI chat assistants that index your documents and return direct answers with matching source references."
   }
 ];
 

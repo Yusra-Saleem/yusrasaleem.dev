@@ -18,20 +18,20 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   title: {
-    default: "Yusra Saleem | AI Systems Architect & Full-Stack Engineer",
+    default: "Yusra Saleem | Full-Stack & AI Systems Developer",
     template: "%s | Yusra Saleem",
   },
-  description: "Yusra Saleem builds autonomous agent swarms, autonomous multi-agent workflow systems, and scalable production SaaS platforms.",
+  description: "Yusra Saleem builds practical AI agent workflows, document RAG search systems, and full-stack web applications with Next.js, FastAPI, and PostgreSQL.",
   keywords: [
     "Yusra Saleem",
-    "AI Systems Architect",
-    "Autonomous Agents",
+    "AI Systems Developer",
     "OpenAI Agents SDK",
-    "Multi-Agent Swarms",
-    "Full-Stack Engineer",
+    "Model Context Protocol",
+    "Full-Stack Developer",
     "Next.js 15",
     "FastAPI",
-    "SaaS Engineer"
+    "PostgreSQL",
+    "Qdrant Vector DB"
   ],
   authors: [{ name: "Yusra Saleem", url: "https://yusrasaleem.dev" }],
   creator: "Yusra Saleem",
@@ -39,22 +39,22 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://yusrasaleem.dev",
-    title: "Yusra Saleem | AI Systems Architect & Full-Stack Engineer",
-    description: "Systems engineer specializing in autonomous agent swarms, deterministic RAG pipelines, and scalable production SaaS.",
-    siteName: "Yusra Saleem Console",
+    title: "Yusra Saleem | Full-Stack & AI Systems Developer",
+    description: "Building practical AI agent workflows, document search systems, and full-stack Next.js and FastAPI applications.",
+    siteName: "Yusra Saleem Portfolio",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Yusra Saleem - AI Systems Architect & Full-Stack Engineer",
+        alt: "Yusra Saleem Portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yusra Saleem | AI Systems Architect & Full-Stack Engineer",
-    description: "Autonomous Agent Swarms, Deterministic RAG, and Production SaaS Platforms.",
+    title: "Yusra Saleem | Full-Stack & AI Systems Developer",
+    description: "AI agent workflows, document RAG systems, and full-stack Next.js & FastAPI applications.",
     creator: "@yusrasaleem_dev",
     images: ["/og-image.png"],
   },
@@ -81,23 +81,26 @@ const jsonLd = {
         "https://instagram.com/yusrasaleem.dev"
       ],
       "knowsAbout": [
-        "Autonomous AI Agents",
         "OpenAI Agents SDK",
         "Model Context Protocol (MCP)",
         "Next.js 15",
+        "React 19",
+        "TypeScript",
         "Python FastAPI",
         "PostgreSQL",
+        "Neon Postgres",
         "Qdrant Vector DB",
-        "Deterministic RAG",
-        "Full-Stack SaaS Architecture"
+        "Sanity CMS",
+        "Docusaurus",
+        "Docker"
       ]
     },
     {
       "@type": "WebSite",
       "@id": "https://yusrasaleem.dev/#website",
       "url": "https://yusrasaleem.dev",
-      "name": "Yusra Saleem — Autonomous AI & Systems Architect Portfolio Console",
-      "description": "High-performance portfolio console showcasing full-stack SaaS architectures, multi-agent frameworks, and verified technical capabilities.",
+      "name": "Yusra Saleem | Full-Stack & AI Systems Portfolio",
+      "description": "Portfolio showcasing full-stack Next.js web applications, AI agent workflows, and FastAPI RAG projects.",
       "publisher": { "@id": "https://yusrasaleem.dev/#person" }
     }
   ]

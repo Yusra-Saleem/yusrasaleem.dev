@@ -20,14 +20,14 @@ export default function CuteRobot() {
       onClick={handleClick}
     >
       {/* ──────────────────────────────────────────────────────────────────── */}
-      {/* SPEECH BUBBLE: "Hi there! 👋" BESIDE THE WAVING HAND                 */}
+      {/* SPEECH BUBBLE BESIDE THE WAVING HAND                               */}
       {/* ──────────────────────────────────────────────────────────────────── */}
       <div 
         className="absolute top-8 sm:top-10 -left-24 sm:-left-28 z-40"
       >
         <div className="relative px-3 py-1.5 bg-[#051513] border border-[#7FAEA6]/50 rounded-full shadow-lg flex items-center gap-1.5">
           <span className="text-xs font-sans font-bold text-[#E5EBEA] tracking-wide whitespace-nowrap">
-            Hi there! 👋
+            Hi there!
           </span>
 
           {/* Tail pointing right towards the waving hand */}

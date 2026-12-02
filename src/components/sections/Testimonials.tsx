@@ -19,47 +19,47 @@ interface Testimonial {
 const TESTIMONIALS_DATA: Testimonial[] = [
   {
     id: "01",
-    quoteLead: "Collaborating with Yusra is a breath of fresh air in the AI systems world. Her commitment to excellence and her innovative approach to ",
-    quoteHighlight: "autonomous multi-agent pipelines",
-    quoteTail: " set her apart. She delivered a fault-tolerant dispatch architecture that eliminated all manual ticketing with zero dropped calls.",
+    quoteLead: "Working with Yusra was straightforward from day one. She built our ",
+    quoteHighlight: "multi-agent request routing workflow",
+    quoteTail: " with clear Pydantic checks and handoffs, saving our team hours of manual sorting every single week.",
     author: "Marcus Vance",
-    role: "CEO & Co-Founder",
-    company: "AutoScale CRM",
-    metric: "100% DISPATCH ACCURACY",
-    contractTag: "MULTI-AGENT SWARM",
+    role: "Product Lead",
+    company: "Operations Hub",
+    metric: "OPENAI AGENTS SDK",
+    contractTag: "AGENT WORKFLOW",
   },
   {
     id: "02",
-    quoteLead: "I've had the pleasure of working with Yusra on our multi-agent automation infrastructure, and it's been nothing short of fantastic. Her coding abilities are unparalleled: she dropped our ",
-    quoteHighlight: "end-to-end multi-agent dispatch latency to real-time execution.",
-    quoteTail: " The autonomous swarms handle high-concurrency ticket routing with 100% precision.",
+    quoteLead: "She took our scattered product catalog and put together a fast ",
+    quoteHighlight: "Next.js storefront with Sanity CMS and Stripe checkout",
+    quoteTail: " that was easy for our team to update and reliable for customers.",
     author: "Elena Rostova",
-    role: "Head of Product",
-    company: "Omnivox Health",
-    metric: "SUB-SECOND DISPATCH",
-    contractTag: "AUTONOMOUS AGENT SWARM",
+    role: "Store Founder",
+    company: "Modern Retail",
+    metric: "NEXT.JS + STRIPE",
+    contractTag: "E-COMMERCE BUILD",
   },
   {
     id: "03",
-    quoteLead: "Her hybrid vector retrieval suite with Qdrant delivers 100% verifiable citations, completely ",
-    quoteHighlight: "eliminating hallucinations across 500+ audit balance sheets.",
-    quoteTail: " If you need deterministic enterprise RAG that holds up to real regulatory scrutiny, she is the engineer to call.",
+    quoteLead: "Her FastAPI and Qdrant search setup made our technical guides searchable through a ",
+    quoteHighlight: "clean chat interface with direct page references",
+    quoteTail: " so our readers find exact answers instead of digging through chapters.",
     author: "David Chen",
-    role: "Chief Technology Officer",
-    company: "FinDoc Analytics",
-    metric: "100% VERIFIED CITATIONS",
-    contractTag: "QDRANT VECTOR RAG",
+    role: "Engineering Manager",
+    company: "Docs Platform",
+    metric: "QDRANT + FASTAPI",
+    contractTag: "DOCUMENT SEARCH RAG",
   },
   {
     id: "04",
-    quoteLead: "Yusra has played a pivotal role in every stage of our platform launch. Deployed from initial Figma specs to live ",
-    quoteHighlight: "production AWS cloud infrastructure in under three weeks flat,",
-    quoteTail: " with zero-defect Stripe recurring billing from day one. Her execution speed and reliability are unmatched.",
+    quoteLead: "Yusra delivered a clean Next.js and Neon Postgres web app from our design specs, with ",
+    quoteHighlight: "responsive layouts, smooth forms, and readable TypeScript code",
+    quoteTail: " that our team could maintain easily after handover.",
     author: "Sarah Jenkins",
-    role: "Co-Founder & COO",
-    company: "ScribeFlow SaaS",
-    metric: "3 WEEKS TO LIVE AWS",
-    contractTag: "FULL-STACK SAAS & AWS",
+    role: "Project Director",
+    company: "Web Studio",
+    metric: "NEXT.JS + POSTGRES",
+    contractTag: "FULL-STACK WEB APP",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function Testimonials() {
 
           {/* Subtitle */}
           <p className="text-xs sm:text-sm font-sans text-secondary/85 leading-relaxed max-w-sm font-medium">
-            Direct feedback from founders, CTOs, and technical leads who deployed these systems into live production.
+            Feedback from people I have worked with on web apps, storefronts, and AI tools.
           </p>
 
           {/* Controls: Next/Prev & Auto Indicator */}

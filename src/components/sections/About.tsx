@@ -110,13 +110,13 @@ const About = () => {
           {/* Design Philosophy Quote */}
           <div className="relative pl-4 border-l-2 border-accent/40 py-1">
             <p className="text-sm italic font-sans text-foreground/90 leading-relaxed">
-              &ldquo;I bridge the gap between transactional SaaS stability and adaptive AI reasoning to build systems that scale without breaking.&rdquo;
+              &ldquo;Good software should feel simple for the user while handling complex workflows reliably behind the scenes.&rdquo;
             </p>
           </div>
 
           {/* Biography */}
           <p className="text-[13.5px] text-foreground/90 leading-relaxed font-sans font-normal">
-            I build software that automates business operations and solves real problems. My focus is engineering <span className="text-accent font-semibold">scalable SaaS platforms</span>, clean web applications, and <span className="text-secondary font-bold">autonomous AI agents</span> using the OpenAI Agents SDK. Instead of fragile prototypes or simple API wrappers, I write clean code and self-correcting workflows designed to handle exceptions and run on autopilot. If you want to replace manual tasks with <span className="text-foreground font-semibold">stable systems that scale</span>, I build the solution.
+            I build software that automates repetitive business tasks and solves everyday operational problems. My focus is <span className="text-accent font-semibold">full-stack web applications</span> in Next.js, TypeScript, and PostgreSQL, alongside <span className="text-secondary font-bold">practical AI agents</span> built with Python, FastAPI, and the OpenAI Agents SDK. Instead of fragile demos, I write clean code with proper validation and clear workflows that teams can depend on.
           </p>
 
           {/* ── Stat Chips: Experience + Availability ── */}
@@ -177,7 +177,7 @@ const About = () => {
               Autonomous Workflows
             </h3>
             <p className="text-xs text-foreground/90 leading-relaxed font-normal">
-              Explore how static SaaS infrastructure, self-healing AI loops, and coordinated multi-agent teams process operations and manage exceptions on autopilot.
+              Switch between modes to see how full-stack web apps, validated AI fallback loops, and coordinated agent workflows handle tasks step by step.
             </p>
           </div>
 
@@ -211,7 +211,7 @@ const About = () => {
                   transition={{ type: "spring", stiffness: 380, damping: 30 }}
                 />
               )}
-              Self-Healing AI
+              Validated AI
             </button>
             <button
               onClick={() => setActiveMode("multiagent")}
@@ -769,7 +769,7 @@ const About = () => {
                     </span>
                   </div>
                   <p className="text-[13px] text-foreground/80 leading-[1.7] font-light pr-8">
-                    <span className="text-foreground font-semibold border-b border-accent/25 pb-[1px]">Symmetric service integration</span> powering secure enterprise-grade systems. Next.js forms the user interface, FastAPI coordinates core business logic, and PostgreSQL handles transactions.
+                    <span className="text-foreground font-semibold border-b border-accent/25 pb-[1px]">Clean full-stack architecture</span> linking frontend, backend, and database layers. Next.js renders the interface, FastAPI handles API routes and validation, and PostgreSQL stores transactions safely.
                   </p>
                 </motion.div>
               )}
@@ -797,7 +797,7 @@ const About = () => {
                     </span>
                   </div>
                   <p className="text-[13px] text-foreground/80 leading-[1.7] font-light pr-8">
-                    <span className="text-accent font-semibold border-b border-accent/25 pb-[1px]">Intelligent exception interceptors</span> that shield applications from raw data and API shifts. By automatically routing stack traces to self-reflection agents, systems <span className="text-foreground font-semibold border-b border-accent/25 pb-[1px]">self-correct and recover</span> without operational downtime.
+                    <span className="text-accent font-semibold border-b border-accent/25 pb-[1px]">Structured error handling</span> keeps AI workflows from failing on unexpected inputs. When a step returns bad data, validation checks catch it and trigger a retry loop so <span className="text-foreground font-semibold border-b border-accent/25 pb-[1px]">tasks finish cleanly</span> without breaking the app.
                   </p>
                 </motion.div>
               )}
@@ -825,7 +825,7 @@ const About = () => {
                     </span>
                   </div>
                   <p className="text-[13px] text-foreground/80 leading-[1.7] font-light pr-8">
-                    <span className="text-[#52D3A2] font-semibold border-b border-[#52D3A2]/25 pb-[1px]">Parallel multi-agent networks</span> directed by a coordinator supervisor. Specialized agents run research, generation, and validation queries concurrently to <span className="text-foreground font-semibold border-b border-white/20 pb-[1px]">cross-verify and deliver</span> production-grade results.
+                    <span className="text-[#52D3A2] font-semibold border-b border-[#52D3A2]/25 pb-[1px]">Multi-agent handoffs</span> managed by a triage agent. Separate agents focus on lookup, drafting, and final checks using OpenAI Agents SDK to <span className="text-foreground font-semibold border-b border-white/20 pb-[1px]">verify outputs before delivery</span>.
                   </p>
                 </motion.div>
               )}

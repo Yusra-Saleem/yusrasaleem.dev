@@ -86,7 +86,7 @@ const Hero = () => {
             Agents
           </h1>
           <p className="text-[13.5px] text-foreground/95 leading-relaxed font-sans max-w-[320px]">
-            Engineering autonomous multi-agent systems, deterministic RAG pipelines, and full-stack SaaS platforms built to scale business operations.
+            I build practical multi-agent workflows, document search systems, and full-stack web applications using Next.js, FastAPI, and PostgreSQL.
           </p>
         </motion.div>
 
@@ -185,7 +185,7 @@ const Hero = () => {
             </motion.span>
           </h1>
           <p className="text-[13.5px] text-foreground/90 leading-relaxed font-sans max-w-xs mx-auto">
-            Engineering autonomous multi-agent systems, deterministic RAG pipelines, and full-stack SaaS platforms built to scale business operations.
+            I build practical multi-agent workflows, document search systems, and full-stack web applications using Next.js, FastAPI, and PostgreSQL.
           </p>
         </div>
         <div className="flex gap-4 items-center">
@@ -221,7 +221,7 @@ const Hero = () => {
         {/* Middle: Animated status text */}
         <div className="h-6 flex items-center flex-grow px-0 md:px-6 overflow-hidden">
           <span className="font-mono text-[11px] text-secondary/95 tracking-wide block truncate font-bold uppercase animate-text-slide">
-            SPECIALITY: AGENTIC AI ARCHITECTURE • AUTONOMOUS WORKFLOWS • DETERMINISTIC RAG PIPELINES • FULL-STACK SAAS
+            FOCUS: AI AGENT WORKFLOWS • DOCUMENT RAG SYSTEMS • NEXT.JS &amp; FASTAPI APPS
           </span>
         </div>
         

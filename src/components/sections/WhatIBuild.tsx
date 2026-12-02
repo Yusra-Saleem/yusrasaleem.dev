@@ -22,7 +22,7 @@ const capabilities: BuildCapability[] = [
     aiFirst: true,
     accent: "#E09A8D",
     description:
-      "I design and deploy autonomous AI agents that work 24/7 — hunting leads, qualifying prospects, nurturing conversations, and triggering actions without human intervention. Using n8n, OpenAI Agents SDK, and MCP, I build multi-step pipelines that think, decide, and act on your behalf.",
+      "I build and run AI agents that work around the clock, finding leads, qualifying prospects, handling follow-ups, and triggering actions automatically. Using n8n, OpenAI Agents SDK, and MCP, I connect multi-step tools so tasks run reliably without constant manual checks.",
     tools: ["OpenAI Agents SDK", "MCP", "n8n", "Python", "FastAPI"],
   },
   {
@@ -31,7 +31,7 @@ const capabilities: BuildCapability[] = [
     aiFirst: true,
     accent: "#7FAEA6",
     description:
-      "I architect end-to-end automated operations connecting your databases, webhooks, emails, and RAG retrieval services — eliminating manual copy-pasting and executing multi-step tasks reliably in production.",
+      "I connect your databases, webhooks, emails, and document pipelines using FastAPI, Pydantic, and n8n, removing repetitive manual work and keeping your records updated across tools.",
     tools: ["FastAPI", "Pydantic", "Qdrant Vector DB", "n8n", "PostgreSQL"],
   },
   {
@@ -39,7 +39,7 @@ const capabilities: BuildCapability[] = [
     title: "Front End Development",
     accent: "#7FAEA6",
     description:
-      "Engineering responsive, high-speed React 19 and Next.js 15 interfaces with modular TypeScript architecture, Shadcn UI design systems, and GPU-composited animations tuned for 60/120fps scrolling.",
+      "I build responsive, clean React 19 and Next.js 15 web applications using TypeScript, Tailwind CSS, and Shadcn UI, focusing on fast loading, accessible layouts, and smooth interactions.",
     tools: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Shadcn UI", "Framer Motion"],
   },
   {
@@ -47,7 +47,7 @@ const capabilities: BuildCapability[] = [
     title: "E-Commerce Web Development",
     accent: "#E09A8D",
     description:
-      "Building conversion-driven retail storefronts, multi-category marketplaces, and booking platforms backed by Sanity CMS content pipelines, real-time inventory state, and Stripe checkout transactions.",
+      "I develop full-stack online stores and marketplace platforms with Next.js, Sanity CMS for product catalogs, NextAuth user accounts, cart management, and Stripe checkout integration.",
     tools: ["Next.js 15", "Sanity CMS", "Stripe", "PostgreSQL", "Prisma ORM"],
   },
   {
@@ -56,7 +56,7 @@ const capabilities: BuildCapability[] = [
     aiFirst: true,
     accent: "#7FAEA6",
     description:
-      "Integrating citation-verified Qdrant RAG chat assistants, OCR document intelligence, and Gemini-powered web workflows directly into interactive dashboards and Docusaurus knowledge portals.",
+      "I add document search assistants and OCR tools directly into web apps and Docusaurus portals using Qdrant vector search, FastEmbed, Gemini API, and Chainlit.",
     tools: ["Qdrant DB", "FastEmbed", "Docusaurus", "Gemini API", "Streamlit"],
   },
   {
@@ -64,7 +64,7 @@ const capabilities: BuildCapability[] = [
     title: "Landing Pages & Branding Websites",
     accent: "#E09A8D",
     description:
-      "Designing crisp, high-contrast editorial landing pages, agency sites, and developer consoles with structured SEO metadata, custom typography, and clear conversion paths deployed on Vercel.",
+      "I build clean editorial landing pages, agency sites, and developer portfolios with custom typography, structured SEO metadata, and fast deployments on Vercel.",
     tools: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
   },
 ];
@@ -73,13 +73,13 @@ const capabilities: BuildCapability[] = [
 const TECH_ROW_1: string[] = [
   "OpenAI Agents SDK",
   "Model Context Protocol (MCP)",
-  "Multi-Agent Swarms",
-  "Deterministic RAG",
+  "Multi-Agent Workflows",
+  "Document RAG",
   "Qdrant Vector DB",
   "FastEmbed",
   "n8n Workflows",
   "Gemini API",
-  "OCR Document AI",
+  "OCR Document Parsing",
   "OpenAI API",
 ];
 
@@ -150,7 +150,7 @@ export default function WhatIBuild() {
           </h2>
 
           <p className="text-xs md:text-sm text-foreground/75 font-sans leading-relaxed max-w-md">
-            Production autonomous AI agents, workflow automation, RAG engines, and full-stack Next.js platforms backed by my verified GitHub stack.
+            Practical AI agents, workflow automation, document search engines, and full-stack Next.js web applications built with my verified GitHub stack.
           </p>
 
           <div className="pt-1">
