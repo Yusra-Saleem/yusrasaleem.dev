@@ -221,7 +221,7 @@ const Hero = () => {
         {/* Middle: Animated status text */}
         <div className="h-6 flex items-center flex-grow px-0 md:px-6 overflow-hidden">
           <span className="font-mono text-[11px] text-secondary/95 tracking-wide block truncate font-bold uppercase animate-text-slide">
-            SPECIALITY: AGENTIC AI ARCHITECTURE • AUTONOMOUS WORKFLOWS • WEBRTC VOICE AI • FULL-STACK SAAS
+            SPECIALITY: AGENTIC AI ARCHITECTURE • AUTONOMOUS WORKFLOWS • DETERMINISTIC RAG PIPELINES • FULL-STACK SAAS
           </span>
         </div>
         
