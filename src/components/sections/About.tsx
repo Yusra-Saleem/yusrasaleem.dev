@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import ScrollReveal from "@/components/ui/ScrollReveal";
 
 type SandboxMode = "traditional" | "healing" | "multiagent";
 
@@ -88,7 +87,7 @@ const About = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         
         {/* ==================== LEFT COLUMN: BIOGRAPHY & STACK ==================== */}
-        <ScrollReveal delay={0} className="lg:col-span-5 space-y-8">
+        <div className="lg:col-span-5 space-y-8">
 
 
           {/* Persona Header */}
@@ -164,10 +163,10 @@ const About = () => {
 
           </div>
 
-        </ScrollReveal>
+        </div>
 
         {/* ==================== RIGHT COLUMN: INTERACTIVE AGENT SANDBOX ==================== */}
-        <ScrollReveal delay={0.12} className="lg:col-span-7 space-y-8 relative pl-2 lg:pl-6">
+        <div className="lg:col-span-7 space-y-8 relative pl-2 lg:pl-6">
           
           {/* Header */}
           <div className="space-y-2">
@@ -833,7 +832,7 @@ const About = () => {
             </AnimatePresence>
           </div>
 
-        </ScrollReveal>
+        </div>
 
       </div>
     </div>

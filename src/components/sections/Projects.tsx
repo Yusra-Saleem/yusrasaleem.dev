@@ -12,7 +12,6 @@ import {
 
 import { PROJECTS_DATA, ProjectItem, TechStackItem } from "@/data/projects";
 import InteractiveButton from "@/components/ui/InteractiveButton";
-import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export default function Projects() {
   const [projects] = useState<ProjectItem[]>(PROJECTS_DATA);
@@ -21,7 +20,7 @@ export default function Projects() {
   return (
     <section className="w-full relative py-12 md:py-16 px-4 md:px-8 max-w-6xl mx-auto text-foreground overflow-hidden">
       {/* SECTION HEADER */}
-      <ScrollReveal delay={0} className="flex flex-col items-center justify-center text-center mb-14 md:mb-18 relative z-10">
+      <div className="flex flex-col items-center justify-center text-center mb-14 md:mb-18 relative z-10">
         <div className="flex items-center gap-3 mb-2.5">
           <div className="w-10 h-[1px] bg-gradient-to-r from-transparent to-[#7FAEA6]" />
           <span className="text-[11px] font-space font-bold uppercase tracking-[0.3em] text-[#7FAEA6]">
@@ -37,12 +36,12 @@ export default function Projects() {
           <span className="text-foreground"> &amp; </span>
           <span className="text-[#7FAEA6]">AGENTIC BUILDS</span>
         </h2>
-      </ScrollReveal>
+      </div>
 
       {/* PROJECTS LIST */}
       <div className="space-y-20 md:space-y-26 relative z-10">
-        {projects.map((project, idx) => (
-          <ScrollReveal key={project.id} delay={idx === 0 ? 0.06 : 0.04} distance={22} className="relative w-full">
+        {projects.map((project) => (
+          <div key={project.id} className="relative w-full">
             {project.mockupStyle === "isometric-3d-tilted-deck" && (
               <Isometric3DTiltedDeckMockup
                 project={project}
@@ -70,12 +69,12 @@ export default function Projects() {
                 onZoom={(imgUrl) => setZoomImg(imgUrl)}
               />
             )}
-          </ScrollReveal>
+          </div>
         ))}
       </div>
 
       {/* MORE PROJECTS ACTION BUTTON */}
-      <ScrollReveal delay={0.05} className="flex flex-col items-center justify-center pt-12 md:pt-14 relative z-10">
+      <div className="flex flex-col items-center justify-center pt-12 md:pt-14 relative z-10">
         <div className="w-full max-w-md h-[1px] bg-gradient-to-r from-transparent via-[#7FAEA6]/30 to-transparent mb-6" />
         <InteractiveButton
           href="https://github.com/Yusra-Saleem"
@@ -90,7 +89,7 @@ export default function Projects() {
         <span className="text-[10px] font-space font-medium text-foreground/50 uppercase tracking-widest mt-3">
           DISCOVER ALL AGENTIC SYSTEM REPOSITORIES ON GITHUB
         </span>
-      </ScrollReveal>
+      </div>
 
       {/* LIGHTBOX FOR FULL VIEW ON CLICK */}
       <AnimatePresence>

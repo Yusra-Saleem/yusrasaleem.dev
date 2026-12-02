@@ -2,7 +2,6 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export default function Manifesto() {
   return (
@@ -13,7 +12,7 @@ export default function Manifesto() {
       {/* ══════════════════════════════════════════════════════════════════════ */}
       <div className="w-full max-w-6xl mx-auto px-6 md:px-12 pt-8 sm:pt-10 md:pt-14 pb-8 min-h-[660px] sm:min-h-[720px] md:min-h-[780px] lg:min-h-[820px] flex flex-col justify-start relative z-20">
 
-        <ScrollReveal delay={0} distance={20} duration={0.6} className="space-y-2.5 z-20 max-w-2xl">
+        <div className="space-y-2.5 z-20 max-w-2xl">
           {/* Subtle Category Tag */}
           <div className="flex items-center gap-2 mb-2">
             <span className="w-2 h-2 rounded-full bg-[#7FAEA6]" />
@@ -33,7 +32,7 @@ export default function Manifesto() {
               RUN ON AUTOPILOT
             </span>
           </div>
-        </ScrollReveal>
+        </div>
 
       </div>
 
@@ -41,12 +40,8 @@ export default function Manifesto() {
       {/* RIGHT SIDE: ELEVATED DEVICE (SHIFTED A LITTLE BIT DOWN AS REQUESTED)  */}
       {/* ══════════════════════════════════════════════════════════════════════ */}
       <motion.div
-        initial={{ opacity: 0, y: 28, rotate: -3 }}
-        whileInView={{ opacity: 1, y: 0, rotate: -3 }}
-        viewport={{ once: true, amount: 0.15 }}
-        transition={{ duration: 0.65, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
         whileHover={{ y: -6, rotate: -1.5, transition: { duration: 0.35 } }}
-        className="absolute right-[-15px] sm:right-[-25px] md:right-[-20px] bottom-[-44px] sm:bottom-[-50px] md:bottom-[-54px] w-[90%] sm:w-[70%] md:w-[58%] lg:w-[48%] z-10 origin-bottom-right cursor-default"
+        className="absolute right-[-15px] sm:right-[-25px] md:right-[-20px] bottom-[-44px] sm:bottom-[-50px] md:bottom-[-54px] w-[90%] sm:w-[70%] md:w-[58%] lg:w-[48%] z-10 transform -rotate-[3deg] origin-bottom-right cursor-default"
       >
         <div className="rounded-tl-2xl sm:rounded-tl-3xl rounded-tr-xl overflow-hidden border-2 border-[#0B1F1D] bg-[#051513] shadow-xl relative group">
 

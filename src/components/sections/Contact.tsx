@@ -21,7 +21,6 @@ import {
 } from "lucide-react";
 import InteractiveButton from "@/components/ui/InteractiveButton";
 import CuteRobot from "@/components/ui/CuteRobot";
-import ScrollReveal from "@/components/ui/ScrollReveal";
 
 function KarachiClock() {
   const [currentTime, setCurrentTime] = useState<string>("");
@@ -82,7 +81,7 @@ export default function Contact() {
       {/* ══════════════════════════════════════════════════════════════════════ */}
       {/*  THEME SECTION HEADER                                                  */}
       {/* ══════════════════════════════════════════════════════════════════════ */}
-      <ScrollReveal delay={0} className="flex flex-col items-center justify-center text-center mb-12 md:mb-16 relative z-10">
+      <div className="flex flex-col items-center justify-center text-center mb-12 md:mb-16 relative z-10">
         <div className="flex items-center gap-3 mb-2.5">
           <div className="w-10 h-[1px] bg-gradient-to-r from-transparent via-[#E09A8D] to-[#E09A8D]" />
           <span className="text-[10px] font-mono font-bold uppercase tracking-[0.25em] text-[#E09A8D]">
@@ -96,12 +95,11 @@ export default function Contact() {
           <span className="text-[#E09A8D]">YOUR </span>
           <span className="text-[#7FAEA6]">NEXT SYSTEM</span>
         </h2>
-      </ScrollReveal>
+      </div>
 
       {/* ══════════════════════════════════════════════════════════════════════ */}
       {/*  MAIN CARD CONTAINER WITH CUTE BAYMAX-FACE ANIMATED ROBOT (OPTION A)    */}
       {/* ══════════════════════════════════════════════════════════════════════ */}
-      <ScrollReveal delay={0.1} distance={22}>
       <div className="relative bg-[#040E0D] border border-[#7FAEA6]/30 rounded-[8px] shadow-xl p-6 md:p-8 z-10">
 
         {/* Geometric Metallic Perimeter Lines */}
@@ -380,7 +378,6 @@ export default function Contact() {
         </div>
 
       </div>
-      </ScrollReveal>
 
     </section>
   );

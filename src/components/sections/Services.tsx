@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import ScrollReveal from "@/components/ui/ScrollReveal";
 
 interface ProblemSolution {
   id: string;
@@ -53,7 +52,7 @@ export default function Services() {
       <div className="w-full max-w-6xl mx-auto px-6 md:px-12 relative z-10">
 
         {/* 1. ON-THEME SIGNATURE HEADING */}
-        <ScrollReveal delay={0} className="flex flex-col items-center justify-center text-center mb-6 sm:mb-8">
+        <div className="flex flex-col items-center justify-center text-center mb-6 sm:mb-8">
           <div className="flex items-center gap-2 mb-2">
             <span className="w-2 h-2 rounded-full bg-[#7FAEA6]" />
             <span className="text-[11px] font-mono font-bold tracking-[0.25em] text-[#0B1F1D]/75 uppercase">
@@ -68,10 +67,10 @@ export default function Services() {
               AUTOMATE
             </span>
           </h2>
-        </ScrollReveal>
+        </div>
 
         {/* 2. SPLIT INTERACTIVE SHOWCASE WITH 6PX ROUNDED BORDERS & ARCHITECTURAL DESIGN */}
-        <ScrollReveal delay={0.1} className="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 items-stretch relative z-10">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 items-stretch relative z-10">
 
           {/* Left Column: Interactive Tabs with Clean 4 Sides & Minimal 2px Rounded Corners */}
           {/* Left Column: Interactive Tabs with 6px Rounded Borders & Inset Frame */}
@@ -205,7 +204,7 @@ export default function Services() {
             </AnimatePresence>
           </div>
 
-        </ScrollReveal>
+        </div>
 
       </div>
 
