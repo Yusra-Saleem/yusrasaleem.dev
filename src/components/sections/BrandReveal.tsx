@@ -40,10 +40,10 @@ export default function BrandReveal() {
         <div className="relative z-20 flex flex-col items-center justify-center text-center px-4 max-w-6xl mx-auto w-full">
           <div className="space-y-0 sm:space-y-1 select-none w-full">
             <motion.h2
-              initial={{ opacity: 0, x: -24 }}
+              initial={{ opacity: 0, x: -75 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+              viewport={{ once: true, amount: 0.35 }}
+              transition={{ duration: 1.05, ease: [0.22, 1, 0.36, 1] }}
               className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[112px] 2xl:text-[132px] font-black font-space tracking-tight uppercase leading-[0.88] block not-italic text-transparent hover:text-[#164E43]/15 transition-colors duration-300"
               style={{
                 WebkitTextStroke: "2.8px #164E43",
@@ -52,10 +52,10 @@ export default function BrandReveal() {
               BUILT TO SCALE
             </motion.h2>
             <motion.h2
-              initial={{ opacity: 0, x: 24 }}
+              initial={{ opacity: 0, x: 75 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.45, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
+              viewport={{ once: true, amount: 0.35 }}
+              transition={{ duration: 1.05, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
               className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[112px] 2xl:text-[132px] font-black font-space tracking-tight uppercase leading-[0.88] block not-italic text-transparent hover:text-[#164E43]/15 transition-colors duration-300"
               style={{
                 WebkitTextStroke: "2.8px #164E43",

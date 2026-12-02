@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import Image from "next/image";
+import { motion } from "framer-motion";
 import InteractiveButton from "@/components/ui/InteractiveButton";
 
 /* ─── Design tokens ──────────────────────────────────────────────────────────── */
@@ -66,8 +67,11 @@ const Hero = () => {
       {/* Desktop grid */}
       <div className="hidden lg:block relative w-full h-[500px] overflow-visible z-10">
 
-        {/* LEFT — solid immediate appearance */}
-        <div
+        {/* LEFT — opposing glide from left */}
+        <motion.div
+          initial={{ opacity: 0, x: -65 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 1.0, ease: [0.22, 1, 0.36, 1] }}
           className="absolute left-0 top-[6%] max-w-[340px] text-left z-10"
         >
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent mb-2 block font-bold animate-pulse-subtle">
@@ -84,7 +88,7 @@ const Hero = () => {
           <p className="text-[13.5px] text-foreground/95 leading-relaxed font-sans max-w-[320px]">
             Engineering autonomous multi-agent systems, deterministic RAG pipelines, and full-stack SaaS platforms built to scale business operations.
           </p>
-        </div>
+        </motion.div>
 
         {/* CENTRE: portrait — solid immediate appearance */}
         <div
@@ -103,8 +107,11 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* RIGHT — solid immediate appearance */}
-        <div
+        {/* RIGHT — opposing glide from right */}
+        <motion.div
+          initial={{ opacity: 0, x: 65 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 1.0, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
           className="absolute right-0 bottom-[6%] max-w-[340px] text-right z-30 flex flex-col items-end"
         >
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-secondary mb-2 block font-bold animate-pulse-subtle">
@@ -134,7 +141,7 @@ const Hero = () => {
               variant="secondary"
             />
           </div>
-        </div>
+        </motion.div>
       </div>
 
       {/* Mobile & Tablet stack — instant clean rendering */}
@@ -152,16 +159,30 @@ const Hero = () => {
             className="w-full h-full object-contain brightness-[0.94] contrast-[1.02]"
           />
         </div>
-        <div className="w-full max-w-md text-center px-4 space-y-4">
+        <div className="w-full max-w-md text-center px-4 space-y-4 overflow-hidden">
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent font-bold block">
             AVAILABLE FOR HIRE &amp; CONTRACTS
           </span>
           <h1 className="text-4xl font-extrabold tracking-tight font-space uppercase text-foreground leading-[1.1] mb-2">
-            Building Intelligent <br />
-            <span className="text-accent font-black bg-gradient-to-r from-accent to-secondary bg-clip-text text-transparent">
-              AI
-            </span> Agents <br />
-            <span className="text-secondary font-black">&amp; Autonomous Systems</span>
+            <motion.span
+              initial={{ opacity: 0, x: -45 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
+              className="block"
+            >
+              Building Intelligent <br />
+              <span className="text-accent font-black bg-gradient-to-r from-accent to-secondary bg-clip-text text-transparent">
+                AI
+              </span> Agents
+            </motion.span>
+            <motion.span
+              initial={{ opacity: 0, x: 45 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.95, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+              className="text-secondary font-black block mt-0.5"
+            >
+              &amp; Autonomous Systems
+            </motion.span>
           </h1>
           <p className="text-[13.5px] text-foreground/90 leading-relaxed font-sans max-w-xs mx-auto">
             Engineering autonomous multi-agent systems, deterministic RAG pipelines, and full-stack SaaS platforms built to scale business operations.
