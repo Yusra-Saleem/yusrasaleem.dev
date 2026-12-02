@@ -8,8 +8,8 @@ export default function BrandReveal() {
     <section
       className="w-full relative bg-[#EAF1ED] text-[#0B1F1D] overflow-hidden select-none border-y border-[#7FAEA6]/30"
     >
-      {/* Editorial Subtitle: Human, elegant, zero buzzwords, no software/saas keywords */}
-      <div className="w-full text-center py-4 sm:py-5 border-b border-[#0B1F1D]/10 relative z-20 bg-[#EAF1ED]/90 backdrop-blur-sm">
+      {/* Editorial Subtitle */}
+      <div className="w-full text-center py-4 sm:py-5 border-b border-[#0B1F1D]/10 relative z-20 bg-[#EAF1ED]">
         <p className="text-[11px] sm:text-xs md:text-sm font-mono font-bold tracking-[0.25em] text-[#0B1F1D]/80 uppercase max-w-4xl mx-auto px-4 not-italic">
           TURNING COMPLEX PROBLEMS INTO CLEAN, HIGH-PERFORMANCE DIGITAL SOLUTIONS
         </p>
@@ -22,16 +22,16 @@ export default function BrandReveal() {
         {/* Subtle Ambient Emerald Backlight Glow */}
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(127,174,166,0.22)_0%,transparent_70%)] pointer-events-none z-10" />
 
-        {/* FAINT SILHOUETTE: NATURAL CONTRAST, GENTLE BLUR */}
+        {/* FAINT SILHOUETTE */}
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden z-10">
           <Image
-            src="/yusra_profile1.png"
+            src="/yusra_profile1.webp"
             alt="Silhouette"
             width={540}
             height={540}
             quality={75}
             loading="lazy"
-            className="w-[300px] sm:w-[400px] md:w-[480px] lg:w-[540px] h-auto object-contain opacity-30 blur-[2px] filter grayscale contrast-125 select-none"
+            className="w-[300px] sm:w-[400px] md:w-[480px] lg:w-[540px] h-auto object-contain opacity-25 grayscale select-none"
           />
         </div>
 
@@ -43,7 +43,6 @@ export default function BrandReveal() {
               style={{
                 WebkitTextStroke: "2.8px #164E43",
                 color: "transparent",
-                filter: "drop-shadow(0 4px 16px rgba(22,78,67,0.20))",
               }}
             >
               BUILT TO SCALE
@@ -53,7 +52,6 @@ export default function BrandReveal() {
               style={{
                 WebkitTextStroke: "2.8px #164E43",
                 color: "transparent",
-                filter: "drop-shadow(0 4px 16px rgba(22,78,67,0.20))",
               }}
             >
               BUILT TO LAST

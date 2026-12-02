@@ -36,7 +36,7 @@ export default function Navbar() {
             exit={{ opacity: 0, y: 15, scale: 0.8 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-            className="p-3 bg-card/80 border border-secondary/15 hover:border-accent text-secondary hover:text-accent rounded-full shadow-lg backdrop-blur-md transition-all duration-300 cursor-pointer"
+            className="p-3 bg-[#081C1A]/95 border border-secondary/20 hover:border-accent text-secondary hover:text-accent rounded-full shadow-lg transition-colors duration-200 cursor-pointer"
             title="Scroll to Top"
             aria-label="Scroll to top of the page"
           >

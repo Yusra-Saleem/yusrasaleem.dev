@@ -96,7 +96,7 @@ export default function Projects() {
         {zoomImg && (
           <div
             onClick={() => setZoomImg(null)}
-            className="fixed inset-0 z-50 bg-black/90 backdrop-blur-lg flex items-center justify-center p-4 cursor-pointer"
+            className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center p-4 cursor-pointer"
           >
             <button
               onClick={() => setZoomImg(null)}
@@ -254,16 +254,15 @@ function Isometric3DTiltedDeckMockup({ project, onZoom }: ComponentProps) {
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
-      <div className="lg:col-span-7 relative group perspective-2000 py-3">
+      <div className="lg:col-span-7 relative group py-3">
 
-        {/* 3D Tilted Double Screen Stack */}
-        <div className="relative mx-auto transform lg:rotate-x-[20deg] lg:-rotate-y-[18deg] lg:rotate-z-[4deg] transition-all duration-700 preserve-3d">
-          <div className="absolute -inset-3 bg-gradient-to-tr from-[#7FAEA6]/30 via-[#E09A8D]/20 to-transparent rounded-2xl blur-xl opacity-75" />
+        {/* Elevated Double Screen Stack (2D GPU composited, zero preserve-3d lag) */}
+        <div className="relative mx-auto">
 
           {/* BACK SECONDARY SCREEN */}
           <div
             onClick={() => onZoom(secondaryImg)}
-            className="absolute -top-3.5 -left-4 sm:-left-5 w-full max-w-xs sm:max-w-sm mx-auto rounded-xl overflow-hidden bg-[#040e0d] border border-white/15 shadow-[0_15px_35px_rgba(0,0,0,0.8)] opacity-60 transform scale-[0.95] cursor-pointer"
+            className="absolute -top-3.5 -left-4 sm:-left-5 w-full max-w-xs sm:max-w-sm mx-auto rounded-xl overflow-hidden bg-[#040e0d] border border-white/15 shadow-lg opacity-65 transform scale-[0.95] -rotate-2 cursor-pointer"
           >
             <div className="bg-[#030a09] px-3 py-1 flex items-center justify-between border-b border-white/5 text-[8.5px] font-space text-foreground/50">
               <span className="text-[#E09A8D] font-bold">SECONDARY CANVAS</span>
@@ -275,6 +274,7 @@ function Isometric3DTiltedDeckMockup({ project, onZoom }: ComponentProps) {
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 420px"
                 quality={80}
+                loading="lazy"
                 className="object-cover object-bottom"
               />
             </div>
@@ -283,7 +283,7 @@ function Isometric3DTiltedDeckMockup({ project, onZoom }: ComponentProps) {
           {/* FOREGROUND MAIN SCREEN */}
           <div
             onClick={() => onZoom(project.screenshot)}
-            className="relative max-w-xs sm:max-w-sm mx-auto rounded-xl overflow-hidden bg-[#061413] border border-white/20 shadow-[0_20px_50px_rgba(0,0,0,0.9)] z-20 cursor-pointer group/screen"
+            className="relative max-w-xs sm:max-w-sm mx-auto rounded-xl overflow-hidden bg-[#061413] border border-white/20 shadow-xl z-20 cursor-pointer group/screen"
           >
             <div className="bg-[#040e0d] px-3 py-1.5 flex items-center justify-between border-b border-white/10 text-[9px] font-space text-foreground/50">
               <div className="flex gap-1">
@@ -303,6 +303,7 @@ function Isometric3DTiltedDeckMockup({ project, onZoom }: ComponentProps) {
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 420px"
                 quality={80}
+                loading="lazy"
                 className="object-cover object-top"
               />
               <div className="absolute inset-0 mockup-glare pointer-events-none" />
@@ -335,7 +336,7 @@ function LaptopWithMobileDuoMockup({ project, onZoom }: ComponentProps) {
           {/* Laptop Screen */}
           <div
             onClick={() => onZoom(project.screenshot)}
-            className="relative rounded-t-xl overflow-hidden bg-[#071312] border border-[#7FAEA6]/40 shadow-[0_15px_45px_rgba(0,0,0,0.8)] p-1.5 pb-0 cursor-pointer"
+            className="relative rounded-t-xl overflow-hidden bg-[#071312] border border-[#7FAEA6]/40 shadow-xl p-1.5 pb-0 cursor-pointer"
           >
             <div className="flex justify-between items-center px-2 pb-1">
               <span className="w-1.5 h-1.5 rounded-full bg-[#030a09] border border-white/20" />
@@ -351,6 +352,7 @@ function LaptopWithMobileDuoMockup({ project, onZoom }: ComponentProps) {
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 420px"
                 quality={80}
+                loading="lazy"
                 className="object-cover object-top"
               />
             </div>
@@ -364,7 +366,7 @@ function LaptopWithMobileDuoMockup({ project, onZoom }: ComponentProps) {
           {/* Mobile Screen */}
           <div
             onClick={() => onZoom(mobileImg)}
-            className="absolute -bottom-4 -right-5 sm:-right-8 w-24 sm:w-30 aspect-[9/19] rounded-[1.5rem] bg-[#050e0d] border-2 border-[#7FAEA6]/60 p-1 shadow-[0_20px_50px_rgba(0,0,0,0.9)] z-20 cursor-pointer"
+            className="absolute -bottom-4 -right-5 sm:-right-8 w-24 sm:w-30 aspect-[9/19] rounded-[1.5rem] bg-[#050e0d] border-2 border-[#7FAEA6]/60 p-1 shadow-xl z-20 cursor-pointer"
           >
             <div className="absolute top-1.5 left-1/2 -translate-x-1/2 w-8 h-2 bg-black rounded-full z-30 flex items-center justify-center">
               <span className="w-1 h-1 rounded-full bg-slate-900 border border-white/20" />
@@ -377,6 +379,7 @@ function LaptopWithMobileDuoMockup({ project, onZoom }: ComponentProps) {
                 fill
                 sizes="120px"
                 quality={80}
+                loading="lazy"
                 className="object-cover object-center"
               />
             </div>
@@ -397,28 +400,27 @@ function LaptopWithFloatingPapersMockup({ project, onZoom }: ComponentProps) {
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
-      <div className="lg:col-span-7 relative group perspective-2000 py-6 px-3">
+      <div className="lg:col-span-7 relative group py-6 px-3">
 
         {/* Floating Paper Card 1 */}
         <div
           onClick={() => onZoom(topPaperImg)}
-          className="absolute top-2 right-1 sm:right-4 w-28 sm:w-36 bg-[#091A18] border border-[#7FAEA6]/40 rounded-lg p-1.5 shadow-[0_12px_30px_rgba(0,0,0,0.8)] z-10 transform rotate-x-[15deg] -rotate-y-[15deg] rotate-z-[4deg] cursor-pointer"
+          className="absolute top-2 right-1 sm:right-4 w-28 sm:w-36 bg-[#091A18] border border-[#7FAEA6]/40 rounded-lg p-1.5 shadow-lg z-10 transform rotate-3 cursor-pointer"
         >
           <div className="text-[8px] font-space text-[#7FAEA6] font-bold uppercase tracking-wider mb-1">
             SCREEN MOCKUP
           </div>
-          <div className="relative aspect-[16/9] w-full rounded overflow-hidden bg-slate-950">
-            <Image src={topPaperImg} alt="Paper Card Top" fill sizes="(max-width: 640px) 100vw, 200px" quality={80} className="object-cover object-center" />
-          </div>
+            <div className="relative aspect-[16/9] w-full rounded overflow-hidden bg-slate-950">
+              <Image src={topPaperImg} alt="Paper Card Top" fill sizes="(max-width: 640px) 100vw, 200px" quality={80} loading="lazy" className="object-cover object-center" />
+            </div>
         </div>
 
         {/* Center Laptop */}
-        <div className="relative max-w-xs sm:max-w-sm mx-auto transform lg:rotate-x-[22deg] lg:-rotate-y-[18deg] lg:rotate-z-[4deg] transition-all duration-700 preserve-3d z-20">
-          <div className="absolute -inset-3 bg-gradient-to-tr from-[#7FAEA6]/30 via-[#E09A8D]/20 to-transparent rounded-2xl blur-xl opacity-75" />
+        <div className="relative max-w-xs sm:max-w-sm mx-auto z-20">
 
           <div
             onClick={() => onZoom(project.screenshot)}
-            className="relative rounded-t-xl overflow-hidden bg-[#061413] border border-white/20 shadow-[0_20px_50px_rgba(0,0,0,0.9)] p-1.5 pb-0 cursor-pointer"
+            className="relative rounded-t-xl overflow-hidden bg-[#061413] border border-white/20 shadow-xl p-1.5 pb-0 cursor-pointer"
           >
             <div className="flex justify-between items-center px-2 pb-1">
               <span className="w-1.5 h-1.5 rounded-full bg-slate-900 border border-white/20" />
@@ -428,7 +430,7 @@ function LaptopWithFloatingPapersMockup({ project, onZoom }: ComponentProps) {
             </div>
 
             <div className="relative aspect-[16/10] w-full rounded-t-lg overflow-hidden bg-slate-950">
-              <Image src={project.screenshot} alt={project.titlePart1} fill sizes="(max-width: 640px) 100vw, 420px" quality={80} className="object-cover object-top" />
+              <Image src={project.screenshot} alt={project.titlePart1} fill sizes="(max-width: 640px) 100vw, 420px" quality={80} loading="lazy" className="object-cover object-top" />
             </div>
           </div>
 
@@ -440,26 +442,26 @@ function LaptopWithFloatingPapersMockup({ project, onZoom }: ComponentProps) {
         {/* Floating Paper Card 2 */}
         <div
           onClick={() => onZoom(leftPaperImg)}
-          className="absolute -bottom-4 -left-2 sm:left-1 w-32 sm:w-40 bg-[#091A18] border border-[#E09A8D]/40 rounded-lg p-1.5 shadow-[0_15px_35px_rgba(0,0,0,0.9)] z-30 transform -rotate-x-[10deg] rotate-y-[15deg] -rotate-z-[4deg] cursor-pointer"
+          className="absolute -bottom-4 -left-2 sm:left-1 w-32 sm:w-40 bg-[#091A18] border border-[#E09A8D]/40 rounded-lg p-1.5 shadow-lg z-30 transform -rotate-3 cursor-pointer"
         >
           <div className="text-[8px] font-space text-[#E09A8D] font-bold uppercase tracking-wider mb-1">
             WEB SCREEN
           </div>
           <div className="relative aspect-[16/9] w-full rounded overflow-hidden bg-slate-950">
-            <Image src={leftPaperImg} alt="Paper Card Left" fill sizes="(max-width: 640px) 100vw, 200px" quality={80} className="object-cover object-bottom" />
+            <Image src={leftPaperImg} alt="Paper Card Left" fill sizes="(max-width: 640px) 100vw, 200px" quality={80} loading="lazy" className="object-cover object-bottom" />
           </div>
         </div>
 
         {/* Floating Paper Card 3 */}
         <div
           onClick={() => onZoom(rightPaperImg)}
-          className="absolute -bottom-5 -right-2 sm:right-0 w-32 sm:w-38 bg-[#091A18] border border-[#7FAEA6]/40 rounded-lg p-1.5 shadow-[0_15px_35px_rgba(0,0,0,0.9)] z-30 transform rotate-x-[12deg] -rotate-y-[18deg] rotate-z-[3deg] cursor-pointer"
+          className="absolute -bottom-5 -right-2 sm:right-0 w-32 sm:w-38 bg-[#091A18] border border-[#7FAEA6]/40 rounded-lg p-1.5 shadow-lg z-30 transform rotate-2 cursor-pointer"
         >
           <div className="text-[8px] font-space text-[#7FAEA6] font-bold uppercase tracking-wider mb-1">
             DETAIL VIEW
           </div>
           <div className="relative aspect-[16/9] w-full rounded overflow-hidden bg-slate-950">
-            <Image src={rightPaperImg} alt="Paper Card Right" fill sizes="(max-width: 640px) 100vw, 200px" quality={80} className="object-cover object-center" />
+            <Image src={rightPaperImg} alt="Paper Card Right" fill sizes="(max-width: 640px) 100vw, 200px" quality={80} loading="lazy" className="object-cover object-center" />
           </div>
         </div>
       </div>
@@ -481,11 +483,11 @@ function Curved3DCyberHudMockup({ project, onZoom }: ComponentProps) {
         <ProjectDetails project={project} breakTitle />
       </div>
 
-      <div className="lg:col-span-7 relative group perspective-2000">
-        <div className="relative max-w-xs sm:max-w-sm mx-auto transform lg:rotate-x-[14deg] lg:-rotate-y-[14deg] lg:rotate-z-[2deg] transition-transform duration-700 preserve-3d">
+      <div className="lg:col-span-7 relative group">
+        <div className="relative max-w-xs sm:max-w-sm mx-auto">
           <div
             onClick={() => onZoom(project.screenshot)}
-            className="relative rounded-xl overflow-hidden bg-[#040e0d] border border-[#7FAEA6]/40 shadow-[0_20px_50px_rgba(0,0,0,0.9)] cursor-pointer"
+            className="relative rounded-xl overflow-hidden bg-[#040e0d] border border-[#7FAEA6]/40 shadow-xl cursor-pointer"
           >
             <div className="bg-[#030a09] px-3 py-1.5 flex items-center justify-between border-b border-white/10 text-[9px] font-space text-foreground/50">
               <span className="text-[#7FAEA6] font-bold uppercase tracking-wider">
@@ -503,6 +505,7 @@ function Curved3DCyberHudMockup({ project, onZoom }: ComponentProps) {
                 fill
                 sizes="(max-width: 640px) 100vw, 420px"
                 quality={80}
+                loading="lazy"
                 className="object-cover object-top"
               />
             </div>

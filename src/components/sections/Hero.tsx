@@ -22,66 +22,34 @@ const Hero = () => {
         {/* Base — plain flat dark */}
         <div className="absolute inset-0" style={{ background: C.bg }} />
 
-        {/* Animated geometric bands */}
+        {/* Subtle geometric bands (static vector for zero per-frame repaint) */}
         <svg
           className="absolute inset-0 w-full h-full"
           viewBox="0 0 1440 680"
           preserveAspectRatio="xMidYMid slice"
           xmlns="http://www.w3.org/2000/svg"
         >
-          {/* Band 1 — slow drift */}
           <rect
             x="-300" y="-60"
             width="1100" height="300"
             fill={C.secondary} fillOpacity="0.045"
             stroke={C.secondary} strokeOpacity="0.18" strokeWidth="0.8"
             transform="rotate(-7, 250, 200)"
-          >
-            <animateTransform
-              attributeName="transform"
-              type="rotate"
-              from="-7 250 200"
-              to="-9 250 200"
-              dur="8s"
-              repeatCount="indefinite"
-              additive="replace"
-            />
-          </rect>
-
-          {/* Band 2 — opposite drift */}
+          />
           <rect
             x="620" y="440"
             width="1100" height="300"
             fill={C.accent} fillOpacity="0.035"
             stroke={C.accent} strokeOpacity="0.14" strokeWidth="0.8"
             transform="rotate(-7, 1100, 560)"
-          >
-            <animateTransform
-              attributeName="transform"
-              type="rotate"
-              from="-7 1100 560"
-              to="-5 1100 560"
-              dur="10s"
-              repeatCount="indefinite"
-              additive="replace"
-            />
-          </rect>
-
-          {/* Band 3 — pulse opacity */}
+          />
           <rect
             x="-100" y="295"
             width="1640" height="60"
-            fill={C.secondary} fillOpacity="0.018"
+            fill={C.secondary} fillOpacity="0.022"
             stroke={C.secondary} strokeOpacity="0.08" strokeWidth="0.5"
             transform="rotate(-7, 720, 320)"
-          >
-            <animate
-              attributeName="fill-opacity"
-              values="0.018;0.035;0.018"
-              dur="6s"
-              repeatCount="indefinite"
-            />
-          </rect>
+          />
         </svg>
 
         {/* Enhanced edge vignettes */}
@@ -124,13 +92,13 @@ const Hero = () => {
         >
           <div className="w-[440px] h-[540px] flex items-center justify-center z-10 relative">
             <Image
-              src="/yusra_profile1.png"
+              src="/yusra_profile1.webp"
               alt="Yusra Saleem | Agentic AI Developer &amp; Systems Architect"
               width={440}
               height={540}
               priority
               quality={85}
-              className="w-full h-full object-contain brightness-[0.94] contrast-[1.02] drop-shadow-[0_20px_40px_rgba(0,0,0,0.3)]"
+              className="w-full h-full object-contain brightness-[0.94] contrast-[1.02]"
             />
           </div>
         </div>
@@ -172,16 +140,16 @@ const Hero = () => {
       {/* Mobile & Tablet stack — instant clean rendering */}
       <div className="lg:hidden flex flex-col items-center gap-6 w-full pt-2 pb-6 z-10">
         <div className="w-[270px] relative bg-transparent overflow-hidden" style={{ height: "20rem" }}>
-          <div className="absolute inset-0 rounded-full blur-2xl opacity-20" 
-               style={{ background: `radial-gradient(circle at center, ${C.accent}33 0%, transparent 70%)` }} />
+          <div className="absolute inset-0 rounded-full opacity-25" 
+               style={{ background: `radial-gradient(circle at center, ${C.accent}44 0%, transparent 70%)` }} />
           <Image
-            src="/yusra_profile1.png"
+            src="/yusra_profile1.webp"
             alt="Yusra Saleem portrait"
             width={270}
             height={320}
             priority
             quality={85}
-            className="w-full h-full object-contain brightness-[0.94] contrast-[1.02] drop-shadow-[0_20px_40px_rgba(0,0,0,0.3)]"
+            className="w-full h-full object-contain brightness-[0.94] contrast-[1.02]"
           />
         </div>
         <div className="w-full max-w-md text-center px-4 space-y-4">
@@ -218,7 +186,7 @@ const Hero = () => {
       </div>
 
       {/* ENHANCED Status bar */}
-      <div className="w-full mt-6 p-5 border border-secondary/15 rounded-md flex flex-col md:flex-row justify-between items-start md:items-center gap-4 z-40 bg-[#0F2826]/30 backdrop-blur-md relative">
+      <div className="w-full mt-6 p-5 border border-secondary/15 rounded-md flex flex-col md:flex-row justify-between items-start md:items-center gap-4 z-40 bg-[#0C2220]/95 relative">
         <div className="absolute top-0 left-5 right-5 h-[1px] bg-gradient-to-r from-transparent via-secondary/10 to-transparent pointer-events-none" />
         
         {/* Left: Status indicator with pulse */}

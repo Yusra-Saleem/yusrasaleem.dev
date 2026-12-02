@@ -87,7 +87,7 @@ const About = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         
         {/* ==================== LEFT COLUMN: BIOGRAPHY & STACK ==================== */}
-        <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-8">
+        <div className="lg:col-span-5 space-y-8">
 
 
           {/* Persona Header */}
@@ -123,7 +123,7 @@ const About = () => {
           <div className="flex flex-wrap gap-4 pt-5 border-t border-white/[0.06]">
 
             {/* 2+ Years Experience Chip */}
-            <div className="relative group flex items-center gap-3 px-5 py-3 bg-[#0B1F1D]/90 border border-secondary/35 rounded-[6px] backdrop-blur-sm transition-all duration-300 hover:border-secondary/70">
+            <div className="relative group flex items-center gap-3 px-5 py-3 bg-[#0B1F1D]/95 border border-secondary/35 rounded-[6px] transition-colors duration-200 hover:border-secondary/70">
               {/* Hover glow */}
               <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none rounded-[6px]"
                 style={{ background: "linear-gradient(135deg, rgba(127,174,166,0.09) 0%, transparent 70%)" }} />
@@ -143,7 +143,7 @@ const About = () => {
             </div>
 
             {/* Remote Availability Chip */}
-            <div className="relative group flex items-center gap-3 px-5 py-3 bg-[#0B1F1D]/90 border border-accent/35 rounded-[6px] backdrop-blur-sm transition-all duration-300 hover:border-accent/70">
+            <div className="relative group flex items-center gap-3 px-5 py-3 bg-[#0B1F1D]/95 border border-accent/35 rounded-[6px] transition-colors duration-200 hover:border-accent/70">
               {/* Hover glow */}
               <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none rounded-[6px]"
                 style={{ background: "linear-gradient(135deg, rgba(224,154,141,0.09) 0%, transparent 70%)" }} />
@@ -182,7 +182,7 @@ const About = () => {
           </div>
 
           {/* Mode Switcher Pill */}
-          <div className="flex flex-nowrap border border-secondary/15 rounded-full p-1 bg-[#0F2826]/30 backdrop-blur-md w-full max-w-md relative z-10 gap-0.5 sm:gap-1 overflow-x-auto no-scrollbar">
+          <div className="flex flex-nowrap border border-secondary/15 rounded-full p-1 bg-[#0C2220]/95 w-full max-w-md relative z-10 gap-0.5 sm:gap-1 overflow-x-auto no-scrollbar">
             <button
               onClick={() => setActiveMode("traditional")}
               className={`flex-1 py-1.5 px-2 sm:px-3 rounded-full text-[9px] sm:text-[10.5px] font-mono tracking-wider uppercase transition-all duration-300 relative cursor-pointer text-center shrink-0 ${
@@ -231,30 +231,26 @@ const About = () => {
           </div>
 
           {/* ==================== CANVAS SIMULATOR (UNIFIED VECTOR SPACE) ==================== */}
-          <div className="w-full h-[280px] md:h-[340px] bg-[#0F2826]/30 border border-secondary/15 rounded-xl relative overflow-hidden flex items-center justify-center p-4 transform-gpu">
+          <div className="w-full h-[280px] md:h-[340px] bg-[#0C211F]/90 border border-secondary/15 rounded-xl relative overflow-hidden flex items-center justify-center p-4">
             
             {/* Top-Right Interactive Hint Badge */}
-            <div className="absolute top-2.5 right-3 z-30 flex items-center gap-1.5 px-2 py-0.5 rounded bg-[#071816]/90 border border-secondary/20 backdrop-blur-md pointer-events-none">
-              <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
+            <div className="absolute top-2.5 right-3 z-30 flex items-center gap-1.5 px-2 py-0.5 rounded bg-[#071816]/95 border border-secondary/20 pointer-events-none">
+              <span className="w-1.5 h-1.5 rounded-full bg-accent" />
               <span className="font-mono text-[8.5px] sm:text-[9px] uppercase tracking-widest text-secondary font-bold">
                 HOVER NODES TO TRACE FLOW
               </span>
             </div>
-            
-            {/* Grid background inside sandbox */}
-            <div 
-              className="absolute inset-0 pointer-events-none opacity-10"
-              style={{
-                backgroundImage: "radial-gradient(circle, #7FAEA6 1px, transparent 1px)",
-                backgroundSize: "20px 20px"
-              }}
-            />
 
-            {/* Glowing radial gradient backdrop */}
+            {/* Lightweight radial gradient backdrop */}
             <div 
-              className={`absolute w-44 h-44 blur-3xl opacity-20 pointer-events-none transition-colors duration-700 ${
-                activeMode === "traditional" ? "bg-accent" : activeMode === "healing" ? "bg-secondary" : "bg-[#52D3A2]"
-              }`}
+              className="absolute inset-0 pointer-events-none opacity-25 transition-opacity duration-500"
+              style={{
+                background: activeMode === "traditional"
+                  ? "radial-gradient(circle at center, rgba(224,154,141,0.35) 0%, transparent 65%)"
+                  : activeMode === "healing"
+                  ? "radial-gradient(circle at center, rgba(127,174,166,0.35) 0%, transparent 65%)"
+                  : "radial-gradient(circle at center, rgba(82,211,162,0.35) 0%, transparent 65%)"
+              }}
             />
 
             {/* SVG drawing containing ALL elements (paths, text labels, and glass nodes) */}
@@ -345,25 +341,25 @@ const About = () => {
                       <text x="380" y="108" textAnchor="middle" className="text-[9px] font-mono fill-secondary font-bold uppercase tracking-wider">3. Commit</text>
                     </g>
  
-                    {/* Glowing Pulses along active pathways */}
-                    {getPathStatus("client", "fastapi") !== "faded" && (
-                      <circle r={getPathStatus("client", "fastapi") === "highlighted" ? 3.5 : 3} fill="#7FAEA6">
-                        <animateMotion dur={getPathStatus("client", "fastapi") === "highlighted" ? "1.4s" : "2.4s"} repeatCount="indefinite" path="M 180 50 L 314 50" />
+                    {/* Glowing Pulses along hovered pathways */}
+                    {getPathStatus("client", "fastapi") === "highlighted" && (
+                      <circle r={3.5} fill="#7FAEA6">
+                        <animateMotion dur="1.4s" repeatCount="indefinite" path="M 180 50 L 314 50" />
                       </circle>
                     )}
-                    {getPathStatus("client", "stripe") !== "faded" && (
-                      <circle r={getPathStatus("client", "stripe") === "highlighted" ? 3.5 : 3} fill="#E09A8D">
-                        <animateMotion dur={getPathStatus("client", "stripe") === "highlighted" ? "1.4s" : "2.4s"} repeatCount="indefinite" path="M 120 70 L 120 144" />
+                    {getPathStatus("client", "stripe") === "highlighted" && (
+                      <circle r={3.5} fill="#E09A8D">
+                        <animateMotion dur="1.4s" repeatCount="indefinite" path="M 120 70 L 120 144" />
                       </circle>
                     )}
-                    {getPathStatus("stripe", "fastapi") !== "faded" && (
-                      <circle r={getPathStatus("stripe", "fastapi") === "highlighted" ? 3.5 : 3} fill="#52D3A2">
-                        <animateMotion dur={getPathStatus("stripe", "fastapi") === "highlighted" ? "1.4s" : "2.4s"} repeatCount="indefinite" path="M 180 160 L 314 62" />
+                    {getPathStatus("stripe", "fastapi") === "highlighted" && (
+                      <circle r={3.5} fill="#52D3A2">
+                        <animateMotion dur="1.4s" repeatCount="indefinite" path="M 180 160 L 314 62" />
                       </circle>
                     )}
-                    {getPathStatus("fastapi", "postgres") !== "faded" && (
-                      <circle r={getPathStatus("fastapi", "postgres") === "highlighted" ? 3.5 : 3} fill="#7FAEA6">
-                        <animateMotion dur={getPathStatus("fastapi", "postgres") === "highlighted" ? "1.4s" : "2.4s"} repeatCount="indefinite" path="M 380 70 L 380 144" />
+                    {getPathStatus("fastapi", "postgres") === "highlighted" && (
+                      <circle r={3.5} fill="#7FAEA6">
+                        <animateMotion dur="1.4s" repeatCount="indefinite" path="M 380 70 L 380 144" />
                       </circle>
                     )}
  
@@ -507,25 +503,25 @@ const About = () => {
                       <text x="332" y="88" textAnchor="middle" className="text-[10px] font-mono fill-[#52D3A2] font-bold uppercase tracking-wider">Save Data</text>
                     </g>
 
-                    {/* SVG Pulses traveling along paths */}
-                    {getPathStatus("trigger", "exception") !== "faded" && (
-                      <circle r={getPathStatus("trigger", "exception") === "highlighted" ? 4.0 : 3.5} fill="#7FAEA6">
-                        <animateMotion dur={getPathStatus("trigger", "exception") === "highlighted" ? "1.4s" : "2.4s"} repeatCount="indefinite" path="M 140 125 L 183 65" />
+                    {/* SVG Pulses traveling along hovered paths */}
+                    {getPathStatus("trigger", "exception") === "highlighted" && (
+                      <circle r={4.0} fill="#7FAEA6">
+                        <animateMotion dur="1.4s" repeatCount="indefinite" path="M 140 125 L 183 65" />
                       </circle>
                     )}
-                    {getPathStatus("exception", "healer") !== "faded" && (
-                      <circle r={getPathStatus("exception", "healer") === "highlighted" ? 4.0 : 3.5} fill="#E09A8D">
-                        <animateMotion dur={getPathStatus("exception", "healer") === "highlighted" ? "1.2s" : "2.0s"} repeatCount="indefinite" path="M 255 75 L 255 167" />
+                    {getPathStatus("exception", "healer") === "highlighted" && (
+                      <circle r={4.0} fill="#E09A8D">
+                        <animateMotion dur="1.2s" repeatCount="indefinite" path="M 255 75 L 255 167" />
                       </circle>
                     )}
-                    {getPathStatus("healer", "exception") !== "faded" && (
-                      <circle r={getPathStatus("healer", "exception") === "highlighted" ? 4.0 : 3.5} fill="#52D3A2">
-                        <animateMotion dur={getPathStatus("healer", "exception") === "highlighted" ? "1.2s" : "2.0s"} repeatCount="indefinite" path="M 245 175 L 245 83" />
+                    {getPathStatus("healer", "exception") === "highlighted" && (
+                      <circle r={4.0} fill="#52D3A2">
+                        <animateMotion dur="1.2s" repeatCount="indefinite" path="M 245 175 L 245 83" />
                       </circle>
                     )}
-                    {getPathStatus("exception", "success") !== "faded" && (
-                      <circle r={getPathStatus("exception", "success") === "highlighted" ? 4.0 : 3.5} fill="#52D3A2">
-                        <animateMotion dur={getPathStatus("exception", "success") === "highlighted" ? "1.4s" : "2.4s"} repeatCount="indefinite" path="M 310 55 L 353 115" />
+                    {getPathStatus("exception", "success") === "highlighted" && (
+                      <circle r={4.0} fill="#52D3A2">
+                        <animateMotion dur="1.4s" repeatCount="indefinite" path="M 310 55 L 353 115" />
                       </circle>
                     )}
 
@@ -646,20 +642,20 @@ const About = () => {
                       <text x="177" y="168" textAnchor="middle" className="text-[10px] font-mono fill-[#52D3A2] font-bold uppercase tracking-wider">3. Validate</text>
                     </g>
 
-                    {/* Data Pulses traveling along thinned paths */}
-                    {getPathStatus("supervisor", "researcher") !== "faded" && (
-                      <circle r={getPathStatus("supervisor", "researcher") === "highlighted" ? 4.0 : 3.5} fill="#7FAEA6">
-                        <animateMotion dur={getPathStatus("supervisor", "researcher") === "highlighted" ? "1.2s" : "2s"} repeatCount="indefinite" path="M 150 110 L 204 60 L 150 110" />
+                    {/* Data Pulses traveling along hovered paths */}
+                    {getPathStatus("supervisor", "researcher") === "highlighted" && (
+                      <circle r={4.0} fill="#7FAEA6">
+                        <animateMotion dur="1.2s" repeatCount="indefinite" path="M 150 110 L 204 60 L 150 110" />
                       </circle>
                     )}
-                    {getPathStatus("supervisor", "coder") !== "faded" && (
-                      <circle r={getPathStatus("supervisor", "coder") === "highlighted" ? 4.0 : 3.5} fill="#E09A8D">
-                        <animateMotion dur={getPathStatus("supervisor", "coder") === "highlighted" ? "1.0s" : "1.6s"} repeatCount="indefinite" path="M 150 125 L 342 125 L 150 125" />
+                    {getPathStatus("supervisor", "coder") === "highlighted" && (
+                      <circle r={4.0} fill="#E09A8D">
+                        <animateMotion dur="1.0s" repeatCount="indefinite" path="M 150 125 L 342 125 L 150 125" />
                       </circle>
                     )}
-                    {getPathStatus("supervisor", "verifier") !== "faded" && (
-                      <circle r={getPathStatus("supervisor", "verifier") === "highlighted" ? 4.0 : 3.5} fill="#52D3A2">
-                        <animateMotion dur={getPathStatus("supervisor", "verifier") === "highlighted" ? "1.4s" : "2.4s"} repeatCount="indefinite" path="M 150 140 L 204 190 L 150 140" />
+                    {getPathStatus("supervisor", "verifier") === "highlighted" && (
+                      <circle r={4.0} fill="#52D3A2">
+                        <animateMotion dur="1.4s" repeatCount="indefinite" path="M 150 140 L 204 190 L 150 140" />
                       </circle>
                     )}
 

@@ -22,19 +22,9 @@ import {
 import InteractiveButton from "@/components/ui/InteractiveButton";
 import CuteRobot from "@/components/ui/CuteRobot";
 
-export default function Contact() {
-  const [copiedEmail, setCopiedEmail] = useState(false);
-  const [submitted, setSubmitted] = useState(false);
-  const [purpose, setPurpose] = useState<"project" | "role">("project");
+function KarachiClock() {
   const [currentTime, setCurrentTime] = useState<string>("");
 
-  const [form, setForm] = useState({
-    name: "",
-    email: "",
-    message: ""
-  });
-
-  // Dynamic Karachi Live Time (UTC+5)
   useEffect(() => {
     const updateTime = () => {
       const options: Intl.DateTimeFormatOptions = {
@@ -46,9 +36,27 @@ export default function Contact() {
       setCurrentTime(new Intl.DateTimeFormat("en-US", options).format(new Date()));
     };
     updateTime();
-    const interval = setInterval(updateTime, 1000);
+    const interval = setInterval(updateTime, 15000);
     return () => clearInterval(interval);
   }, []);
+
+  return (
+    <span className="text-[#7FAEA6] font-extrabold text-sm md:text-base">
+      {currentTime || "09:08 PM"}
+    </span>
+  );
+}
+
+export default function Contact() {
+  const [copiedEmail, setCopiedEmail] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+  const [purpose, setPurpose] = useState<"project" | "role">("project");
+
+  const [form, setForm] = useState({
+    name: "",
+    email: "",
+    message: ""
+  });
 
   const handleCopyEmail = (e: React.MouseEvent) => {
     e.preventDefault();
@@ -92,7 +100,7 @@ export default function Contact() {
       {/* ══════════════════════════════════════════════════════════════════════ */}
       {/*  MAIN CARD CONTAINER WITH CUTE BAYMAX-FACE ANIMATED ROBOT (OPTION A)    */}
       {/* ══════════════════════════════════════════════════════════════════════ */}
-      <div className="relative bg-[#040E0D]/95 border border-[#7FAEA6]/30 rounded-[8px] shadow-2xl p-6 md:p-8 relative z-10">
+      <div className="relative bg-[#040E0D] border border-[#7FAEA6]/30 rounded-[8px] shadow-xl p-6 md:p-8 z-10">
 
         {/* Geometric Metallic Perimeter Lines */}
         <div className="absolute top-0 inset-x-10 h-[1.5px] bg-gradient-to-r from-transparent via-[#E09A8D]/70 via-[#7FAEA6]/70 to-transparent" />
@@ -234,9 +242,7 @@ export default function Contact() {
               </div>
               <div className="flex items-center gap-1.5 text-[#7FAEA6]">
                 <Clock className="w-4 h-4 text-[#7FAEA6]" />
-                <span className="text-[#7FAEA6] font-extrabold text-sm md:text-base">
-                  {currentTime || "09:08 PM"}
-                </span>
+                <KarachiClock />
               </div>
             </div>
 

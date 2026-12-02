@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 export default function Manifesto() {
   return (
-    <section className="w-full relative min-h-[660px] sm:min-h-[720px] md:min-h-[780px] lg:min-h-[820px] bg-[#EAF1ED] text-[#0B1F1D] overflow-hidden select-none border-y border-[#7FAEA6]/25 [background-image:radial-gradient(rgba(127,174,166,0.36)_1.25px,transparent_1.25px)] [background-size:26px_26px]">
+    <section className="w-full relative min-h-[660px] sm:min-h-[720px] md:min-h-[780px] lg:min-h-[820px] bg-[#EAF1ED] text-[#0B1F1D] overflow-hidden select-none border-y border-[#7FAEA6]/25">
 
       {/* ══════════════════════════════════════════════════════════════════════ */}
       {/* LEFT SIDE: HEADLINE (ALIGNED TO TOP)                                  */}
@@ -43,7 +43,7 @@ export default function Manifesto() {
         whileHover={{ y: -6, rotate: -1.5, transition: { duration: 0.35 } }}
         className="absolute right-[-15px] sm:right-[-25px] md:right-[-20px] bottom-[-44px] sm:bottom-[-50px] md:bottom-[-54px] w-[90%] sm:w-[70%] md:w-[58%] lg:w-[48%] z-10 transform -rotate-[3deg] origin-bottom-right cursor-default"
       >
-        <div className="rounded-tl-2xl sm:rounded-tl-3xl rounded-tr-xl overflow-hidden border-2 border-[#0B1F1D] bg-[#051513] shadow-[0_30px_90px_rgba(11,31,29,0.40)] relative group">
+        <div className="rounded-tl-2xl sm:rounded-tl-3xl rounded-tr-xl overflow-hidden border-2 border-[#0B1F1D] bg-[#051513] shadow-xl relative group">
 
           {/* Subtle Top Metallic Highlight Edge */}
           <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-[#7FAEA6] via-[#E09A8D] to-transparent pointer-events-none z-30" />
@@ -58,22 +58,19 @@ export default function Manifesto() {
 
             {/* Live Status Badge */}
             <div className="flex items-center gap-1.5 text-[9.5px] font-mono text-[#7FAEA6] tracking-widest uppercase font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
               <span>LIVE DISPATCH</span>
             </div>
           </div>
 
           {/* Deep Dark Window Screen Canvas (Extended Bottom Padding) */}
-          <div className="relative p-6 sm:p-8 md:p-10 pb-22 sm:pb-26 md:pb-30 overflow-hidden bg-gradient-to-br from-[#051614] via-[#081F1C] to-[#04100E] shadow-[inset_0_0_80px_rgba(0,0,0,0.7)]">
-
-            {/* Creative Glass Reflection Glare */}
-            <div className="absolute -top-24 -left-24 w-80 h-80 bg-gradient-to-br from-white/[0.06] via-transparent to-transparent transform -rotate-45 pointer-events-none" />
+          <div className="relative p-6 sm:p-8 md:p-10 pb-22 sm:pb-26 md:pb-30 overflow-hidden bg-gradient-to-br from-[#051614] via-[#081F1C] to-[#04100E]">
 
             {/* Subtle Horizon Glow Line */}
             <div className="absolute left-0 right-0 top-[35%] h-[1px] bg-gradient-to-r from-transparent via-[#7FAEA6]/30 to-transparent pointer-events-none" />
 
             {/* Creative Dual Concentric Geometric Radar Rings */}
-            <div className="absolute -right-14 sm:-right-20 md:-right-24 top-[14%] w-52 h-52 sm:w-64 sm:h-64 md:w-76 md:h-76 rounded-full border-[5px] sm:border-[7px] border-[#7FAEA6]/40 pointer-events-none shadow-[0_0_40px_rgba(127,174,166,0.15)]" />
+            <div className="absolute -right-14 sm:-right-20 md:-right-24 top-[14%] w-52 h-52 sm:w-64 sm:h-64 md:w-76 md:h-76 rounded-full border-[5px] sm:border-[7px] border-[#7FAEA6]/40 pointer-events-none" />
             <div className="absolute -right-10 sm:-right-16 md:-right-20 top-[18%] w-44 h-44 sm:w-56 sm:h-56 md:w-64 md:h-64 rounded-full border-[1.5px] border-dashed border-[#7FAEA6]/25 pointer-events-none" />
 
             {/* Pure Bold Heading */}

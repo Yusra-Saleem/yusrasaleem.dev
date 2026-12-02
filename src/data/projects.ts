@@ -54,8 +54,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
       { name: "OpenAI Agents SDK", iconName: "Cpu", color: "#52D3A2" },
       { name: "Next.js", iconName: "Globe", color: "#0070F3" }
     ],
-    screenshot: "/projects/resonance-churn.png",
-    secondaryScreenshot: "/projects/resonance-churn.png",
+    screenshot: "/projects/resonance-churn.webp",
+    secondaryScreenshot: "/projects/resonance-churn.webp",
     mockupStyle: "isometric-3d-tilted-deck",
     liveUrl: "https://github.com/Yusra-Saleem/openai-agent-sdk",
     githubUrl: "https://github.com/Yusra-Saleem/openai-agent-sdk"
@@ -78,8 +78,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
       { name: "PostgreSQL", iconName: "Database", color: "#3ECF8E" },
       { name: "Function Calling", iconName: "Code2", color: "#FF6D5A" }
     ],
-    screenshot: "/projects/agentia-cortex.png",
-    mobileScreenshot: "/projects/agentia-cortex.png",
+    screenshot: "/projects/agentia-cortex.webp",
+    mobileScreenshot: "/projects/agentia-cortex.webp",
     mockupStyle: "laptop-with-mobile-duo",
     liveUrl: "https://github.com/Yusra-Saleem/operator-one",
     githubUrl: "https://github.com/Yusra-Saleem/operator-one"
@@ -103,10 +103,10 @@ export const PROJECTS_DATA: ProjectItem[] = [
       { name: "Tailwind CSS", iconName: "Layers", color: "#38BDF8" },
       { name: "AWS Cloud", iconName: "Cpu", color: "#FF9900" }
     ],
-    screenshot: "/projects/quantum-ledger.png",
-    paperTopScreenshot: "/projects/quantum-ledger.png",
-    paperLeftScreenshot: "/projects/quantum-ledger.png",
-    paperRightScreenshot: "/projects/quantum-ledger.png",
+    screenshot: "/projects/quantum-ledger.webp",
+    paperTopScreenshot: "/projects/quantum-ledger.webp",
+    paperLeftScreenshot: "/projects/quantum-ledger.webp",
+    paperRightScreenshot: "/projects/quantum-ledger.webp",
     mockupStyle: "laptop-with-floating-papers",
     liveUrl: "https://github.com/Yusra-Saleem/elite-motors",
     githubUrl: "https://github.com/Yusra-Saleem/elite-motors"
@@ -130,7 +130,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
       { name: "RAG Pipeline", iconName: "Cpu", color: "#58B69B" },
       { name: "FastAPI", iconName: "Zap", color: "#0070F3" }
     ],
-    screenshot: "/projects/syntax-agent.png",
+    screenshot: "/projects/syntax-agent.webp",
     mockupStyle: "curved-3d-cyber-hud",
     liveUrl: "https://github.com/Yusra-Saleem/ai-robotics-book",
     githubUrl: "https://github.com/Yusra-Saleem/ai-robotics-book"

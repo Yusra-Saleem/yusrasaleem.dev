@@ -25,7 +25,7 @@ export default function CuteRobot() {
       <div 
         className="absolute top-8 sm:top-10 -left-24 sm:-left-28 z-40"
       >
-        <div className="relative px-3 py-1.5 bg-[#051513]/95 border border-[#7FAEA6]/50 rounded-full shadow-[0_4px_20px_rgba(0,0,0,0.5)] backdrop-blur-md flex items-center gap-1.5">
+        <div className="relative px-3 py-1.5 bg-[#051513] border border-[#7FAEA6]/50 rounded-full shadow-lg flex items-center gap-1.5">
           <span className="text-xs font-sans font-bold text-[#E5EBEA] tracking-wide whitespace-nowrap">
             Hi there! 👋
           </span>
@@ -40,16 +40,16 @@ export default function CuteRobot() {
       {/* ──────────────────────────────────────────────────────────────────── */}
       <motion.div
         animate={{
-          rotate: isClicked ? [-18, 12, -10, 0] : isHovered ? [-14, -6, -16] : [-12, -6, -14, -12],
-          y: isHovered ? [-10, -2, -10] : [-6, 0, -6],
+          rotate: isClicked ? [-18, 12, -10, 0] : isHovered ? [-14, -6, -16] : -10,
+          y: isHovered ? [-8, -2, -8] : 0,
           scale: isHovered ? 1.05 : 1,
         }}
         transition={{
-          repeat: isClicked ? 0 : Infinity,
-          duration: isHovered ? 1.5 : 3.5,
+          repeat: isHovered ? Infinity : 0,
+          duration: isHovered ? 1.4 : 0.4,
           ease: "easeInOut",
         }}
-        className="relative w-36 h-36 sm:w-44 sm:h-44 shrink-0 origin-bottom-right drop-shadow-[0_14px_32px_rgba(0,0,0,0.65)]"
+        className="relative w-36 h-36 sm:w-44 sm:h-44 shrink-0 origin-bottom-right"
       >
         <svg viewBox="0 0 200 200" className="w-full h-full overflow-visible">
           <defs>
@@ -82,23 +82,6 @@ export default function CuteRobot() {
               <stop offset="100%" stopColor="#ffffff" stopOpacity="0" />
             </linearGradient>
 
-            {/* Glowing Cyan Glow Filter */}
-            <filter id="cyanGlow" x="-30%" y="-30%" width="160%" height="160%">
-              <feGaussianBlur stdDeviation="3.5" result="blur" />
-              <feComposite in="SourceGraphic" in2="blur" operator="over" />
-            </filter>
-
-            {/* Soft Shadow Filter */}
-            <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="0" dy="4" stdDeviation="4" floodColor="#000000" floodOpacity="0.4" />
-            </filter>
-
-            {/* Ear Cup Metallic Gradient */}
-            <linearGradient id="earGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#ffffff" />
-              <stop offset="100%" stopColor="#94b2ac" />
-            </linearGradient>
-
             {/* Chest Code Emblem Background */}
             <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
               <stop offset="0%" stopColor="#0b2420" />
@@ -110,9 +93,9 @@ export default function CuteRobot() {
           {/* MOTION ACCENT LINES TOP-RIGHT (MATCHING SCREENSHOT)               */}
           {/* ══════════════════════════════════════════════════════════════════ */}
           <g id="MotionTicks" opacity="0.9">
-            <line x1="172" y1="52" x2="182" y2="44" stroke="#5eead4" strokeWidth="3" strokeLinecap="round" filter="url(#cyanGlow)" />
-            <line x1="178" y1="64" x2="190" y2="60" stroke="#5eead4" strokeWidth="3" strokeLinecap="round" filter="url(#cyanGlow)" />
-            <line x1="175" y1="76" x2="186" y2="78" stroke="#5eead4" strokeWidth="3" strokeLinecap="round" filter="url(#cyanGlow)" />
+            <line x1="172" y1="52" x2="182" y2="44" stroke="#5eead4" strokeWidth="3" strokeLinecap="round" />
+            <line x1="178" y1="64" x2="190" y2="60" stroke="#5eead4" strokeWidth="3" strokeLinecap="round" />
+            <line x1="175" y1="76" x2="186" y2="78" stroke="#5eead4" strokeWidth="3" strokeLinecap="round" />
           </g>
 
           {/* ══════════════════════════════════════════════════════════════════ */}
@@ -130,7 +113,8 @@ export default function CuteRobot() {
             {/* Antenna Base Ring */}
             <ellipse cx="132" cy="36" rx="5" ry="3" fill="#89a8a2" />
             {/* Glowing Cyan Tip Sphere */}
-            <circle cx="149" cy="15" r="5.5" fill="#5eead4" filter="url(#cyanGlow)" />
+            <circle cx="149" cy="15" r="8" fill="#5eead4" opacity="0.22" />
+            <circle cx="149" cy="15" r="5.5" fill="#5eead4" />
             <circle cx="147.5" cy="13.5" r="1.8" fill="#ffffff" />
           </g>
 
@@ -149,7 +133,6 @@ export default function CuteRobot() {
               fill="url(#white3D)"
               stroke="#7a9a94"
               strokeWidth="1.2"
-              filter="url(#softShadow)"
             />
 
             {/* ────────────────────────────────────────────────────────────── */}
@@ -160,7 +143,6 @@ export default function CuteRobot() {
               fill="url(#white3D)"
               stroke="#7a9a94"
               strokeWidth="1.3"
-              filter="url(#softShadow)"
             />
 
             {/* Right Hand: Enlarged Chubby Fingers Gripping / Resting on Card Edge */}
@@ -171,7 +153,7 @@ export default function CuteRobot() {
             </g>
 
             {/* Main Chubby Body Torso (RENDERED ON TOP OF ARMS TO COVER THEIR BASES) */}
-            <ellipse cx="100" cy="148" rx="46" ry="38" fill="url(#white3D)" filter="url(#softShadow)" />
+            <ellipse cx="100" cy="148" rx="46" ry="38" fill="url(#white3D)" />
             <ellipse cx="100" cy="148" rx="46" ry="38" fill="none" stroke="#7a9a94" strokeWidth="1.5" />
 
             {/* Chest Emblem: Pill Shape Container */}
@@ -184,7 +166,6 @@ export default function CuteRobot() {
               fill="url(#badgeGrad)"
               stroke="#5eead4"
               strokeWidth="1.8"
-              filter="url(#cyanGlow)"
             />
 
             {/* CODE SYMBOL: </ > (BRIGHT CYAN GLOWING MATCHING IMAGE) */}
@@ -227,14 +208,14 @@ export default function CuteRobot() {
             
             {/* LEFT EAR CUP / HEADPHONE */}
             <g id="LeftEar" transform="translate(42, 60)">
-              <ellipse cx="6" cy="16" rx="8" ry="14" fill="url(#earGrad)" stroke="#7a9a94" strokeWidth="1" />
-              <ellipse cx="4" cy="16" rx="4" ry="9" fill="#5eead4" filter="url(#cyanGlow)" />
+              <ellipse cx="6" cy="16" rx="8" ry="14" fill="#d7e4e1" stroke="#7a9a94" strokeWidth="1" />
+              <ellipse cx="4" cy="16" rx="4" ry="9" fill="#5eead4" />
             </g>
 
             {/* RIGHT EAR CUP / HEADPHONE */}
             <g id="RightEar" transform="translate(146, 60)">
-              <ellipse cx="6" cy="16" rx="8" ry="14" fill="url(#earGrad)" stroke="#7a9a94" strokeWidth="1" />
-              <ellipse cx="8" cy="16" rx="4" ry="9" fill="#5eead4" filter="url(#cyanGlow)" />
+              <ellipse cx="6" cy="16" rx="8" ry="14" fill="#d7e4e1" stroke="#7a9a94" strokeWidth="1" />
+              <ellipse cx="8" cy="16" rx="4" ry="9" fill="#5eead4" />
             </g>
 
             {/* MAIN WHITE HELMET SHELL */}
@@ -247,7 +228,6 @@ export default function CuteRobot() {
               fill="url(#white3D)"
               stroke="#7a9a94"
               strokeWidth="1.5"
-              filter="url(#softShadow)"
             />
 
             {/* Helmet Highlight Rim */}
@@ -291,7 +271,6 @@ export default function CuteRobot() {
                 stroke="#5eead4"
                 strokeWidth="4.5"
                 strokeLinecap="round"
-                filter="url(#cyanGlow)"
               />
 
               {/* Right Eye: Curved Crescent Arcs ^ */}
@@ -301,7 +280,6 @@ export default function CuteRobot() {
                 stroke="#5eead4"
                 strokeWidth="4.5"
                 strokeLinecap="round"
-                filter="url(#cyanGlow)"
               />
 
               {/* Cute Glowing Smile Line */}
@@ -311,7 +289,6 @@ export default function CuteRobot() {
                 stroke="#5eead4"
                 strokeWidth="3"
                 strokeLinecap="round"
-                filter="url(#cyanGlow)"
               />
             </g>
 
@@ -323,11 +300,11 @@ export default function CuteRobot() {
           <motion.g
             id="WavingHandTop"
             animate={{
-              rotate: isHovered ? [8, -12, 10, -8, 8] : [4, -4, 6, -2, 4],
+              rotate: isHovered || isClicked ? [8, -12, 10, -8, 8] : 4,
             }}
             transition={{
-              repeat: Infinity,
-              duration: isHovered ? 0.7 : 1.5,
+              repeat: isHovered || isClicked ? Infinity : 0,
+              duration: 0.7,
               ease: "easeInOut",
             }}
             style={{ transformOrigin: "28px 70px" }}
@@ -354,7 +331,6 @@ export default function CuteRobot() {
               stroke="#5eead4"
               strokeWidth="2.5"
               strokeLinecap="round"
-              filter="url(#cyanGlow)"
               opacity="0.8"
             />
           </motion.g>

@@ -153,7 +153,7 @@ export default function WhatIBuild() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start relative z-10">
         
         {/* LEFT COLUMN: EXECUTIVE HEADING & ACTION */}
-        <div className="lg:col-span-5 space-y-4 lg:sticky lg:top-28">
+        <div className="lg:col-span-5 space-y-4">
           <div className="flex items-center gap-3 mb-1">
             <div className="w-10 h-[1px] bg-gradient-to-r from-transparent to-[#E09A8D]" />
             <span className="text-[11px] font-space font-bold uppercase tracking-[0.3em] text-[#E09A8D]">
@@ -262,9 +262,9 @@ export default function WhatIBuild() {
             return (
               <div
                 key={item.id}
-                className={`relative bg-[#040E0D]/95 border rounded-[6px] transition-all duration-300 shadow-2xl backdrop-blur-xl overflow-hidden ${
+                className={`relative bg-[#040E0D] border rounded-[6px] transition-colors duration-200 shadow-lg overflow-hidden ${
                   isOpen
-                    ? "border-white/30 bg-[#061816]/95 ring-1 ring-white/10"
+                    ? "border-white/30 bg-[#061816] ring-1 ring-white/10"
                     : "border-white/10 hover:border-white/20"
                 }`}
               >

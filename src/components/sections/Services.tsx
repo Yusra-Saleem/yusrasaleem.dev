@@ -47,7 +47,7 @@ export default function Services() {
   const current = PROBLEM_SOLUTIONS[activeIdx];
 
   return (
-    <section className="w-full relative bg-[#EAF1ED] text-[#0B1F1D] py-10 sm:py-12 md:py-14 border-y border-[#7FAEA6]/25 overflow-hidden select-none [background-image:radial-gradient(rgba(127,174,166,0.36)_1.25px,transparent_1.25px)] [background-size:26px_26px]">
+    <section className="w-full relative bg-[#EAF1ED] text-[#0B1F1D] py-10 sm:py-12 md:py-14 border-y border-[#7FAEA6]/25 overflow-hidden select-none">
 
       <div className="w-full max-w-6xl mx-auto px-6 md:px-12 relative z-10">
 
@@ -142,11 +142,11 @@ export default function Services() {
             <AnimatePresence mode="wait">
               <motion.div
                 key={current.id}
-                initial={{ opacity: 0, y: 10, filter: "blur(4px)" }}
-                animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                exit={{ opacity: 0, y: -8, filter: "blur(4px)" }}
-                transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-                className="bg-white/95 backdrop-blur-sm border border-[#0B1F1D]/20 rounded-[6px] shadow-[0_10px_35px_rgba(11,31,29,0.06)] flex flex-col justify-between h-full p-5 sm:p-6 relative overflow-hidden space-y-4"
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -8 }}
+                transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+                className="bg-white border border-[#0B1F1D]/20 rounded-[6px] shadow-[0_10px_30px_rgba(11,31,29,0.06)] flex flex-col justify-between h-full p-5 sm:p-6 relative overflow-hidden space-y-4"
               >
                 {/* 1. ARCHITECTURAL INSET HAIRLINE FRAME (EQUAL ON ALL 4 SIDES) */}
                 <div className="absolute inset-[3px] border border-[#7FAEA6]/25 rounded-[4.5px] pointer-events-none z-10" />

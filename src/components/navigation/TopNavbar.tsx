@@ -22,12 +22,9 @@ export default function TopNavbar() {
   const [activeSection, setActiveSection] = useState("hero");
   const [scrolled, setScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [mounted, setMounted] = useState(false);
   const progressBarRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    setMounted(true);
-
     // High performance IntersectionObserver for active section tracking (0% scroll overhead)
     const observer = new IntersectionObserver(
       (entries) => {
@@ -90,13 +87,11 @@ export default function TopNavbar() {
     }
   };
 
-  if (!mounted) return null;
-
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 w-full ${
         scrolled
-          ? "bg-[#051513]/94 backdrop-blur-md py-3.5 sm:py-4 shadow-[0_6px_35px_rgba(0,0,0,0.55)] border-b border-[#7FAEA6]/15"
+          ? "bg-[#051513]/96 py-3.5 sm:py-4 shadow-[0_6px_30px_rgba(0,0,0,0.5)] border-b border-[#7FAEA6]/15"
           : "bg-transparent py-5 sm:py-6"
       }`}
     >
@@ -139,7 +134,7 @@ export default function TopNavbar() {
         </a>
 
         {/* 2. CENTER: FLOATING PILL CAPSULE WITH 6 ONE-WORD SECTIONS & COMFORTABLE SIZE */}
-        <nav className="hidden lg:flex items-center bg-[#051513]/90 border border-[#7FAEA6]/30 rounded-full p-1.5 shadow-[0_4px_25px_rgba(5,21,19,0.45)] backdrop-blur-md">
+        <nav className="hidden lg:flex items-center bg-[#051513]/95 border border-[#7FAEA6]/30 rounded-full p-1.5 shadow-[0_4px_20px_rgba(5,21,19,0.45)]">
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.id;
             return (
@@ -218,7 +213,7 @@ export default function TopNavbar() {
             transition={{ duration: 0.2 }}
             className="lg:hidden max-w-sm mx-auto px-4 pt-3 pb-2"
           >
-            <div className="bg-[#051513]/95 border border-[#7FAEA6]/25 rounded-2xl p-2.5 shadow-2xl backdrop-blur-xl flex flex-col gap-1.5">
+            <div className="bg-[#051513]/98 border border-[#7FAEA6]/25 rounded-2xl p-2.5 shadow-2xl flex flex-col gap-1.5">
               {NAV_ITEMS.map((item) => {
                 const isActive = activeSection === item.id;
                 return (

@@ -121,7 +121,7 @@ export default function Testimonials() {
         {/* ============================================================== */}
         {/* LEFT COLUMN: THEME HEADLINE (UNTOUCHED AS REQUESTED)           */}
         {/* ============================================================== */}
-        <div className="lg:col-span-5 lg:sticky lg:top-36 space-y-5">
+        <div className="lg:col-span-5 space-y-5">
 
           {/* Theme Signature Top Pill Line (Gradient lines + Sage tag) */}
           <div className="flex items-center gap-3">
@@ -193,7 +193,7 @@ export default function Testimonials() {
         <div
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}
-          className="lg:col-span-7 relative w-full pt-4 pb-12 [perspective:1400px]"
+          className="lg:col-span-7 relative w-full pt-4 pb-12"
         >
           {/* DECK CONTAINER */}
           <div className="relative w-full h-[400px] sm:h-[360px] md:h-[350px]">
@@ -204,46 +204,32 @@ export default function Testimonials() {
               const item = TESTIMONIALS_DATA[itemIdx];
               const isFront = pos === 0;
 
-              // EXACT STEPPED OFFSETS (Down and Right):
-              // Card 2 (Backmost):  x = 0,  y = 0,  zIndex = 10
-              // Card 1 (Middle):    x = 18, y = 28, zIndex = 20
-              // Card 0 (Frontmost): x = 36, y = 56, zIndex = 30
               let x = pos === 0 ? 36 : pos === 1 ? 18 : 0;
               let y = pos === 0 ? 56 : pos === 1 ? 28 : 0;
               let zIndex = 30 - pos * 10;
               let scale = 1;
-              let rotateX = 0;
-              let rotateY = 0;
-              let rotateZ = 0;
+              let rotate = 0;
 
-              // THE PROPER 3D PERSPECTIVE FLIP ANIMATION:
               if (isFront && flipState === "flipping-next") {
-                // Front card flips UP and back into 3D space:
-                y = -90;
+                y = -70;
                 x = 18;
-                rotateX = -26;
-                rotateZ = -3;
-                scale = 1.04;
+                rotate = -3;
+                scale = 1.03;
                 zIndex = 45;
               } else if (isFront && flipState === "flipping-prev") {
-                // Card pulls in reverse:
                 y = 80;
-                rotateX = 20;
                 scale = 0.98;
               }
 
               return (
                 <motion.div
                   key={item.id}
-                  layout
                   onClick={isFront ? handleNext : undefined}
                   animate={{
                     x,
                     y,
                     scale,
-                    rotateX,
-                    rotateY,
-                    rotateZ,
+                    rotate,
                   }}
                   transition={{
                     type: "spring",
@@ -254,9 +240,8 @@ export default function Testimonials() {
                   style={{
                     zIndex,
                     width: "calc(100% - 36px)",
-                    transformStyle: "preserve-3d",
                   }}
-                  className={`absolute top-0 left-0 rounded-xl border p-6 sm:p-7 md:p-8 shadow-xl backdrop-blur-md flex flex-col justify-between transition-colors duration-200 ${isFront
+                  className={`absolute top-0 left-0 rounded-xl border p-6 sm:p-7 md:p-8 shadow-xl flex flex-col justify-between transition-colors duration-200 ${isFront
                     ? "bg-[#0F2826] border-[#7FAEA6]/50 shadow-[0_12px_32px_rgba(0,0,0,0.45)] cursor-pointer hover:border-[#E09A8D]/70"
                     : pos === 1
                       ? "bg-[#0C2220] border-[#7FAEA6]/25 shadow-md pointer-events-none"

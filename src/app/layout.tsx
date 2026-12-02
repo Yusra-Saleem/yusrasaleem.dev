@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter, Cormorant_Garamond } from "next/font/google";
+import { Space_Grotesk, Inter } from "next/font/google";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -10,13 +10,6 @@ const spaceGrotesk = Space_Grotesk({
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
-});
-
-const cormorantGaramond = Cormorant_Garamond({
-  variable: "--font-serif",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-  style: ["normal", "italic"],
 });
 
 export const metadata: Metadata = {
@@ -80,7 +73,7 @@ const jsonLd = {
       "name": "Yusra Saleem",
       "jobTitle": "Full-Stack & AI Systems Engineer",
       "url": "https://yusrasaleem.dev",
-      "image": "https://yusrasaleem.dev/yusra_profile1.png",
+      "image": "https://yusrasaleem.dev/yusra_profile1.webp",
       "sameAs": [
         "https://github.com/Yusra-Saleem",
         "https://linkedin.com/in/yusra-saleem-dev",
@@ -118,7 +111,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${inter.variable} ${cormorantGaramond.variable} dark`}
+      className={`${spaceGrotesk.variable} ${inter.variable} dark`}
     >
       <body suppressHydrationWarning className="min-h-screen bg-background text-foreground selection:bg-accent selection:text-background antialiased relative">
         <script
