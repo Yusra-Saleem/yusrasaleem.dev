@@ -2,6 +2,8 @@
 
 import React from "react";
 import Image from "next/image";
+import { motion } from "framer-motion";
+import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export default function BrandReveal() {
   return (
@@ -10,9 +12,11 @@ export default function BrandReveal() {
     >
       {/* Editorial Subtitle */}
       <div className="w-full text-center py-4 sm:py-5 border-b border-[#0B1F1D]/10 relative z-20 bg-[#EAF1ED]">
-        <p className="text-[11px] sm:text-xs md:text-sm font-mono font-bold tracking-[0.25em] text-[#0B1F1D]/80 uppercase max-w-4xl mx-auto px-4 not-italic">
-          TURNING COMPLEX PROBLEMS INTO CLEAN, HIGH-PERFORMANCE DIGITAL SOLUTIONS
-        </p>
+        <ScrollReveal delay={0} distance={10} duration={0.45}>
+          <p className="text-[11px] sm:text-xs md:text-sm font-mono font-bold tracking-[0.25em] text-[#0B1F1D]/80 uppercase max-w-4xl mx-auto px-4 not-italic">
+            TURNING COMPLEX PROBLEMS INTO CLEAN, HIGH-PERFORMANCE DIGITAL SOLUTIONS
+          </p>
+        </ScrollReveal>
       </div>
 
       {/* Main Presentation Canvas (Light Theme): Compact Spacing, Crisp Silhouette, Giant Green Outline Text */}
@@ -35,37 +39,45 @@ export default function BrandReveal() {
           />
         </div>
 
-        {/* PRIMARY HEADLINE: EXTRA-LARGE, BOLD, NOT ITALIC, TRANSPARENT FILL, GREEN OUTLINE */}
+        {/* PRIMARY HEADLINE: OPPOSING EDITORIAL GLIDE & SUBTLE HOVER TINT */}
         <div className="relative z-20 flex flex-col items-center justify-center text-center px-4 max-w-6xl mx-auto w-full">
           <div className="space-y-0 sm:space-y-1 select-none w-full">
-            <h2
-              className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[112px] 2xl:text-[132px] font-black font-space tracking-tight uppercase leading-[0.88] block not-italic"
+            <motion.h2
+              initial={{ opacity: 0, x: -36 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, amount: 0.25 }}
+              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+              className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[112px] 2xl:text-[132px] font-black font-space tracking-tight uppercase leading-[0.88] block not-italic text-transparent hover:text-[#164E43]/15 transition-colors duration-300"
               style={{
                 WebkitTextStroke: "2.8px #164E43",
-                color: "transparent",
               }}
             >
               BUILT TO SCALE
-            </h2>
-            <h2
-              className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[112px] 2xl:text-[132px] font-black font-space tracking-tight uppercase leading-[0.88] block not-italic"
+            </motion.h2>
+            <motion.h2
+              initial={{ opacity: 0, x: 36 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, amount: 0.25 }}
+              transition={{ duration: 0.7, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+              className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[112px] 2xl:text-[132px] font-black font-space tracking-tight uppercase leading-[0.88] block not-italic text-transparent hover:text-[#164E43]/15 transition-colors duration-300"
               style={{
                 WebkitTextStroke: "2.8px #164E43",
-                color: "transparent",
               }}
             >
               BUILT TO LAST
-            </h2>
+            </motion.h2>
           </div>
 
-          {/* Clean Flat Editorial Sub-Line (Simple, human, no software/saas keywords) */}
-          <div className="mt-5 sm:mt-7 flex items-center justify-center gap-3 select-none">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#164E43]" />
-            <p className="text-[10px] sm:text-xs md:text-sm font-mono font-bold tracking-[0.25em] text-[#164E43] uppercase not-italic">
-              FAST EXECUTION • CLEAN ARCHITECTURE • REAL RESULTS
-            </p>
-            <span className="w-1.5 h-1.5 rounded-full bg-[#164E43]" />
-          </div>
+          {/* Clean Flat Editorial Sub-Line */}
+          <ScrollReveal delay={0.18} distance={12} duration={0.5}>
+            <div className="mt-5 sm:mt-7 flex items-center justify-center gap-3 select-none">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#164E43]" />
+              <p className="text-[10px] sm:text-xs md:text-sm font-mono font-bold tracking-[0.25em] text-[#164E43] uppercase not-italic">
+                FAST EXECUTION • CLEAN ARCHITECTURE • REAL RESULTS
+              </p>
+              <span className="w-1.5 h-1.5 rounded-full bg-[#164E43]" />
+            </div>
+          </ScrollReveal>
         </div>
 
       </div>

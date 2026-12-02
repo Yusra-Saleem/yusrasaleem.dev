@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowLeft, ArrowRight, Play, Pause, Sparkles, CheckCircle2, RotateCw } from "lucide-react";
+import ScrollReveal from "@/components/ui/ScrollReveal";
 
 interface Testimonial {
   id: string;
@@ -121,7 +122,7 @@ export default function Testimonials() {
         {/* ============================================================== */}
         {/* LEFT COLUMN: THEME HEADLINE (UNTOUCHED AS REQUESTED)           */}
         {/* ============================================================== */}
-        <div className="lg:col-span-5 space-y-5">
+        <ScrollReveal delay={0} className="lg:col-span-5 space-y-5">
 
           {/* Theme Signature Top Pill Line (Gradient lines + Sage tag) */}
           <div className="flex items-center gap-3">
@@ -185,16 +186,17 @@ export default function Testimonials() {
             </button>
           </div>
 
-        </div>
+        </ScrollReveal>
 
         {/* ============================================================== */}
-        {/* RIGHT COLUMN: 3D FLIP STEPPED DECK (SHARP ARCHITECTURAL CORNERS) */}
+        {/* RIGHT COLUMN: STEPPED CARD DECK (GPU-COMPOSITED)               */}
         {/* ============================================================== */}
-        <div
-          onMouseEnter={() => setIsPaused(true)}
-          onMouseLeave={() => setIsPaused(false)}
-          className="lg:col-span-7 relative w-full pt-4 pb-12"
-        >
+        <ScrollReveal delay={0.12} className="lg:col-span-7 relative w-full pt-4 pb-12">
+          <div
+            onMouseEnter={() => setIsPaused(true)}
+            onMouseLeave={() => setIsPaused(false)}
+            className="w-full"
+          >
           {/* DECK CONTAINER */}
           <div className="relative w-full h-[400px] sm:h-[360px] md:h-[350px]">
 
@@ -319,7 +321,8 @@ export default function Testimonials() {
             </button>
           </div>
 
-        </div>
+          </div>
+        </ScrollReveal>
 
       </div>
 

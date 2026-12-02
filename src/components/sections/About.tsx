@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import ScrollReveal from "@/components/ui/ScrollReveal";
 
 type SandboxMode = "traditional" | "healing" | "multiagent";
 
@@ -87,7 +88,7 @@ const About = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         
         {/* ==================== LEFT COLUMN: BIOGRAPHY & STACK ==================== */}
-        <div className="lg:col-span-5 space-y-8">
+        <ScrollReveal delay={0} className="lg:col-span-5 space-y-8">
 
 
           {/* Persona Header */}
@@ -163,10 +164,10 @@ const About = () => {
 
           </div>
 
-        </div>
+        </ScrollReveal>
 
         {/* ==================== RIGHT COLUMN: INTERACTIVE AGENT SANDBOX ==================== */}
-        <div className="lg:col-span-7 space-y-8 relative pl-2 lg:pl-6">
+        <ScrollReveal delay={0.12} className="lg:col-span-7 space-y-8 relative pl-2 lg:pl-6">
           
           {/* Header */}
           <div className="space-y-2">
@@ -749,9 +750,9 @@ const About = () => {
               {activeMode === "traditional" && (
                 <motion.div
                   key="desc-traditional"
-                  initial={{ opacity: 0, x: -10, filter: "blur(4px)" }}
-                  animate={{ opacity: 1, x: 0, filter: "blur(0px)" }}
-                  exit={{ opacity: 0, x: 10, filter: "blur(4px)" }}
+                  initial={{ opacity: 0, x: -10 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: 10 }}
                   transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
                   className="space-y-2 font-sans relative z-10"
                 >
@@ -777,9 +778,9 @@ const About = () => {
               {activeMode === "healing" && (
                 <motion.div
                   key="desc-healing"
-                  initial={{ opacity: 0, x: -10, filter: "blur(4px)" }}
-                  animate={{ opacity: 1, x: 0, filter: "blur(0px)" }}
-                  exit={{ opacity: 0, x: 10, filter: "blur(4px)" }}
+                  initial={{ opacity: 0, x: -10 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: 10 }}
                   transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
                   className="space-y-2 font-sans relative z-10"
                 >
@@ -805,9 +806,9 @@ const About = () => {
               {activeMode === "multiagent" && (
                 <motion.div
                   key="desc-multiagent"
-                  initial={{ opacity: 0, x: -10, filter: "blur(4px)" }}
-                  animate={{ opacity: 1, x: 0, filter: "blur(0px)" }}
-                  exit={{ opacity: 0, x: 10, filter: "blur(4px)" }}
+                  initial={{ opacity: 0, x: -10 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: 10 }}
                   transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
                   className="space-y-2 font-sans relative z-10"
                 >
@@ -832,7 +833,7 @@ const About = () => {
             </AnimatePresence>
           </div>
 
-        </div>
+        </ScrollReveal>
 
       </div>
     </div>

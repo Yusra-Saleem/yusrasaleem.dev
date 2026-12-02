@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, ChevronDown, Check } from "lucide-react";
 import InteractiveButton from "@/components/ui/InteractiveButton";
 import { InfiniteSlider } from "@/components/ui/InfiniteSlider";
+import ScrollReveal from "@/components/ui/ScrollReveal";
 
 interface BuildCapability {
   id: string;
@@ -153,7 +154,7 @@ export default function WhatIBuild() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start relative z-10">
         
         {/* LEFT COLUMN: EXECUTIVE HEADING & ACTION */}
-        <div className="lg:col-span-5 space-y-4">
+        <ScrollReveal delay={0} className="lg:col-span-5 space-y-4">
           <div className="flex items-center gap-3 mb-1">
             <div className="w-10 h-[1px] bg-gradient-to-r from-transparent to-[#E09A8D]" />
             <span className="text-[11px] font-space font-bold uppercase tracking-[0.3em] text-[#E09A8D]">
@@ -252,10 +253,10 @@ export default function WhatIBuild() {
               </InfiniteSlider>
             </div>
           </div>
-        </div>
+        </ScrollReveal>
 
         {/* RIGHT COLUMN: HIGH-CONVERTING EXECUTIVE DROPDOWNS */}
-        <div className="lg:col-span-7 space-y-3.5">
+        <ScrollReveal delay={0.12} className="lg:col-span-7 space-y-3.5">
           {capabilities.map((item, index) => {
             const isOpen = openIndex === index;
 
@@ -350,7 +351,7 @@ export default function WhatIBuild() {
               </div>
             );
           })}
-        </div>
+        </ScrollReveal>
 
       </div>
 
