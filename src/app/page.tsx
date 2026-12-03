@@ -24,7 +24,7 @@ export default function Page() {
       <main className="relative z-10 w-full pt-14">
         
         {/* Section 1: Hero (Overview Intro) */}
-        <section id="hero" className="min-h-[72vh] w-full flex items-center justify-center py-6 px-6 md:px-12 border-b border-secondary/5">
+        <section id="hero" className="w-full flex items-center justify-center pt-2 pb-4 px-6 md:px-12 border-b border-secondary/5">
           <Hero />
         </section>
 

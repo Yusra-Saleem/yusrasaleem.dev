@@ -12,7 +12,7 @@ const NAV_ITEMS: NavItem[] = [
   { id: "solutions", label: "About" },
   { id: "services", label: "Services" },
   { id: "projects", label: "Projects" },
-  { id: "contact", label: "Contact" },
+  { id: "contact", label: "Work Together" },
 ];
 
 export default function TopNavbar() {
