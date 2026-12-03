@@ -16,29 +16,29 @@ const PROBLEM_SOLUTIONS: ProblemSolution[] = [
     id: "manual-tasks",
     title: "Repetitive Copy-Pasting & Manual Tasks",
     target: "For Operations, Sales & Admin Teams",
-    problem: "Teams lose hours every week copying leads, updating spreadsheets, and moving information between tools by hand, which often creates mistakes and delays.",
-    solution: "I build background Python and n8n workflows that read incoming data, validate fields, and update your tools automatically without manual data entry."
+    problem: "Your team spends hours every week copying leads, updating spreadsheets, and moving details between apps by hand, which slows work down and causes avoidable mistakes.",
+    solution: "I set up automated workflows that read incoming leads, check the details, and update your spreadsheets and business tools for you without manual typing."
   },
   {
     id: "ai-crashing",
-    title: "Unreliable AI Scripts Failing on Real Data",
-    target: "For Founders & Technical Teams",
-    problem: "Basic LLM prompts often return broken formatting or unexpected text when real users test them, causing errors in databases and frontend pages.",
-    solution: "I use Pydantic schemas, OpenAI Agents SDK guardrails, and clear fallback checks so AI outputs stay structured and safe for your database."
+    title: "Unreliable AI Tools Breaking Your Workflow",
+    target: "For Founders & Growing Teams",
+    problem: "Simple AI chat setups often misunderstand messy customer messages or reply in the wrong format, causing broken records and extra cleanup work for your staff.",
+    solution: "I build AI tools with built-in checks and backup rules so every output stays clean, accurate, and safe for your customer records and live workflows."
   },
   {
     id: "tools-sync",
-    title: "Tools Not Syncing (Payments, CMS & Databases)",
-    target: "For E-Commerce & Web Businesses",
-    problem: "Customer orders, product updates, and form submissions stay stuck in separate platforms when your website, CMS, and database are not connected.",
-    solution: "I connect Next.js, Sanity CMS, Stripe webhooks, and PostgreSQL with clean backend APIs so orders, content, and user records stay in sync."
+    title: "Website, Store & Customer Lists Out of Sync",
+    target: "For Online Stores & Service Businesses",
+    problem: "Orders, contact form inquiries, and product updates get stuck in separate places when your website, checkout, and customer list do not talk to each other.",
+    solution: "I connect your website, store catalog, payments, and customer records together so every new order or inquiry updates automatically in one place."
   },
   {
     id: "after-hours-leads",
-    title: "Slow Manual Search Through Docs & Inquiries",
-    target: "For Product & Documentation Teams",
-    problem: "Visitors and team members struggle to find answers inside large PDFs, guides, and multi-page documentation when everything requires manual searching.",
-    solution: "I build Qdrant vector search and FastAPI chat assistants that index your documents and return direct answers with matching source references."
+    title: "Visitors Struggling to Find Answers Quickly",
+    target: "For Product, Support & Docs Teams",
+    problem: "Clients and staff waste time scrolling through long manuals, PDFs, or multi-page guides whenever they just need one quick, clear answer.",
+    solution: "I add a smart assistant trained on your own company documents and guides so visitors can ask questions in plain language and get the right answer right away."
   }
 ];
 

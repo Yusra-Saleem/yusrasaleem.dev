@@ -12,7 +12,6 @@ interface BuildCapability {
   aiFirst?: boolean;
   accent: string;
   description: string;
-  tools: string[];
 }
 
 const capabilities: BuildCapability[] = [
@@ -22,8 +21,7 @@ const capabilities: BuildCapability[] = [
     aiFirst: true,
     accent: "#E09A8D",
     description:
-      "I build and run AI agents that work around the clock, finding leads, qualifying prospects, handling follow-ups, and triggering actions automatically. Using n8n, OpenAI Agents SDK, and MCP, I connect multi-step tools so tasks run reliably without constant manual checks.",
-    tools: ["OpenAI Agents SDK", "MCP", "n8n", "Python", "FastAPI"],
+      "I build AI assistants that work around the clock, qualifying incoming leads, answering questions, handling follow-ups, and updating your team without constant manual supervision.",
   },
   {
     id: "ai-workflow",
@@ -31,24 +29,21 @@ const capabilities: BuildCapability[] = [
     aiFirst: true,
     accent: "#7FAEA6",
     description:
-      "I connect your databases, webhooks, emails, and document pipelines using FastAPI, Pydantic, and n8n, removing repetitive manual work and keeping your records updated across tools.",
-    tools: ["FastAPI", "Pydantic", "Qdrant Vector DB", "n8n", "PostgreSQL"],
+      "I connect your forms, emails, spreadsheets, and internal tools so repetitive daily tasks run automatically in the background and nothing slips through the cracks.",
   },
   {
     id: "frontend-dev",
     title: "Front End Development",
     accent: "#7FAEA6",
     description:
-      "I build responsive, clean React 19 and Next.js 15 web applications using TypeScript, Tailwind CSS, and Shadcn UI, focusing on fast loading, accessible layouts, and smooth interactions.",
-    tools: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Shadcn UI", "Framer Motion"],
+      "I build fast, mobile-friendly websites and dashboards with clean layouts and smooth interactions so visitors stay engaged and find what they need quickly.",
   },
   {
     id: "ecommerce-dev",
     title: "E-Commerce Web Development",
     accent: "#E09A8D",
     description:
-      "I develop full-stack online stores and marketplace platforms with Next.js, Sanity CMS for product catalogs, NextAuth user accounts, cart management, and Stripe checkout integration.",
-    tools: ["Next.js 15", "Sanity CMS", "Stripe", "PostgreSQL", "Prisma ORM"],
+      "I create online stores and booking portals where you can easily manage products, track customer orders, and accept secure online payments without hassle.",
   },
   {
     id: "ai-interfaces",
@@ -56,16 +51,14 @@ const capabilities: BuildCapability[] = [
     aiFirst: true,
     accent: "#7FAEA6",
     description:
-      "I add document search assistants and OCR tools directly into web apps and Docusaurus portals using Qdrant vector search, FastEmbed, Gemini API, and Chainlit.",
-    tools: ["Qdrant DB", "FastEmbed", "Docusaurus", "Gemini API", "Streamlit"],
+      "I add smart chat assistants and document lookup tools directly into your website or knowledge portal so customers and staff get instant answers from your files.",
   },
   {
     id: "landing-branding",
     title: "Landing Pages & Branding Websites",
     accent: "#E09A8D",
     description:
-      "I build clean editorial landing pages, agency sites, and developer portfolios with custom typography, structured SEO metadata, and fast deployments on Vercel.",
-    tools: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+      "I build clear, high-trust company websites and product landing pages structured to explain your value fast and turn visitors into booked calls or inquiries.",
   },
 ];
 
@@ -150,7 +143,7 @@ export default function WhatIBuild() {
           </h2>
 
           <p className="text-xs md:text-sm text-foreground/75 font-sans leading-relaxed max-w-md">
-            Practical AI agents, workflow automation, document search engines, and full-stack Next.js web applications built with my verified GitHub stack.
+            Websites, online stores, and AI automation built to save your team hours every week and turn visitors into clients.
           </p>
 
           <div className="pt-1">
@@ -294,21 +287,10 @@ export default function WhatIBuild() {
                       transition={{ duration: 0.22, ease: "easeInOut" }}
                       className="overflow-hidden border-t border-white/10 bg-black/35"
                     >
-                      <div className="px-5 py-4 space-y-3">
+                      <div className="px-5 py-4">
                         <p className="text-[13px] text-foreground/85 leading-relaxed font-sans">
                           {item.description}
                         </p>
-
-                        <div className="flex flex-wrap gap-1.5 pt-1">
-                          {item.tools.map((tool) => (
-                            <span
-                              key={tool}
-                              className="px-2.5 py-1 rounded-[4px] bg-[#0B1F1D] border border-white/10 text-[10.5px] font-mono text-secondary/90 font-medium"
-                            >
-                              {tool}
-                            </span>
-                          ))}
-                        </div>
                       </div>
                     </motion.div>
                   )}

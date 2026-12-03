@@ -86,7 +86,7 @@ const Hero = () => {
             Agents
           </h1>
           <p className="text-[13.5px] text-foreground/95 leading-relaxed font-sans max-w-[320px]">
-            I build practical multi-agent workflows, document search systems, and full-stack web applications using Next.js, FastAPI, and PostgreSQL.
+            I build fast websites, online stores, and practical AI assistants that handle busywork and keep your business running smoothly.
           </p>
         </motion.div>
 
@@ -185,7 +185,7 @@ const Hero = () => {
             </motion.span>
           </h1>
           <p className="text-[13.5px] text-foreground/90 leading-relaxed font-sans max-w-xs mx-auto">
-            I build practical multi-agent workflows, document search systems, and full-stack web applications using Next.js, FastAPI, and PostgreSQL.
+            I build fast websites, online stores, and practical AI assistants that handle busywork and keep your business running smoothly.
           </p>
         </div>
         <div className="flex gap-4 items-center">
@@ -221,7 +221,7 @@ const Hero = () => {
         {/* Middle: Animated status text */}
         <div className="h-6 flex items-center flex-grow px-0 md:px-6 overflow-hidden">
           <span className="font-mono text-[11px] text-secondary/95 tracking-wide block truncate font-bold uppercase animate-text-slide">
-            FOCUS: AI AGENT WORKFLOWS • DOCUMENT RAG SYSTEMS • NEXT.JS &amp; FASTAPI APPS
+            FOCUS: BUSINESS AUTOMATION • CUSTOM WEBSITES • AI ASSISTANTS • CLIENT PORTALS
           </span>
         </div>
         

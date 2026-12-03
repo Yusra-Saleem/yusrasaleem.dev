@@ -110,13 +110,13 @@ const About = () => {
           {/* Design Philosophy Quote */}
           <div className="relative pl-4 border-l-2 border-accent/40 py-1">
             <p className="text-sm italic font-sans text-foreground/90 leading-relaxed">
-              &ldquo;Good software should feel simple for the user while handling complex workflows reliably behind the scenes.&rdquo;
+              &ldquo;Good software should feel effortless for your customers while taking repetitive work off your team every single day.&rdquo;
             </p>
           </div>
 
           {/* Biography */}
           <p className="text-[13.5px] text-foreground/90 leading-relaxed font-sans font-normal">
-            I build software that automates repetitive business tasks and solves everyday operational problems. My focus is <span className="text-accent font-semibold">full-stack web applications</span> in Next.js, TypeScript, and PostgreSQL, alongside <span className="text-secondary font-bold">practical AI agents</span> built with Python, FastAPI, and the OpenAI Agents SDK. Instead of fragile demos, I write clean code with proper validation and clear workflows that teams can depend on.
+            I help businesses and growing teams replace slow manual work with clean software. Whether you need a <span className="text-accent font-semibold">modern company website or online store</span> that brings in customers, or <span className="text-secondary font-bold">smart AI workflows</span> that sort inquiries, read documents, and update records for you, I build reliable systems that fit right into how you work.
           </p>
 
           {/* ── Stat Chips: Experience + Availability ── */}
@@ -177,7 +177,7 @@ const About = () => {
               Autonomous Workflows
             </h3>
             <p className="text-xs text-foreground/90 leading-relaxed font-normal">
-              Switch between modes to see how full-stack web apps, validated AI fallback loops, and coordinated agent workflows handle tasks step by step.
+              Switch between tabs to see how everyday business websites, error-checked AI assistants, and coordinated task helpers keep work moving smoothly.
             </p>
           </div>
 
@@ -769,7 +769,7 @@ const About = () => {
                     </span>
                   </div>
                   <p className="text-[13px] text-foreground/80 leading-[1.7] font-light pr-8">
-                    <span className="text-foreground font-semibold border-b border-accent/25 pb-[1px]">Clean full-stack architecture</span> linking frontend, backend, and database layers. Next.js renders the interface, FastAPI handles API routes and validation, and PostgreSQL stores transactions safely.
+                    <span className="text-foreground font-semibold border-b border-accent/25 pb-[1px]">Connected website and payment flow</span> that works reliably for your customers. Visitors browse fast pages, complete checkouts securely, and every order is saved accurately.
                   </p>
                 </motion.div>
               )}
@@ -825,7 +825,7 @@ const About = () => {
                     </span>
                   </div>
                   <p className="text-[13px] text-foreground/80 leading-[1.7] font-light pr-8">
-                    <span className="text-[#52D3A2] font-semibold border-b border-[#52D3A2]/25 pb-[1px]">Multi-agent handoffs</span> managed by a triage agent. Separate agents focus on lookup, drafting, and final checks using OpenAI Agents SDK to <span className="text-foreground font-semibold border-b border-white/20 pb-[1px]">verify outputs before delivery</span>.
+                    <span className="text-[#52D3A2] font-semibold border-b border-[#52D3A2]/25 pb-[1px]">Focused AI teamwork</span> led by one smart coordinator. Separate helpers look up your info, prepare the reply or update, and run a <span className="text-foreground font-semibold border-b border-white/20 pb-[1px]">quick accuracy check</span> before finishing the job.
                   </p>
                 </motion.div>
               )}
