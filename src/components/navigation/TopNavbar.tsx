@@ -112,13 +112,34 @@ export default function TopNavbar() {
       </div>
 
       <div className="max-w-6xl mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
-        {/* LEFT: EXECUTIVE WORDMARK */}
+        {/* LEFT: BORDERLESS Y SIGN + | DIVIDER + EXECUTIVE WORDMARK */}
         <a
           href="#hero"
           onClick={(e) => handleNavClick(e, "hero")}
-          className="select-none cursor-pointer font-space font-semibold text-[16px] tracking-[-0.02em] text-[#E5EBEA] hover:text-[#7FAEA6] transition-colors"
+          className="flex items-center gap-3 group select-none cursor-pointer shrink-0"
         >
-          Yusra Saleem
+          <svg
+            viewBox="0 0 24 24"
+            className="w-5 h-5 fill-none stroke-current stroke-[2.2] text-[#7FAEA6] group-hover:text-[#E09A8D] transition-colors shrink-0"
+          >
+            <path
+              d="M6 6L12 13.5L18 6"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M12 13.5V19.5"
+              strokeLinecap="round"
+              className="stroke-[#E09A8D]"
+            />
+          </svg>
+          <span
+            aria-hidden="true"
+            className="h-4 w-[1.5px] bg-[#7FAEA6]/40 shrink-0"
+          />
+          <span className="font-space font-semibold text-[16px] tracking-[-0.02em] text-[#E5EBEA] group-hover:text-[#7FAEA6] transition-colors">
+            Yusra Saleem
+          </span>
         </a>
 
         {/* RIGHT (DESKTOP): CLEAN OPEN EDITORIAL LINKS */}
