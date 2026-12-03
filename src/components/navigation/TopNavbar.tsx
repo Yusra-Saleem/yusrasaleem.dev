@@ -87,7 +87,7 @@ export default function TopNavbar() {
     if (id === "hero" && window.scrollY < 40) return;
     const targetElement = document.getElementById(id);
     if (targetElement) {
-      const yOffset = -72;
+      const yOffset = -68;
       const y =
         targetElement.getBoundingClientRect().top + window.scrollY + yOffset;
       window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
@@ -96,38 +96,36 @@ export default function TopNavbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 w-full transition-colors duration-250 ${
         scrolled
-          ? "bg-[#04100E] border-b border-[#7FAEA6]/20 shadow-[0_10px_32px_rgba(0,0,0,0.55)] py-3"
-          : "bg-transparent py-4 sm:py-5"
+          ? "bg-[#04100E] border-b border-white/10 shadow-[0_8px_28px_rgba(0,0,0,0.4)]"
+          : "bg-transparent border-b border-white/[0.06]"
       }`}
     >
-      {/* Subtle bottom GPU scroll progress line */}
-      <div className="absolute bottom-0 left-0 right-0 h-[1.5px] bg-transparent overflow-hidden pointer-events-none">
+      {/* Subtle 1px scroll progress hairline */}
+      <div className="absolute bottom-0 left-0 right-0 h-[1px] bg-transparent overflow-hidden pointer-events-none">
         <div
           ref={progressBarRef}
-          className="h-full w-full bg-gradient-to-r from-[#7FAEA6] via-[#E09A8D] to-[#7FAEA6] origin-left will-change-transform"
+          className="h-full w-full bg-gradient-to-r from-[#7FAEA6] to-[#E09A8D] origin-left will-change-transform"
           style={{ transform: "scaleX(0)" }}
         />
       </div>
 
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12 flex items-center justify-between gap-4">
-        {/* LEFT: PURE TYPOGRAPHIC BRAND WORDMARK (No sign/icon) */}
+      <div className="max-w-6xl mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
+        {/* LEFT: EXECUTIVE WORDMARK */}
         <a
           href="#hero"
           onClick={(e) => handleNavClick(e, "hero")}
-          className="select-none cursor-pointer shrink-0 font-space font-extrabold text-[14px] sm:text-[15px] tracking-[0.34em] text-[#E5EBEA] uppercase hover:text-[#7FAEA6] transition-colors py-1"
+          className="select-none cursor-pointer font-space font-semibold text-[16px] tracking-[-0.02em] text-[#E5EBEA] hover:text-[#7FAEA6] transition-colors"
         >
-          YUSRA
+          Yusra Saleem
         </a>
 
-        {/* RIGHT (DESKTOP): FLOATING ARCHITECTURAL NAV RAIL */}
+        {/* RIGHT (DESKTOP): CLEAN OPEN EDITORIAL LINKS */}
         <nav
           aria-label="Primary"
-          className="hidden lg:flex items-center gap-1 relative isolate bg-[#061816]/95 border border-[#7FAEA6]/25 rounded-[6px] p-1 shadow-[0_8px_24px_rgba(0,0,0,0.4)]"
+          className="hidden md:flex items-center gap-8 relative isolate"
         >
-          <div className="pointer-events-none absolute top-0 inset-x-5 h-[1px] bg-gradient-to-r from-transparent via-[#7FAEA6]/45 to-transparent" />
-
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.id;
             return (
@@ -135,62 +133,65 @@ export default function TopNavbar() {
                 key={item.id}
                 href={`#${item.id}`}
                 onClick={(e) => handleNavClick(e, item.id)}
-                className={`relative px-3.5 py-1.5 text-[13px] font-space font-semibold tracking-[0.01em] rounded-[4px] transition-colors duration-200 select-none cursor-pointer shrink-0 ${
+                className={`relative py-2 text-[13.5px] font-sans font-medium transition-colors duration-200 select-none cursor-pointer ${
                   isActive
                     ? "text-[#E5EBEA]"
-                    : "text-[#E5EBEA]/70 hover:text-[#7FAEA6]"
+                    : "text-[#C9D8D5]/70 hover:text-[#E5EBEA]"
                 }`}
               >
+                <span>{item.label}</span>
                 {isActive && (
                   <motion.div
-                    layoutId="topActiveTab"
+                    layoutId="cleanNavUnderline"
                     transition={{
                       type: "spring",
                       stiffness: 420,
-                      damping: 32,
+                      damping: 34,
                     }}
-                    className="absolute inset-0 z-0 bg-[#0F2C29] border border-[#7FAEA6]/40 rounded-[4px] flex justify-center items-end overflow-hidden shadow-xs"
-                  >
-                    <span className="w-5 h-[2px] bg-gradient-to-r from-[#E09A8D] to-[#7FAEA6]" />
-                  </motion.div>
+                    className="absolute bottom-0 inset-x-0 h-[1.5px] bg-[#E09A8D]"
+                  />
                 )}
-                <span className="relative z-10">{item.label}</span>
               </a>
             );
           })}
         </nav>
 
-        {/* MOBILE & TABLET MENU TRIGGER */}
+        {/* MOBILE MENU TOGGLE */}
         <button
           type="button"
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          className="lg:hidden w-9 h-9 rounded-[6px] border border-[#7FAEA6]/35 bg-[#061816] flex flex-col items-center justify-center gap-1.5 text-[#7FAEA6] hover:border-[#E09A8D] hover:text-[#E09A8D] transition-colors cursor-pointer"
+          onClick={() => setIsMobileMenuOpen((prev) => !prev)}
+          className="md:hidden py-1.5 text-[13px] font-space font-medium text-[#E5EBEA]/85 hover:text-[#E09A8D] transition-colors cursor-pointer select-none flex items-center gap-2"
           aria-label="Toggle Navigation"
+          aria-expanded={isMobileMenuOpen}
         >
-          <span
-            className={`w-4 h-[1.5px] bg-current transition-transform duration-200 ${
-              isMobileMenuOpen ? "rotate-45 translate-y-[3px]" : ""
-            }`}
-          />
-          <span
-            className={`w-4 h-[1.5px] bg-current transition-transform duration-200 ${
-              isMobileMenuOpen ? "-rotate-45 -translate-y-[3px]" : ""
-            }`}
-          />
+          <span>{isMobileMenuOpen ? "Close" : "Menu"}</span>
+          <span className="flex flex-col justify-center gap-[4px] w-4">
+            <span
+              className={`w-4 h-[1.5px] bg-current transition-transform duration-200 ${
+                isMobileMenuOpen ? "rotate-45 translate-y-[2.75px]" : ""
+              }`}
+            />
+            <span
+              className={`w-4 h-[1.5px] bg-current transition-transform duration-200 ${
+                isMobileMenuOpen ? "-rotate-45 -translate-y-[2.75px]" : ""
+              }`}
+            />
+          </span>
         </button>
       </div>
 
-      {/* MOBILE DROPDOWN PANEL */}
+      {/* MOBILE CLEAN DROPDOWN */}
       <AnimatePresence>
         {isMobileMenuOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -8 }}
+          <motion.nav
+            aria-label="Mobile Navigation"
+            initial={{ opacity: 0, y: -6 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.18 }}
-            className="lg:hidden bg-[#04100E] border-t border-white/10 border-b border-[#7FAEA6]/25 px-5 py-3 shadow-[0_18px_40px_rgba(0,0,0,0.75)] mt-2"
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.16 }}
+            className="md:hidden bg-[#04100E] border-t border-white/10 border-b border-white/15 px-6 py-4 shadow-[0_16px_40px_rgba(0,0,0,0.65)]"
           >
-            <div className="max-w-md mx-auto flex flex-col gap-1">
+            <div className="flex flex-col gap-1">
               {NAV_ITEMS.map((item) => {
                 const isActive = activeSection === item.id;
                 return (
@@ -198,21 +199,18 @@ export default function TopNavbar() {
                     key={item.id}
                     href={`#${item.id}`}
                     onClick={(e) => handleNavClick(e, item.id)}
-                    className={`px-4 py-2.5 rounded-[5px] font-space text-[13px] font-semibold transition-colors flex items-center justify-between ${
+                    className={`py-2.5 text-[14px] font-sans font-medium transition-colors flex items-center justify-between border-b border-white/[0.05] last:border-b-0 ${
                       isActive
-                        ? "bg-[#0F2C29] border border-[#7FAEA6]/35 text-[#E09A8D]"
-                        : "text-[#E5EBEA]/80 hover:text-[#7FAEA6] hover:bg-white/[0.04]"
+                        ? "text-[#E09A8D]"
+                        : "text-[#E5EBEA]/80 hover:text-[#E5EBEA]"
                     }`}
                   >
                     <span>{item.label}</span>
-                    {isActive && (
-                      <span className="w-5 h-[2px] rounded-full bg-gradient-to-r from-[#E09A8D] to-[#7FAEA6]" />
-                    )}
                   </a>
                 );
               })}
             </div>
-          </motion.div>
+          </motion.nav>
         )}
       </AnimatePresence>
     </header>
