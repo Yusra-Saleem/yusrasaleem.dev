@@ -168,10 +168,10 @@ const About = () => {
           </div>
 
           {/* Mode Switcher Pill */}
-          <div className="flex flex-nowrap border border-secondary/15 rounded-full p-1 bg-[#0C2220]/95 w-full max-w-lg relative z-10 gap-0.5 sm:gap-1 overflow-x-auto no-scrollbar">
+          <div className="inline-flex flex-nowrap items-center border border-secondary/15 rounded-full p-1 bg-[#0C2220]/95 w-fit max-w-full relative z-10 gap-1 overflow-x-auto no-scrollbar">
             <button
               onClick={() => setActiveMode("healing")}
-              className={`flex-1 py-1.5 px-2.5 sm:px-3.5 rounded-full text-[9px] sm:text-[10.5px] font-mono tracking-wider uppercase whitespace-nowrap transition-all duration-300 relative cursor-pointer text-center shrink-0 ${
+              className={`py-1.5 px-3 sm:px-4 rounded-full text-[9.5px] sm:text-[10.5px] font-mono tracking-[0.04em] sm:tracking-wider uppercase whitespace-nowrap transition-all duration-300 relative cursor-pointer text-center shrink-0 ${
                 activeMode === "healing" ? "text-[#0B1F1D] font-extrabold" : "text-foreground/85 hover:text-foreground font-bold"
               }`}
             >
@@ -186,7 +186,7 @@ const About = () => {
             </button>
             <button
               onClick={() => setActiveMode("multiagent")}
-              className={`flex-1 py-1.5 px-2.5 sm:px-3.5 rounded-full text-[9px] sm:text-[10.5px] font-mono tracking-wider uppercase whitespace-nowrap transition-all duration-300 relative cursor-pointer text-center shrink-0 ${
+              className={`py-1.5 px-3 sm:px-4 rounded-full text-[9.5px] sm:text-[10.5px] font-mono tracking-[0.04em] sm:tracking-wider uppercase whitespace-nowrap transition-all duration-300 relative cursor-pointer text-center shrink-0 ${
                 activeMode === "multiagent" ? "text-[#0B1F1D] font-extrabold" : "text-foreground/85 hover:text-foreground font-bold"
               }`}
             >
@@ -201,7 +201,7 @@ const About = () => {
             </button>
             <button
               onClick={() => setActiveMode("traditional")}
-              className={`flex-1 py-1.5 px-2.5 sm:px-3.5 rounded-full text-[9px] sm:text-[10.5px] font-mono tracking-wider uppercase whitespace-nowrap transition-all duration-300 relative cursor-pointer text-center shrink-0 ${
+              className={`py-1.5 px-3 sm:px-4 rounded-full text-[9.5px] sm:text-[10.5px] font-mono tracking-[0.04em] sm:tracking-wider uppercase whitespace-nowrap transition-all duration-300 relative cursor-pointer text-center shrink-0 ${
                 activeMode === "traditional" ? "text-[#0B1F1D] font-extrabold" : "text-foreground/85 hover:text-foreground font-bold"
               }`}
             >
