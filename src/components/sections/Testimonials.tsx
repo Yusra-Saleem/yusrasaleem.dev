@@ -266,11 +266,6 @@ export default function Testimonials() {
                         {item.contractTag}
                       </span>
                     </div>
-
-                    <span className="font-mono text-[9.5px] uppercase tracking-widest text-emerald-400 font-semibold flex items-center gap-1">
-                      <CheckCircle2 className="w-3 h-3" />
-                      {item.metric}
-                    </span>
                   </div>
 
                   {/* Quote Body with Rich Theme Highlights */}

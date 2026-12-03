@@ -355,11 +355,7 @@ export default function Contact() {
                 </div>
 
                 {/* Submit Row */}
-                <div className="flex items-center justify-between pt-1">
-                  <span className="text-[9px] font-mono text-emerald-400 uppercase font-bold">
-                    RESPONSE &lt; 2 HOURS
-                  </span>
-
+                <div className="flex items-center justify-end pt-1">
                   <InteractiveButton
                     label="Send Message"
                     hoverLabel="Send Message ↗"

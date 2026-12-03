@@ -74,9 +74,6 @@ const Hero = () => {
           transition={{ duration: 1.0, ease: [0.22, 1, 0.36, 1] }}
           className="absolute left-0 top-[6%] max-w-[340px] text-left z-10"
         >
-          <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent mb-2 block font-bold animate-pulse-subtle">
-            AI AGENTS &amp; AUTOMATION
-          </span>
           <h1 className="text-5xl lg:text-6xl font-extrabold tracking-tight font-space uppercase text-foreground leading-[1.04] mb-4">
             Building <br />
             <span className="text-accent font-black bg-gradient-to-r from-accent to-secondary bg-clip-text text-transparent">
@@ -114,9 +111,6 @@ const Hero = () => {
           transition={{ duration: 1.0, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
           className="absolute right-0 bottom-[6%] max-w-[340px] text-right z-30 flex flex-col items-end"
         >
-          <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-secondary mb-2 block font-bold animate-pulse-subtle">
-            CUSTOM AI WORKFLOWS
-          </span>
           <h2 className="text-5xl lg:text-6xl font-extrabold tracking-tight font-space uppercase text-foreground leading-[1.04] mb-4">
             That Automate <br />
             <span className="text-secondary font-black bg-gradient-to-r from-secondary to-accent bg-clip-text text-transparent">
@@ -160,9 +154,6 @@ const Hero = () => {
           />
         </div>
         <div className="w-full max-w-md text-center px-4 space-y-4 overflow-hidden">
-          <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent font-bold block">
-            AI AGENTS &amp; AUTOMATION
-          </span>
           <h1 className="text-4xl font-extrabold tracking-tight font-space uppercase text-foreground leading-[1.1] mb-2">
             <motion.span
               initial={{ opacity: 0, x: -45 }}

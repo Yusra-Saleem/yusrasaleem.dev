@@ -13,13 +13,6 @@ export default function Manifesto() {
       <div className="w-full max-w-6xl mx-auto px-6 md:px-12 pt-8 sm:pt-10 md:pt-14 pb-8 min-h-[660px] sm:min-h-[720px] md:min-h-[780px] lg:min-h-[820px] flex flex-col justify-start relative z-20">
 
         <div className="space-y-2.5 z-20 max-w-2xl">
-          {/* Subtle Category Tag */}
-          <div className="mb-2">
-            <span className="text-xs font-mono font-bold tracking-[0.25em] text-[#0B1F1D]/75 uppercase">
-              AUTONOMOUS ARCHITECTURE
-            </span>
-          </div>
-
           {/* Line 1 (Bigger, Exactly 2 Lines) */}
           <h2 className="text-[32px] sm:text-[42px] md:text-[52px] lg:text-[58px] xl:text-[62px] font-black font-space tracking-tight text-[#0B1F1D] uppercase leading-none whitespace-nowrap">
             REPLACE REPETITION
@@ -53,11 +46,6 @@ export default function Manifesto() {
               <span className="w-2.5 h-2.5 rounded-full bg-[#E09A8D]" />
               <span className="w-2.5 h-2.5 rounded-full bg-[#7FAEA6]" />
               <span className="w-2.5 h-2.5 rounded-full bg-[#E5EBEA]/40" />
-            </div>
-
-            {/* Live Status Badge */}
-            <div className="text-[9.5px] font-mono text-[#7FAEA6] tracking-widest uppercase font-semibold">
-              <span>LIVE DISPATCH</span>
             </div>
           </div>
 

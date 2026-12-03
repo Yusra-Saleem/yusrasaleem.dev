@@ -64,13 +64,6 @@ export default function BrandReveal() {
               BUILT TO LAST
             </motion.h2>
           </div>
-
-          {/* Clean Flat Editorial Sub-Line */}
-          <div className="mt-5 sm:mt-7 flex items-center justify-center">
-            <p className="text-[10px] sm:text-xs md:text-sm font-mono font-bold tracking-[0.25em] text-[#164E43] uppercase not-italic">
-              FAST EXECUTION • CLEAN ARCHITECTURE • REAL RESULTS
-            </p>
-          </div>
         </div>
 
       </div>

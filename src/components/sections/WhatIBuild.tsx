@@ -227,20 +227,7 @@ export default function WhatIBuild() {
                   onClick={() => toggleAccordion(index)}
                   className="w-full px-5 py-4 flex items-center justify-between text-left group cursor-pointer"
                 >
-                  <div className="space-y-1.5 pr-4">
-                    {item.aiFirst && (
-                      <span
-                        className="inline-block font-mono text-[9px] font-bold uppercase tracking-[0.22em] px-2 py-0.5 rounded border"
-                        style={{
-                          color: item.accent,
-                          borderColor: `${item.accent}45`,
-                          backgroundColor: `${item.accent}12`,
-                        }}
-                      >
-                        AI-FIRST
-                      </span>
-                    )}
-
+                  <div className="pr-4">
                     <h3 className="text-sm sm:text-base md:text-[17px] font-space font-bold text-foreground group-hover:text-white transition-colors tracking-tight">
                       {item.title}
                     </h3>
