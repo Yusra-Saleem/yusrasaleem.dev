@@ -149,9 +149,9 @@ export default function Page() {
         {/* Compact Atmospheric Background Wordmark */}
         <div
           aria-hidden="true"
-          className="relative w-full overflow-hidden flex justify-center items-end select-none pointer-events-none pt-1 pb-0.5"
+          className="relative w-full flex justify-center items-end select-none pointer-events-none pt-1 pb-0.5"
         >
-          <span className="font-space font-black uppercase tracking-[-0.03em] leading-[0.8] text-[10vw] sm:text-[8.5vw] md:text-[7.5vw] text-[#7FAEA6]/[0.07] whitespace-nowrap">
+          <span className="-translate-y-5 sm:-translate-y-7 font-space font-black uppercase tracking-[-0.03em] leading-[0.8] text-[10vw] sm:text-[8.5vw] md:text-[7.5vw] text-[#7FAEA6]/[0.07] whitespace-nowrap">
             YUSRA SALEEM
           </span>
         </div>
