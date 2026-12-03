@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
 
 interface NavItem {
   id: string;
@@ -16,6 +15,7 @@ const NAV_ITEMS: NavItem[] = [
   { id: "build", label: "Stack" },
   { id: "projects", label: "Projects" },
   { id: "testimonials", label: "Reviews" },
+  { id: "contact", label: "Contact" },
 ];
 
 export default function TopNavbar() {
@@ -112,36 +112,20 @@ export default function TopNavbar() {
       </div>
 
       <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12 flex items-center justify-between gap-4">
-        {/* 1. LEFT: SIGNATURE Y CREST + BRAND */}
+        {/* LEFT: PURE TYPOGRAPHIC BRAND WORDMARK (No sign/icon) */}
         <a
           href="#hero"
           onClick={(e) => handleNavClick(e, "hero")}
-          className="flex items-center gap-3 group select-none cursor-pointer shrink-0"
+          className="select-none cursor-pointer shrink-0 font-space font-extrabold text-[14px] sm:text-[15px] tracking-[0.34em] text-[#E5EBEA] uppercase hover:text-[#7FAEA6] transition-colors py-1"
         >
-          <div className="w-9 h-9 rounded-[6px] border border-[#7FAEA6]/40 group-hover:border-[#E09A8D] bg-[#061816] transition-colors flex items-center justify-center shadow-sm">
-            <svg
-              viewBox="0 0 24 24"
-              className="w-4.5 h-4.5 text-[#7FAEA6] group-hover:text-[#E09A8D] transition-colors fill-none stroke-current stroke-[1.9] stroke-linecap-round stroke-linejoin-round"
-            >
-              <path d="M7 5.5L12 13L17 5.5" />
-              <path d="M12 13V19.5" />
-              <path d="M9.5 5.5L12 10.5L14.5 5.5" strokeWidth="1" opacity="0.55" />
-            </svg>
-          </div>
-
-          <span className="h-4 w-[1px] bg-[#7FAEA6]/30" />
-
-          <span className="font-space font-extrabold text-[13.5px] tracking-[0.32em] text-[#E5EBEA] uppercase group-hover:text-[#7FAEA6] transition-colors">
-            YUSRA
-          </span>
+          YUSRA
         </a>
 
-        {/* 2. CENTER: FLOATING ARCHITECTURAL NAV RAIL (Matches Hero Bar & Services Cards) */}
+        {/* RIGHT (DESKTOP): FLOATING ARCHITECTURAL NAV RAIL */}
         <nav
           aria-label="Primary"
           className="hidden lg:flex items-center gap-1 relative isolate bg-[#061816]/95 border border-[#7FAEA6]/25 rounded-[6px] p-1 shadow-[0_8px_24px_rgba(0,0,0,0.4)]"
         >
-          {/* Top metallic hairline shimmer */}
           <div className="pointer-events-none absolute top-0 inset-x-5 h-[1px] bg-gradient-to-r from-transparent via-[#7FAEA6]/45 to-transparent" />
 
           {NAV_ITEMS.map((item) => {
@@ -151,7 +135,7 @@ export default function TopNavbar() {
                 key={item.id}
                 href={`#${item.id}`}
                 onClick={(e) => handleNavClick(e, item.id)}
-                className={`relative px-4 py-1.5 text-[13px] font-space font-semibold tracking-[0.01em] rounded-[4px] transition-colors duration-200 select-none cursor-pointer shrink-0 ${
+                className={`relative px-3.5 py-1.5 text-[13px] font-space font-semibold tracking-[0.01em] rounded-[4px] transition-colors duration-200 select-none cursor-pointer shrink-0 ${
                   isActive
                     ? "text-[#E5EBEA]"
                     : "text-[#E5EBEA]/70 hover:text-[#7FAEA6]"
@@ -176,47 +160,24 @@ export default function TopNavbar() {
           })}
         </nav>
 
-        {/* 3. RIGHT: MATCHING CORAL CTA BUTTON */}
-        <div className="hidden lg:flex items-center shrink-0">
-          <a
-            href="#contact"
-            onClick={(e) => handleNavClick(e, "contact")}
-            className="rounded-[5px] bg-[#E09A8D] hover:bg-[#eab1a6] px-4.5 py-2 text-[12px] font-space font-bold uppercase tracking-[0.12em] text-[#04100E] transition-colors duration-200 flex items-center gap-1.5 group select-none cursor-pointer shadow-[0_4px_16px_rgba(224,154,141,0.22)]"
-          >
-            <span>Let&apos;s Talk</span>
-            <ArrowUpRight className="w-3.5 h-3.5 stroke-[2.5] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
-          </a>
-        </div>
-
-        {/* MOBILE & TABLET CONTROLS */}
-        <div className="flex items-center gap-2.5 lg:hidden">
-          <a
-            href="#contact"
-            onClick={(e) => handleNavClick(e, "contact")}
-            className="rounded-[5px] bg-[#E09A8D] px-3.5 py-1.5 text-[11px] font-space font-bold uppercase tracking-[0.1em] text-[#04100E] flex items-center gap-1 select-none"
-          >
-            <span>Let&apos;s Talk</span>
-            <ArrowUpRight className="w-3.5 h-3.5 stroke-[2.4]" />
-          </a>
-
-          <button
-            type="button"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="w-9 h-9 rounded-[6px] border border-[#7FAEA6]/35 bg-[#061816] flex flex-col items-center justify-center gap-1.5 text-[#7FAEA6] hover:border-[#E09A8D] hover:text-[#E09A8D] transition-colors cursor-pointer"
-            aria-label="Toggle Navigation"
-          >
-            <span
-              className={`w-4 h-[1.5px] bg-current transition-transform duration-200 ${
-                isMobileMenuOpen ? "rotate-45 translate-y-[3px]" : ""
-              }`}
-            />
-            <span
-              className={`w-4 h-[1.5px] bg-current transition-transform duration-200 ${
-                isMobileMenuOpen ? "-rotate-45 -translate-y-[3px]" : ""
-              }`}
-            />
-          </button>
-        </div>
+        {/* MOBILE & TABLET MENU TRIGGER */}
+        <button
+          type="button"
+          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          className="lg:hidden w-9 h-9 rounded-[6px] border border-[#7FAEA6]/35 bg-[#061816] flex flex-col items-center justify-center gap-1.5 text-[#7FAEA6] hover:border-[#E09A8D] hover:text-[#E09A8D] transition-colors cursor-pointer"
+          aria-label="Toggle Navigation"
+        >
+          <span
+            className={`w-4 h-[1.5px] bg-current transition-transform duration-200 ${
+              isMobileMenuOpen ? "rotate-45 translate-y-[3px]" : ""
+            }`}
+          />
+          <span
+            className={`w-4 h-[1.5px] bg-current transition-transform duration-200 ${
+              isMobileMenuOpen ? "-rotate-45 -translate-y-[3px]" : ""
+            }`}
+          />
+        </button>
       </div>
 
       {/* MOBILE DROPDOWN PANEL */}
