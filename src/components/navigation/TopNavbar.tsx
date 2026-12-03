@@ -9,17 +9,14 @@ interface NavItem {
 }
 
 const NAV_ITEMS: NavItem[] = [
-  { id: "hero", label: "Overview" },
   { id: "solutions", label: "About" },
   { id: "services", label: "Services" },
-  { id: "build", label: "Stack" },
   { id: "projects", label: "Projects" },
-  { id: "testimonials", label: "Reviews" },
   { id: "contact", label: "Contact" },
 ];
 
 export default function TopNavbar() {
-  const [activeSection, setActiveSection] = useState("hero");
+  const [activeSection, setActiveSection] = useState("");
   const [scrolled, setScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const progressBarRef = useRef<HTMLDivElement>(null);
@@ -29,12 +26,15 @@ export default function TopNavbar() {
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            setActiveSection(entry.target.id);
+            setActiveSection(entry.target.id === "hero" ? "" : entry.target.id);
           }
         });
       },
       { rootMargin: "-20% 0px -60% 0px", threshold: 0.05 }
     );
+
+    const heroEl = document.getElementById("hero");
+    if (heroEl) observer.observe(heroEl);
 
     NAV_ITEMS.forEach((item) => {
       const el = document.getElementById(item.id);
