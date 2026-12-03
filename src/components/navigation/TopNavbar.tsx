@@ -25,7 +25,6 @@ export default function TopNavbar() {
   const progressBarRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // High performance IntersectionObserver for active section tracking (0% scroll overhead)
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -49,13 +48,12 @@ export default function TopNavbar() {
       if (!ticking) {
         window.requestAnimationFrame(() => {
           const scrollY = window.scrollY;
-          const isPast = scrollY > 20;
+          const isPast = scrollY > 24;
           if (isPast !== lastScrolled) {
             lastScrolled = isPast;
             setScrolled(isPast);
           }
 
-          // Direct DOM transform update without triggering React component re-render
           if (progressBarRef.current) {
             const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
             const progress = totalHeight > 0 ? Math.min(1, Math.max(0, scrollY / totalHeight)) : 0;
@@ -81,7 +79,7 @@ export default function TopNavbar() {
     setIsMobileMenuOpen(false);
     const targetElement = document.getElementById(id);
     if (targetElement) {
-      const yOffset = -80;
+      const yOffset = -76;
       const y = targetElement.getBoundingClientRect().top + window.scrollY + yOffset;
       window.scrollTo({ top: y, behavior: "smooth" });
     }
@@ -89,52 +87,46 @@ export default function TopNavbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 w-full ${
+      className={`fixed top-0 left-0 right-0 z-50 w-full transition-colors duration-200 ${
         scrolled
-          ? "bg-[#051513]/96 py-3.5 sm:py-4 shadow-[0_6px_30px_rgba(0,0,0,0.5)] border-b border-[#7FAEA6]/15"
-          : "bg-transparent py-5 sm:py-6"
+          ? "bg-[#04100E]/96 border-b border-[#7FAEA6]/20 shadow-[0_8px_28px_rgba(0,0,0,0.45)]"
+          : "bg-[#0B1F1D]/80 border-b border-white/[0.06]"
       }`}
     >
-      {/* Subtle Theme Scroll Progress Line — Zero-jank GPU Transform */}
+      {/* Subtle bottom GPU scroll progress line */}
       <div className="absolute bottom-0 left-0 right-0 h-[1.5px] bg-transparent overflow-hidden pointer-events-none">
         <div
           ref={progressBarRef}
-          className="h-full w-full bg-gradient-to-r from-transparent via-[#7FAEA6] via-[#E09A8D] to-transparent origin-left will-change-transform"
+          className="h-full w-full bg-gradient-to-r from-[#7FAEA6] via-[#E09A8D] to-[#7FAEA6] origin-left will-change-transform"
           style={{ transform: "scaleX(0)" }}
         />
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 flex items-center justify-between">
-        
-        {/* 1. LEFT: THEME CIRCULAR MONOGRAM BADGE + DIVIDER + YUSRA BRAND */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-10 h-16 flex items-center justify-between gap-4">
+
+        {/* 1. LEFT: ARCHITECTURAL MONOGRAM BOX + BRAND NAME */}
         <a
           href="#hero"
           onClick={(e) => handleNavClick(e, "hero")}
-          className="flex items-center gap-3.5 group select-none cursor-pointer"
+          className="flex items-center gap-3 group select-none cursor-pointer shrink-0"
         >
-          {/* Circular Monogram Badge in Theme Mineral Sage & Coral */}
-          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-[#7FAEA6]/35 group-hover:border-[#E09A8D] transition-colors flex items-center justify-center shrink-0 bg-[#071917]/90 shadow-sm">
+          <div className="w-8 h-8 rounded-[5px] border border-[#7FAEA6]/40 group-hover:border-[#E09A8D] transition-colors flex items-center justify-center bg-[#061816]">
             <svg
               viewBox="0 0 24 24"
-              className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-[#7FAEA6] group-hover:text-[#E09A8D] transition-colors fill-none stroke-current stroke-[1.8] stroke-linecap-round stroke-linejoin-round"
+              className="w-4 h-4 text-[#7FAEA6] group-hover:text-[#E09A8D] transition-colors fill-none stroke-current stroke-[2] stroke-linecap-round stroke-linejoin-round"
             >
               <path d="M7 5.5L12 13L17 5.5" />
-              <path d="M12 13V20" />
-              <path d="M9 5.5L12 11L15 5.5" strokeWidth="1" opacity="0.6" />
+              <path d="M12 13V19.5" />
             </svg>
           </div>
 
-          {/* Thin Vertical Theme Divider */}
-          <span className="h-5 w-[1.5px] bg-[#7FAEA6]/30" />
-
-          {/* Clean Tracked-Out Brand Name */}
-          <span className="font-space font-extrabold text-[13px] sm:text-[14.5px] tracking-[0.38em] text-[#E5EBEA] uppercase group-hover:text-[#7FAEA6] transition-colors">
+          <span className="font-space font-extrabold text-[13px] tracking-[0.34em] text-[#E5EBEA] uppercase group-hover:text-[#7FAEA6] transition-colors">
             YUSRA
           </span>
         </a>
 
-        {/* 2. CENTER: FLOATING PILL CAPSULE WITH 6 ONE-WORD SECTIONS & COMFORTABLE SIZE */}
-        <nav className="hidden lg:flex items-center bg-[#051513]/95 border border-[#7FAEA6]/30 rounded-full p-1.5 shadow-[0_4px_20px_rgba(5,21,19,0.45)]">
+        {/* 2. CENTER: SLEEK ARCHITECTURAL RAIL WITH GLIDING UNDERLINE */}
+        <nav className="hidden lg:flex items-center gap-1 bg-[#061715]/90 border border-white/[0.08] rounded-[6px] px-2 py-1">
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.id;
             return (
@@ -142,50 +134,51 @@ export default function TopNavbar() {
                 key={item.id}
                 href={`#${item.id}`}
                 onClick={(e) => handleNavClick(e, item.id)}
-                className={`relative px-4 sm:px-4.5 py-1.5 sm:py-2 text-[12.5px] sm:text-[13.5px] font-sans font-medium transition-colors duration-200 select-none cursor-pointer shrink-0 ${
-                  isActive ? "text-[#0B1F1D] font-bold" : "text-[#E5EBEA]/80 hover:text-[#7FAEA6]"
+                className={`relative px-3.5 py-1.5 text-[11px] font-space font-bold uppercase tracking-[0.16em] rounded-[4px] transition-colors duration-200 select-none cursor-pointer shrink-0 ${
+                  isActive
+                    ? "text-[#E09A8D] bg-[#E09A8D]/10"
+                    : "text-[#E5EBEA]/75 hover:text-[#E5EBEA] hover:bg-white/[0.04]"
                 }`}
               >
+                <span className="relative z-10">{item.label}</span>
                 {isActive && (
                   <motion.div
-                    layoutId="navbarActivePill"
-                    className="absolute inset-0 bg-[#E09A8D] rounded-full -z-10 shadow-sm"
-                    transition={{ type: "spring", stiffness: 450, damping: 35 }}
+                    layoutId="navActiveUnderline"
+                    className="absolute bottom-0 inset-x-2.5 h-[2px] bg-gradient-to-r from-[#7FAEA6] to-[#E09A8D] rounded-full"
+                    transition={{ type: "spring", stiffness: 420, damping: 32 }}
                   />
                 )}
-                <span className="relative z-10">{item.label}</span>
               </a>
             );
           })}
         </nav>
 
-        {/* 3. RIGHT: THEME DIVIDER + CONTACT PILL BUTTON */}
-        <div className="hidden lg:flex items-center gap-3.5">
-          <span className="h-5 w-[1.5px] bg-[#7FAEA6]/30" />
+        {/* 3. RIGHT: SHARP CTA BUTTON */}
+        <div className="hidden lg:flex items-center shrink-0">
           <a
             href="#contact"
             onClick={(e) => handleNavClick(e, "contact")}
-            className="rounded-full border border-[#7FAEA6]/40 hover:border-[#E09A8D] bg-[#7FAEA6]/10 hover:bg-[#E09A8D]/15 px-5 sm:px-6 py-2 text-[12.5px] sm:text-[13.5px] font-sans font-medium text-[#E5EBEA] hover:text-[#E09A8D] transition-all flex items-center gap-1.5 group select-none cursor-pointer shadow-xs"
+            className="rounded-[5px] border border-[#E09A8D]/50 bg-[#E09A8D]/10 hover:bg-[#E09A8D] px-4 py-2 text-[11px] font-space font-bold uppercase tracking-[0.18em] text-[#E09A8D] hover:text-[#04100E] transition-colors duration-200 flex items-center gap-1.5 group select-none cursor-pointer"
           >
-            <span>Contact</span>
-            <ArrowUpRight className="w-4 h-4 stroke-[2] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform text-[#7FAEA6] group-hover:text-[#E09A8D]" />
+            <span>Let&apos;s Talk</span>
+            <ArrowUpRight className="w-3.5 h-3.5 stroke-[2.5] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </a>
         </div>
 
-        {/* MOBILE MENU TOGGLE BUTTON */}
-        <div className="flex items-center gap-3 lg:hidden">
+        {/* MOBILE CONTROLS */}
+        <div className="flex items-center gap-2.5 lg:hidden">
           <a
             href="#contact"
             onClick={(e) => handleNavClick(e, "contact")}
-            className="rounded-full border border-[#7FAEA6]/35 bg-[#7FAEA6]/10 px-4 py-1.5 text-xs font-sans font-medium text-[#E5EBEA] flex items-center gap-1"
+            className="rounded-[5px] border border-[#E09A8D]/45 bg-[#E09A8D]/10 px-3.5 py-1.5 text-[10.5px] font-space font-bold uppercase tracking-[0.15em] text-[#E09A8D] flex items-center gap-1"
           >
             <span>Contact</span>
-            <ArrowUpRight className="w-3.5 h-3.5 stroke-[2] text-[#7FAEA6]" />
+            <ArrowUpRight className="w-3.5 h-3.5 stroke-[2.2]" />
           </a>
 
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="w-9 h-9 rounded-full border border-[#7FAEA6]/35 bg-[#051513] flex flex-col items-center justify-center gap-1.5 text-[#7FAEA6] hover:border-[#E09A8D] hover:text-[#E09A8D] transition-colors"
+            className="w-9 h-9 rounded-[5px] border border-[#7FAEA6]/35 bg-[#061816] flex flex-col items-center justify-center gap-1.5 text-[#7FAEA6] hover:border-[#E09A8D] hover:text-[#E09A8D] transition-colors cursor-pointer"
             aria-label="Toggle Navigation"
           >
             <span
@@ -203,17 +196,17 @@ export default function TopNavbar() {
 
       </div>
 
-      {/* MOBILE DROPDOWN CAPSULE MENU */}
+      {/* MOBILE DROPDOWN PANEL */}
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, y: -10 }}
+            initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.2 }}
-            className="lg:hidden max-w-sm mx-auto px-4 pt-3 pb-2"
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.18 }}
+            className="lg:hidden max-w-sm mx-auto px-4 pt-2 pb-3"
           >
-            <div className="bg-[#051513]/98 border border-[#7FAEA6]/25 rounded-2xl p-2.5 shadow-2xl flex flex-col gap-1.5">
+            <div className="bg-[#04100E]/98 border border-[#7FAEA6]/25 rounded-[8px] p-2 shadow-2xl flex flex-col gap-1">
               {NAV_ITEMS.map((item) => {
                 const isActive = activeSection === item.id;
                 return (
@@ -221,9 +214,9 @@ export default function TopNavbar() {
                     key={item.id}
                     href={`#${item.id}`}
                     onClick={(e) => handleNavClick(e, item.id)}
-                    className={`px-4 py-2.5 text-[13px] font-sans font-medium rounded-xl transition-colors flex items-center justify-between ${
+                    className={`px-4 py-2.5 text-[12px] font-space font-bold uppercase tracking-[0.15em] rounded-[5px] transition-colors flex items-center justify-between ${
                       isActive
-                        ? "bg-[#E09A8D] text-[#0B1F1D] font-bold"
+                        ? "bg-[#E09A8D]/15 text-[#E09A8D] border-l-2 border-[#E09A8D]"
                         : "text-[#E5EBEA]/80 hover:text-[#7FAEA6] hover:bg-white/5"
                     }`}
                   >
