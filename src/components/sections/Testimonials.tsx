@@ -261,8 +261,7 @@ export default function Testimonials() {
 
                   {/* Top Status Bar Inside Card (Theme Creative Tags) */}
                   <div className="flex items-center justify-between pb-3.5 mb-2 border-b border-white/[0.08]">
-                    <div className="flex items-center gap-2">
-                      <span className={`w-1.5 h-1.5 rounded-full ${isFront ? "bg-[#E09A8D]" : "bg-[#7FAEA6]/60"}`} />
+                    <div>
                       <span className={`font-space font-bold text-[10px] uppercase tracking-wider ${isFront ? "text-[#E09A8D]" : "text-[#7FAEA6]/70"}`}>
                         {item.contractTag}
                       </span>

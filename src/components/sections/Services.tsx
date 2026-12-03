@@ -53,8 +53,7 @@ export default function Services() {
 
         {/* 1. ON-THEME SIGNATURE HEADING */}
         <div className="flex flex-col items-center justify-center text-center mb-6 sm:mb-8">
-          <div className="flex items-center gap-2 mb-2">
-            <span className="w-2 h-2 rounded-full bg-[#7FAEA6]" />
+          <div className="mb-2">
             <span className="text-[11px] font-mono font-bold tracking-[0.25em] text-[#0B1F1D]/75 uppercase">
               CHALLENGES &amp; AUTOMATED RESOLUTIONS
             </span>
@@ -111,11 +110,6 @@ export default function Services() {
                     }}
                   />
 
-                  {/* Active Right Status Dot */}
-                  {isActive && (
-                    <span className="absolute right-3 w-1.5 h-1.5 rounded-full bg-[#7FAEA6] animate-pulse pointer-events-none" />
-                  )}
-
                   {/* Tab Text Content */}
                   <div className="relative z-10 pl-2 pr-4">
                     <p
@@ -163,8 +157,7 @@ export default function Services() {
                   transition={{ duration: 0.25, delay: 0.04 }}
                   className="relative z-10"
                 >
-                  <div className="flex items-center gap-2 mb-1.5">
-                    <span className="w-2 h-2 rounded-full bg-[#E09A8D]" />
+                  <div className="mb-1.5">
                     <span className="text-xs font-mono font-bold tracking-wider uppercase text-[#E09A8D]">
                       THE PROBLEM
                     </span>
@@ -190,8 +183,7 @@ export default function Services() {
                   <span className="absolute bottom-1 left-1 w-1.5 h-1.5 border-b border-l border-emerald-400/60 pointer-events-none" />
                   <span className="absolute bottom-1 right-1 w-1.5 h-1.5 border-b border-r border-emerald-400/60 pointer-events-none" />
 
-                  <div className="flex items-center gap-2 mb-1.5">
-                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                  <div className="mb-1.5">
                     <span className="text-xs font-mono font-bold tracking-wider uppercase text-[#7FAEA6]">
                       THE SOLUTION (HOW I SOLVE IT)
                     </span>

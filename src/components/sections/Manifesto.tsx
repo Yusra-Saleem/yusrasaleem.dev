@@ -14,8 +14,7 @@ export default function Manifesto() {
 
         <div className="space-y-2.5 z-20 max-w-2xl">
           {/* Subtle Category Tag */}
-          <div className="flex items-center gap-2 mb-2">
-            <span className="w-2 h-2 rounded-full bg-[#7FAEA6]" />
+          <div className="mb-2">
             <span className="text-xs font-mono font-bold tracking-[0.25em] text-[#0B1F1D]/75 uppercase">
               AUTONOMOUS ARCHITECTURE
             </span>
@@ -57,8 +56,7 @@ export default function Manifesto() {
             </div>
 
             {/* Live Status Badge */}
-            <div className="flex items-center gap-1.5 text-[9.5px] font-mono text-[#7FAEA6] tracking-widest uppercase font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+            <div className="text-[9.5px] font-mono text-[#7FAEA6] tracking-widest uppercase font-semibold">
               <span>LIVE DISPATCH</span>
             </div>
           </div>

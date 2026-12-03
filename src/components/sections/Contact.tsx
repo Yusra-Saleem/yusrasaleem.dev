@@ -356,8 +356,7 @@ export default function Contact() {
 
                 {/* Submit Row */}
                 <div className="flex items-center justify-between pt-1">
-                  <span className="text-[9px] font-mono text-emerald-400 uppercase font-bold flex items-center gap-1.5">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                  <span className="text-[9px] font-mono text-emerald-400 uppercase font-bold">
                     RESPONSE &lt; 2 HOURS
                   </span>
 

@@ -198,15 +198,6 @@ function ProjectDetails({
 
   return (
     <div className="space-y-3.5">
-      {/* Category / Subtitle Badge */}
-      {project.category && (
-        <div>
-          <span className="inline-block text-[10px] sm:text-[10.5px] font-space font-bold uppercase tracking-[0.2em] text-[#7FAEA6] bg-[#7FAEA6]/10 px-2.5 py-1 rounded border border-[#7FAEA6]/20">
-            {project.category}
-          </span>
-        </div>
-      )}
-
       {/* Main Title */}
       <div>
         <h3 className="text-3xl sm:text-4xl font-black tracking-tight font-space uppercase leading-tight">

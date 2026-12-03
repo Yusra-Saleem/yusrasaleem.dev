@@ -66,12 +66,10 @@ export default function BrandReveal() {
           </div>
 
           {/* Clean Flat Editorial Sub-Line */}
-          <div className="mt-5 sm:mt-7 flex items-center justify-center gap-3 select-none">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#164E43]" />
+          <div className="mt-5 sm:mt-7 flex items-center justify-center select-none">
             <p className="text-[10px] sm:text-xs md:text-sm font-mono font-bold tracking-[0.25em] text-[#164E43] uppercase not-italic">
               FAST EXECUTION • CLEAN ARCHITECTURE • REAL RESULTS
             </p>
-            <span className="w-1.5 h-1.5 rounded-full bg-[#164E43]" />
           </div>
         </div>
 

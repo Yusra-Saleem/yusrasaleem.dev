@@ -150,8 +150,7 @@ export default function WhatIBuild() {
             <div className="pointer-events-none absolute right-0 inset-y-0 w-12 bg-gradient-to-l from-[#0B1F1D] to-transparent z-20" />
 
             <div className="flex items-center mb-1.5 px-0.5 relative z-10">
-              <span className="text-[10.5px] font-space font-semibold uppercase tracking-[0.2em] text-[#7FAEA6] flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#7FAEA6]/70 border border-[#7FAEA6]" />
+              <span className="text-[10.5px] font-space font-semibold uppercase tracking-[0.2em] text-[#7FAEA6]">
                 GITHUB TECH STACK
               </span>
             </div>
@@ -242,10 +241,8 @@ export default function WhatIBuild() {
                       </span>
                     )}
 
-                    <h3 className="text-sm sm:text-base md:text-[17px] font-mono font-bold text-foreground group-hover:text-white transition-colors tracking-tight">
-                      <span style={{ color: item.accent }}>&lt;</span>
+                    <h3 className="text-sm sm:text-base md:text-[17px] font-space font-bold text-foreground group-hover:text-white transition-colors tracking-tight">
                       {item.title}
-                      <span style={{ color: item.accent }}> /&gt;</span>
                     </h3>
                   </div>
 

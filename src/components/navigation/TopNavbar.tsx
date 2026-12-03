@@ -228,7 +228,6 @@ export default function TopNavbar() {
                     }`}
                   >
                     <span>{item.label}</span>
-                    {isActive && <span className="w-1.5 h-1.5 rounded-full bg-[#0B1F1D]" />}
                   </a>
                 );
               })}

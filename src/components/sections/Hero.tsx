@@ -75,7 +75,7 @@ const Hero = () => {
           className="absolute left-0 top-[6%] max-w-[340px] text-left z-10"
         >
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent mb-2 block font-bold animate-pulse-subtle">
-            AI AGENT &amp; SYSTEMS ARCHITECT
+            AI AGENTS &amp; AUTOMATION
           </span>
           <h1 className="text-5xl lg:text-6xl font-extrabold tracking-tight font-space uppercase text-foreground leading-[1.04] mb-4">
             Building <br />
@@ -115,7 +115,7 @@ const Hero = () => {
           className="absolute right-0 bottom-[6%] max-w-[340px] text-right z-30 flex flex-col items-end"
         >
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-secondary mb-2 block font-bold animate-pulse-subtle">
-            AVAILABLE • CONTRACT &amp; FULL-TIME
+            CUSTOM AI WORKFLOWS
           </span>
           <h2 className="text-5xl lg:text-6xl font-extrabold tracking-tight font-space uppercase text-foreground leading-[1.04] mb-4">
             That Automate <br />
@@ -161,7 +161,7 @@ const Hero = () => {
         </div>
         <div className="w-full max-w-md text-center px-4 space-y-4 overflow-hidden">
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent font-bold block">
-            AVAILABLE FOR HIRE &amp; CONTRACTS
+            AI AGENTS &amp; AUTOMATION
           </span>
           <h1 className="text-4xl font-extrabold tracking-tight font-space uppercase text-foreground leading-[1.1] mb-2">
             <motion.span
@@ -210,11 +210,10 @@ const Hero = () => {
       <div className="w-full mt-6 p-5 border border-secondary/15 rounded-md flex flex-col md:flex-row justify-between items-start md:items-center gap-4 z-40 bg-[#0C2220]/95 relative">
         <div className="absolute top-0 left-5 right-5 h-[1px] bg-gradient-to-r from-transparent via-secondary/10 to-transparent pointer-events-none" />
         
-        {/* Left: Status indicator with pulse */}
-        <div className="flex items-center gap-2.5 shrink-0">
-          <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse-ring" />
+        {/* Left: Core Focus label */}
+        <div className="flex items-center shrink-0">
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-emerald-400 font-bold">
-            STATUS: AVAILABLE FOR HIRE
+            AI WORKFLOW SYSTEMS
           </span>
         </div>
         

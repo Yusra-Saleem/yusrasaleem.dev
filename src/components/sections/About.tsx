@@ -95,7 +95,7 @@ const About = () => {
             <div className="flex items-center gap-3">
               <div className="w-8 h-[1px] bg-gradient-to-r from-transparent to-[#E09A8D]" />
               <span className="text-[11px] font-mono font-bold uppercase tracking-[0.3em] text-[#E09A8D]">
-                SaaS &amp; AGENTIC SYSTEMS
+                WHY WORK WITH ME
               </span>
               <div className="w-8 h-[1px] bg-gradient-to-l from-transparent to-[#E09A8D]" />
             </div>
@@ -103,64 +103,50 @@ const About = () => {
               Yusra Saleem
             </h2>
             <p className="text-sm font-mono font-bold tracking-wider text-secondary uppercase">
-              AI Automation &amp; Systems Builder
+              AI Agents &amp; Business Automation Developer
             </p>
           </div>
 
           {/* Design Philosophy Quote */}
           <div className="relative pl-4 border-l-2 border-accent/40 py-1">
             <p className="text-sm italic font-sans text-foreground/90 leading-relaxed">
-              &ldquo;You do not need more software to manage. You need AI that quietly finishes the work for you.&rdquo;
+              &ldquo;You do not need another complicated tool to check every morning. You need AI that finishes the daily busywork for you.&rdquo;
             </p>
           </div>
 
           {/* Biography */}
           <p className="text-[13.5px] text-foreground/90 leading-relaxed font-sans font-normal">
-            Most teams lose half their week sorting messages, checking documents, and chasing follow-ups by hand. I build <span className="text-secondary font-bold">practical AI agents</span> that take over those daily bottlenecks, respond to customers accurately, and keep operations moving without mistakes. When needed, I also build clean web dashboards at the end to put everything in one place.
+            Most teams lose hours every week sorting inquiries by hand, chasing follow-ups, and digging through files for simple answers. Certified in Agentic and Generative AI through GIAIC, I build <span className="text-secondary font-bold">reliable AI agents and automated workflows</span> that handle routine messages, answer client questions from your own documents, and keep work moving cleanly.
           </p>
 
-          {/* ── Stat Chips: Experience + Availability ── */}
-          <div className="flex flex-wrap gap-4 pt-5 border-t border-white/[0.06]">
-
-            {/* 2+ Years Experience Chip */}
-            <div className="relative group flex items-center gap-3 px-5 py-3 bg-[#0B1F1D]/95 border border-secondary/35 rounded-[6px] transition-colors duration-200 hover:border-secondary/70">
-              {/* Hover glow */}
-              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none rounded-[6px]"
-                style={{ background: "linear-gradient(135deg, rgba(127,174,166,0.09) 0%, transparent 70%)" }} />
-
-              {/* Icon */}
-              <div className="w-7 h-7 bg-secondary/10 border border-secondary/20 rounded-[4px] flex items-center justify-center shrink-0">
-                <svg className="w-3.5 h-3.5 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.2">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
-                </svg>
-              </div>
-
-              {/* Text */}
-              <div className="leading-none relative z-10">
-                <span className="text-[9px] font-mono uppercase tracking-[0.22em] text-secondary/90 block font-bold mb-0.5">Experience</span>
-                <span className="text-[13px] font-space font-extrabold text-foreground tracking-tight">2+ Years</span>
-              </div>
+          {/* Key Proof Highlights */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-5 border-t border-white/[0.06]">
+            <div className="px-4 py-3 bg-[#0B1F1D]/95 border border-secondary/35 rounded-[6px]">
+              <span className="text-[9px] font-mono uppercase tracking-[0.2em] text-secondary/90 block font-bold mb-1">
+                Certified AI
+              </span>
+              <span className="text-[13px] font-space font-extrabold text-foreground tracking-tight">
+                GIAIC Program
+              </span>
             </div>
 
-            {/* Remote Availability Chip */}
-            <div className="relative group flex items-center gap-3 px-5 py-3 bg-[#0B1F1D]/95 border border-accent/35 rounded-[6px] transition-colors duration-200 hover:border-accent/70">
-              {/* Hover glow */}
-              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none rounded-[6px]"
-                style={{ background: "linear-gradient(135deg, rgba(224,154,141,0.09) 0%, transparent 70%)" }} />
-
-              {/* Live pulse indicator */}
-              <div className="relative w-7 h-7 bg-accent/10 border border-accent/20 rounded-[4px] flex items-center justify-center shrink-0">
-                <span className="absolute w-2 h-2 rounded-full bg-accent/40 animate-ping" />
-                <span className="relative w-2 h-2 rounded-full bg-accent shadow-[0_0_8px_rgba(224,154,141,0.8)]" />
-              </div>
-
-              {/* Text */}
-              <div className="leading-none relative z-10">
-                <span className="text-[9px] font-mono uppercase tracking-[0.22em] text-accent/90 block font-bold mb-0.5">Availability</span>
-                <span className="text-[13px] font-space font-extrabold text-foreground tracking-tight">Remote</span>
-              </div>
+            <div className="px-4 py-3 bg-[#0B1F1D]/95 border border-accent/35 rounded-[6px]">
+              <span className="text-[9px] font-mono uppercase tracking-[0.2em] text-accent/90 block font-bold mb-1">
+                Open Source
+              </span>
+              <span className="text-[13px] font-space font-extrabold text-foreground tracking-tight">
+                40+ Projects
+              </span>
             </div>
 
+            <div className="px-4 py-3 bg-[#0B1F1D]/95 border border-white/15 rounded-[6px]">
+              <span className="text-[9px] font-mono uppercase tracking-[0.2em] text-foreground/60 block font-bold mb-1">
+                Work Style
+              </span>
+              <span className="text-[13px] font-space font-extrabold text-foreground tracking-tight">
+                Direct &amp; Remote
+              </span>
+            </div>
           </div>
 
         </div>
@@ -234,8 +220,7 @@ const About = () => {
           <div className="w-full h-[280px] md:h-[340px] bg-[#0C211F]/90 border border-secondary/15 rounded-xl relative overflow-hidden flex items-center justify-center p-4">
             
             {/* Top-Right Interactive Hint Badge */}
-            <div className="absolute top-2.5 right-3 z-30 flex items-center gap-1.5 px-2 py-0.5 rounded bg-[#071816]/95 border border-secondary/20 pointer-events-none">
-              <span className="w-1.5 h-1.5 rounded-full bg-accent" />
+            <div className="absolute top-2.5 right-3 z-30 px-2 py-0.5 rounded bg-[#071816]/95 border border-secondary/20 pointer-events-none">
               <span className="font-mono text-[8.5px] sm:text-[9px] uppercase tracking-widest text-secondary font-bold">
                 HOVER NODES TO TRACE FLOW
               </span>
@@ -320,25 +305,25 @@ const About = () => {
                     {/* Client -> FastAPI REST */}
                     <g opacity={getPathOpacity("client", "fastapi")} className="transition-opacity duration-300">
                       <rect x="233" y="44" width="34" height="12" rx="2" fill="#0D2220" />
-                      <text x="250" y="53" textAnchor="middle" className="text-[9px] font-mono fill-secondary font-bold uppercase tracking-wider">REST</text>
+                      <text x="250" y="53" textAnchor="middle" className="text-[9px] font-mono fill-secondary font-bold uppercase tracking-wider">Request</text>
                     </g>
                     
-                    {/* Client -> Stripe Checkout */}
+                    {/* Client -> Payments Checkout */}
                     <g opacity={getPathOpacity("client", "stripe")} className="transition-opacity duration-300">
                       <rect x="91" y="99" width="58" height="12" rx="2" fill="#0D2220" />
                       <text x="120" y="108" textAnchor="middle" className="text-[9px] font-mono fill-accent font-bold uppercase tracking-wider">1. Checkout</text>
                     </g>
                     
-                    {/* Stripe -> FastAPI Webhook */}
+                    {/* Payments -> Workflow Confirm */}
                     <g opacity={getPathOpacity("stripe", "fastapi")} className="transition-opacity duration-300">
                       <rect x="221" y="99" width="58" height="12" rx="2" fill="#0D2220" />
-                      <text x="250" y="108" textAnchor="middle" className="text-[9px] font-mono fill-[#52D3A2] font-bold uppercase tracking-wider">2. Webhook</text>
+                      <text x="250" y="108" textAnchor="middle" className="text-[9px] font-mono fill-[#52D3A2] font-bold uppercase tracking-wider">2. Confirm</text>
                     </g>
                     
-                    {/* FastAPI -> Postgres Commit */}
+                    {/* Workflow -> Record Save */}
                     <g opacity={getPathOpacity("fastapi", "postgres")} className="transition-opacity duration-300">
                       <rect x="351" y="99" width="58" height="12" rx="2" fill="#0D2220" />
-                      <text x="380" y="108" textAnchor="middle" className="text-[9px] font-mono fill-secondary font-bold uppercase tracking-wider">3. Commit</text>
+                      <text x="380" y="108" textAnchor="middle" className="text-[9px] font-mono fill-secondary font-bold uppercase tracking-wider">3. Save</text>
                     </g>
  
                     {/* Glowing Pulses along hovered pathways */}
@@ -375,13 +360,13 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9.003 9.003 0 008.354-5.646 9.003 9.003 0 00-8.354.004M12 3a9 9 0 00-9 9 9 9 0 009 9M12 3v18m-9-9h18" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[8px] font-mono text-secondary/70 uppercase block font-medium">UI Client</span>
-                          <span className="text-[10px] font-mono font-extrabold text-foreground tracking-wide uppercase">NEXT.JS WEB</span>
+                          <span className="text-[8px] font-mono text-secondary/70 uppercase block font-medium">Front End</span>
+                          <span className="text-[10px] font-mono font-extrabold text-foreground tracking-wide uppercase">CLIENT PAGE</span>
                         </div>
                       </div>
                     </foreignObject>
  
-                    {/* Node 2: FastAPI Server */}
+                    {/* Node 2: Server Handler */}
                     <foreignObject 
                       x="320" y="30" width="120" height="40"
                       onMouseEnter={() => setHoveredNode("fastapi")}
@@ -393,13 +378,13 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3V7.5a3 3 0 013-3h13.5a3 3 0 013 3v3.75a3 3 0 01-3 3m-13.5 0v3.75a3 3 0 003 3h13.5a3 3 0 003-3v-3.75m-16.5-3H3m18 0h3M12 4.5v15m0-15a3 3 0 01-3 3m3-3a3 3 0 003 3" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[8px] font-mono text-secondary/70 uppercase block font-medium">API Gateway</span>
-                          <span className="text-[10px] font-mono font-extrabold text-foreground tracking-wide uppercase">FASTAPI ROUTE</span>
+                          <span className="text-[8px] font-mono text-secondary/70 uppercase block font-medium">Backend</span>
+                          <span className="text-[10px] font-mono font-extrabold text-foreground tracking-wide uppercase">ORDER FLOW</span>
                         </div>
                       </div>
                     </foreignObject>
  
-                    {/* Node 3: Stripe Billing (Replacing Redis Session Store) */}
+                    {/* Node 3: Payments */}
                     <foreignObject 
                       x="60" y="150" width="120" height="40"
                       onMouseEnter={() => setHoveredNode("stripe")}
@@ -411,13 +396,13 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-5.625-12h17.25c.621 0 1.125.504 1.125 1.125v13.5c0 .621-.504 1.125-1.125 1.125H3.375a1.125 1.125 0 01-1.125-1.125V3.75c0-.621.504-1.125 1.125-1.125z" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[8px] font-mono text-accent/85 uppercase block font-medium">Billing Service</span>
-                          <span className="text-[10px] font-mono font-extrabold text-foreground tracking-wide uppercase">STRIPE API</span>
+                          <span className="text-[8px] font-mono text-accent/85 uppercase block font-medium">Billing</span>
+                          <span className="text-[10px] font-mono font-extrabold text-foreground tracking-wide uppercase">PAYMENTS</span>
                         </div>
                       </div>
                     </foreignObject>
  
-                    {/* Node 4: PostgreSQL Database */}
+                    {/* Node 4: Records */}
                     <foreignObject 
                       x="320" y="150" width="120" height="40"
                       onMouseEnter={() => setHoveredNode("postgres")}
@@ -429,8 +414,8 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694 4.125-8.25 4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125M20.25 13.875v3.75m-16.5-3.75v3.75" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[8px] font-mono text-secondary/70 uppercase block font-medium">Relational DB</span>
-                          <span className="text-[10px] font-mono font-extrabold text-foreground tracking-wide uppercase">POSTGRES SQL</span>
+                          <span className="text-[8px] font-mono text-secondary/70 uppercase block font-medium">Storage</span>
+                          <span className="text-[10px] font-mono font-extrabold text-foreground tracking-wide uppercase">SAVED RECORD</span>
                         </div>
                       </div>
                     </foreignObject>
@@ -537,13 +522,13 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[9px] font-mono text-secondary/70 uppercase block font-medium">Trigger</span>
-                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">DIRTY DATA</span>
+                          <span className="text-[9px] font-mono text-secondary/70 uppercase block font-medium">Intake</span>
+                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">RAW INPUT</span>
                         </div>
                       </div>
                     </foreignObject>
 
-                    {/* Node 2: Exception Engine */}
+                    {/* Node 2: Rule Check */}
                     <foreignObject 
                       x="190" y="35" width="120" height="40"
                       onMouseEnter={() => setHoveredNode("exception")}
@@ -555,13 +540,13 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m0-10.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.75c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.57-.598-3.75h-.152c-3.196 0-6.1-1.249-8.25-3.286zm0 13.036h.008v.008H12v-.008z" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[9px] font-mono text-accent/80 uppercase block font-medium">Parser</span>
-                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">EXCEPTION</span>
+                          <span className="text-[9px] font-mono text-accent/80 uppercase block font-medium">Guard</span>
+                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">RULE CHECK</span>
                         </div>
                       </div>
                     </foreignObject>
 
-                    {/* Node 3: LLM Self-Reflection */}
+                    {/* Node 3: Auto Fix */}
                     <foreignObject 
                       x="190" y="175" width="120" height="40"
                       onMouseEnter={() => setHoveredNode("healer")}
@@ -573,8 +558,8 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 21m0 0l-1.813-5.096m1.813 5.096h12.5M14.5 12h.007v.007H14.5V12zm0 3.5h.007v.007H14.5v-.007zm-7.5-6h.007v.007H7V9.5zm0 3.5h.007v.007H7V13zm0 3.5h.007v.007H7v-.007zm14.5-7h.007v.007H21.5V9.5zm0 3.5h.007v.007H21.5V13zm-3.5-3.5h.007v.007h-.007V9.5zm0 3.5h.007v.007h-.007V13z" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[9px] font-mono text-[#52D3A2]/80 uppercase block font-medium">Reflector</span>
-                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">AI HEALER</span>
+                          <span className="text-[9px] font-mono text-[#52D3A2]/80 uppercase block font-medium">Retry</span>
+                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">AUTO FIX</span>
                         </div>
                       </div>
                     </foreignObject>
@@ -591,8 +576,8 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[9px] font-mono text-[#52D3A2]/80 uppercase block font-medium">Out</span>
-                          <span className="text-[11px] font-mono font-extrabold text-[#52D3A2] tracking-wide uppercase">DATA SYNCED</span>
+                          <span className="text-[9px] font-mono text-[#52D3A2]/80 uppercase block font-medium">Result</span>
+                          <span className="text-[11px] font-mono font-extrabold text-[#52D3A2] tracking-wide uppercase">CLEAN OUTPUT</span>
                         </div>
                       </div>
                     </foreignObject>
@@ -631,15 +616,15 @@ const About = () => {
                     {/* Visual Task Labels with Background Cut-outs (Color Coordinated & Spacious, Scaled up to 10px) */}
                     <g opacity={getPathOpacity("supervisor", "researcher")} className="transition-opacity duration-300">
                       <rect x="142" y="79" width="70" height="12" rx="2" fill="#0D2220" />
-                      <text x="177" y="88" textAnchor="middle" className="text-[10px] font-mono fill-secondary/90 font-bold uppercase tracking-wider">1. Research</text>
+                      <text x="177" y="88" textAnchor="middle" className="text-[10px] font-mono fill-secondary/90 font-bold uppercase tracking-wider">1. Lookup</text>
                     </g>
                     <g opacity={getPathOpacity("supervisor", "coder")} className="transition-opacity duration-300">
                       <rect x="206" y="119" width="80" height="12" rx="2" fill="#0D2220" />
-                      <text x="246" y="128" textAnchor="middle" className="text-[10px] font-mono fill-accent font-bold uppercase tracking-wider">2. Write Code</text>
+                      <text x="246" y="128" textAnchor="middle" className="text-[10px] font-mono fill-accent font-bold uppercase tracking-wider">2. Prepare</text>
                     </g>
                     <g opacity={getPathOpacity("supervisor", "verifier")} className="transition-opacity duration-300">
                       <rect x="142" y="159" width="70" height="12" rx="2" fill="#0D2220" />
-                      <text x="177" y="168" textAnchor="middle" className="text-[10px] font-mono fill-[#52D3A2] font-bold uppercase tracking-wider">3. Validate</text>
+                      <text x="177" y="168" textAnchor="middle" className="text-[10px] font-mono fill-[#52D3A2] font-bold uppercase tracking-wider">3. Check</text>
                     </g>
 
                     {/* Data Pulses traveling along hovered paths */}
@@ -671,13 +656,13 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94-3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[9px] font-mono text-[#52D3A2]/80 uppercase block font-medium">Supervisor</span>
-                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">ORCHESTRATOR</span>
+                          <span className="text-[9px] font-mono text-[#52D3A2]/80 uppercase block font-medium">Lead</span>
+                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">COORDINATOR</span>
                         </div>
                       </div>
                     </foreignObject>
 
-                    {/* Sub Node A: Web Researcher (Top Right - Teal Border) */}
+                    {/* Sub Node A: Lookup Helper */}
                     <foreignObject 
                       x="210" y="35" width="120" height="40"
                       onMouseEnter={() => setHoveredNode("researcher")}
@@ -689,13 +674,13 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[9px] font-mono text-secondary/70 uppercase block font-medium">Worker 1</span>
-                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">RESEARCHER</span>
+                          <span className="text-[9px] font-mono text-secondary/70 uppercase block font-medium">Helper 1</span>
+                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">FIND INFO</span>
                         </div>
                       </div>
                     </foreignObject>
 
-                    {/* Sub Node B: Coder/Writer (Middle Right - Rose Gold Border) */}
+                    {/* Sub Node B: Writer Helper */}
                     <foreignObject 
                       x="350" y="105" width="120" height="40"
                       onMouseEnter={() => setHoveredNode("coder")}
@@ -707,13 +692,13 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M14.25 9.75L16.5 12l-2.25 2.25m-4.5 0L7.5 12l2.25-2.25M6 20.25h12A2.25 2.25 0 0020.25 18V6A2.25 2.25 0 0018 3.75H6A2.25 2.25 0 003.75 6v12A2.25 2.25 0 006 20.25z" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[9px] font-mono text-accent/80 uppercase block font-medium">Worker 2</span>
-                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">CODER AGENT</span>
+                          <span className="text-[9px] font-mono text-accent/80 uppercase block font-medium">Helper 2</span>
+                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">DRAFT REPLY</span>
                         </div>
                       </div>
                     </foreignObject>
 
-                    {/* Sub Node C: Unit Verifier (Bottom Right - Emerald Green Border) */}
+                    {/* Sub Node C: Reviewer Helper */}
                     <foreignObject 
                       x="210" y="175" width="120" height="40"
                       onMouseEnter={() => setHoveredNode("verifier")}
@@ -725,8 +710,8 @@ const About = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.75c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.57-.598-3.75h-.152c-3.196 0-6.1-1.249-8.25-3.286zm0 13.036h.008v.008H12v-.008z" />
                         </svg>
                         <div className="text-left leading-none">
-                          <span className="text-[9px] font-mono text-[#52D3A2]/80 uppercase block font-medium">Critic</span>
-                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">VERIFIER</span>
+                          <span className="text-[9px] font-mono text-[#52D3A2]/80 uppercase block font-medium">Helper 3</span>
+                          <span className="text-[11px] font-mono font-extrabold text-foreground tracking-wide uppercase">FINAL CHECK</span>
                         </div>
                       </div>
                     </foreignObject>
@@ -739,11 +724,9 @@ const About = () => {
 
           </div>
 
-          {/* ==================== OUTCOME DESCRIPTION BOX (MODERN LUXURY PROSE) ==================== */}
+          {/* ==================== OUTCOME DESCRIPTION BOX ==================== */}
           <div className="relative pl-6 text-left min-h-[105px] flex flex-col justify-center overflow-hidden py-2 bg-gradient-to-r from-accent/[0.02] via-accent/[0.005] to-transparent">
-            {/* Minimalist vertical luxury accent line with glowing indicator dot */}
             <div className="absolute left-0 top-0 bottom-0 w-[1px] bg-gradient-to-b from-accent/60 via-accent/15 to-transparent" />
-            <div className="absolute left-[-2px] top-[14px] w-[5px] h-[5px] rounded-full bg-accent shadow-[0_0_10px_#E09A8D] animate-pulse" />
             
             <AnimatePresence mode="wait">
               {activeMode === "traditional" && (
