@@ -133,12 +133,12 @@ export default function TopNavbar() {
             </span>
           </a>
 
-          <div className="flex items-center gap-5 sm:gap-7 text-[12px] font-space font-medium text-[#7FAEA6]/80">
+          <div className="flex items-center gap-4 sm:gap-6 text-[12px] font-space font-medium text-[#7FAEA6]/80">
             <a
               href="https://github.com/Yusra-Saleem"
               target="_blank"
               rel="noreferrer"
-              className="hidden sm:inline-block hover:text-[#E5EBEA] transition-colors"
+              className="hover:text-[#E5EBEA] transition-colors"
             >
               GitHub
             </a>
@@ -146,17 +146,9 @@ export default function TopNavbar() {
               href="https://linkedin.com/in/yusra-saleem-dev"
               target="_blank"
               rel="noreferrer"
-              className="hidden sm:inline-block hover:text-[#E5EBEA] transition-colors"
+              className="hover:text-[#E5EBEA] transition-colors"
             >
               LinkedIn
-            </a>
-            <a
-              href="#contact"
-              onClick={(e) => handleNavClick(e, "contact")}
-              className="text-[#E09A8D] hover:text-[#E5EBEA] transition-colors duration-200 flex items-center gap-1 group select-none cursor-pointer font-semibold"
-            >
-              <span>Contact</span>
-              <ArrowUpRight className="w-3.5 h-3.5 stroke-[2.2] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </a>
           </div>
         </div>
