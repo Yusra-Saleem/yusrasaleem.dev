@@ -21,7 +21,7 @@ const capabilities: BuildCapability[] = [
     aiFirst: true,
     accent: "#E09A8D",
     description:
-      "I build AI assistants that work around the clock, qualifying incoming leads, answering questions, handling follow-ups, and updating your team without constant manual supervision.",
+      "I build AI agents that reply to new leads, qualify real buyers, and handle routine follow-ups so your team never loses an inquiry.",
   },
   {
     id: "ai-workflow",
@@ -29,21 +29,7 @@ const capabilities: BuildCapability[] = [
     aiFirst: true,
     accent: "#7FAEA6",
     description:
-      "I connect your forms, emails, spreadsheets, and internal tools so repetitive daily tasks run automatically in the background and nothing slips through the cracks.",
-  },
-  {
-    id: "frontend-dev",
-    title: "Front End Development",
-    accent: "#7FAEA6",
-    description:
-      "I build fast, mobile-friendly websites and dashboards with clean layouts and smooth interactions so visitors stay engaged and find what they need quickly.",
-  },
-  {
-    id: "ecommerce-dev",
-    title: "E-Commerce Web Development",
-    accent: "#E09A8D",
-    description:
-      "I create online stores and booking portals where you can easily manage products, track customer orders, and accept secure online payments without hassle.",
+      "I connect your forms, spreadsheets, emails, and tools so daily busywork runs automatically in the background without manual typing.",
   },
   {
     id: "ai-interfaces",
@@ -51,47 +37,28 @@ const capabilities: BuildCapability[] = [
     aiFirst: true,
     accent: "#7FAEA6",
     description:
-      "I add smart chat assistants and document lookup tools directly into your website or knowledge portal so customers and staff get instant answers from your files.",
+      "I turn your company manuals, guides, and PDFs into a fast AI assistant so clients and staff get exact answers in seconds.",
   },
   {
-    id: "landing-branding",
-    title: "Landing Pages & Branding Websites",
+    id: "ecommerce-dev",
+    title: "E-Commerce Web Development",
     accent: "#E09A8D",
     description:
-      "I build clear, high-trust company websites and product landing pages structured to explain your value fast and turn visitors into booked calls or inquiries.",
+      "When your AI workflow also needs a client portal, booking page, or storefront, I build that supporting web layer cleanly.",
   },
 ];
 
-// Verified tech stack directly matching Yusra-Saleem GitHub repositories & profile README
+// Exact tech stack from Yusra-Saleem GitHub profile README (AI & Agentic first)
 const TECH_ROW_1: string[] = [
   "OpenAI Agents SDK",
   "Model Context Protocol (MCP)",
-  "Multi-Agent Workflows",
-  "Document RAG",
+  "Multi-Agent Swarms",
   "Qdrant Vector DB",
   "FastEmbed",
-  "n8n Workflows",
-  "Gemini API",
-  "OCR Document Parsing",
-  "OpenAI API",
+  "RAG",
 ];
 
 const TECH_ROW_2: string[] = [
-  "Next.js 15 (App Router)",
-  "React 19",
-  "TypeScript",
-  "JavaScript",
-  "Tailwind CSS",
-  "Shadcn UI",
-  "Framer Motion",
-  "React Hook Form",
-  "Docusaurus",
-  "Sanity CMS",
-  "Stripe Payments",
-  "Streamlit",
-];
-
-const TECH_ROW_3: string[] = [
   "Python",
   "FastAPI",
   "Uvicorn",
@@ -100,17 +67,35 @@ const TECH_ROW_3: string[] = [
   "PostgreSQL",
   "Neon Postgres",
   "Supabase",
-  "Prisma ORM",
+  "Prisma",
   "SQLAlchemy",
   "Alembic",
   "Zod",
-  "JWT & Better Auth",
-  "NextAuth.js",
   "Docker",
-  "AWS (EC2, S3)",
+  "AWS",
   "Vercel",
-  "GitHub Actions CI/CD",
-  "Pandas & NumPy",
+  "GitHub Actions",
+  "Git",
+];
+
+const TECH_ROW_3: string[] = [
+  "Next.js 15",
+  "React 19",
+  "TypeScript",
+  "JavaScript",
+  "SQL",
+  "Tailwind CSS",
+  "Framer Motion",
+  "Shadcn UI",
+  "React Hook Form",
+  "Docusaurus",
+  "Sanity",
+  "JWT Auth",
+  "NextAuth.js",
+  "Better Auth",
+  "Streamlit",
+  "Pandas",
+  "NumPy",
 ];
 
 export default function WhatIBuild() {
@@ -143,7 +128,7 @@ export default function WhatIBuild() {
           </h2>
 
           <p className="text-xs md:text-sm text-foreground/75 font-sans leading-relaxed max-w-md">
-            Websites, online stores, and AI automation built to save your team hours every week and turn visitors into clients.
+            Custom AI agents and automated workflows built to take daily busywork off your team, with clean web tools when needed.
           </p>
 
           <div className="pt-1">
@@ -158,9 +143,9 @@ export default function WhatIBuild() {
             />
           </div>
 
-          {/* TECH STACK & SKILLS SLIDING MATRIX (VERIFIED GITHUB STACK) */}
+          {/* TECH STACK & SKILLS SLIDING MATRIX (EXACT GITHUB README STACK) */}
           <div className="pt-4 border-t border-white/10 space-y-2 w-full max-w-md relative overflow-hidden">
-            {/* Left & Right Soft Seamless Feather Overlays */}
+            {/* Left & Right Soft Feather Overlays */}
             <div className="pointer-events-none absolute left-0 inset-y-0 w-12 bg-gradient-to-r from-[#0B1F1D] to-transparent z-20" />
             <div className="pointer-events-none absolute right-0 inset-y-0 w-12 bg-gradient-to-l from-[#0B1F1D] to-transparent z-20" />
 
@@ -171,9 +156,9 @@ export default function WhatIBuild() {
               </span>
             </div>
 
-            {/* Row 1: Agentic AI, Automation & RAG */}
+            {/* Row 1: AI & Agentic Systems */}
             <div className="relative w-full overflow-hidden">
-              <InfiniteSlider gap={8} duration={75} className="w-full py-0.5">
+              <InfiniteSlider gap={8} duration={55} className="w-full py-0.5">
                 {TECH_ROW_1.map((tech, idx) => (
                   <span
                     key={`r1-${idx}`}
@@ -185,7 +170,7 @@ export default function WhatIBuild() {
               </InfiniteSlider>
             </div>
 
-            {/* Row 2: Frontend, UI & E-Commerce */}
+            {/* Row 2: Backend, Databases & Cloud */}
             <div className="relative w-full overflow-hidden">
               <InfiniteSlider gap={8} duration={85} reverse className="w-full py-0.5">
                 {TECH_ROW_2.map((tech, idx) => (
@@ -199,9 +184,9 @@ export default function WhatIBuild() {
               </InfiniteSlider>
             </div>
 
-            {/* Row 3: Backend, Databases & Cloud */}
+            {/* Row 3: Frontend & Platforms */}
             <div className="relative w-full overflow-hidden">
-              <InfiniteSlider gap={8} duration={95} className="w-full py-0.5">
+              <InfiniteSlider gap={8} duration={80} className="w-full py-0.5">
                 {TECH_ROW_3.map((tech, idx) => (
                   <span
                     key={`r3-${idx}`}
@@ -215,7 +200,7 @@ export default function WhatIBuild() {
           </div>
         </div>
 
-        {/* RIGHT COLUMN: JSX-TAGGED CAPABILITY ACCORDION (+ / − STYLE) */}
+        {/* RIGHT COLUMN: RELEVANT JSX-TAGGED CAPABILITY ACCORDION */}
         <div className="lg:col-span-7 space-y-2.5">
           {capabilities.map((item, index) => {
             const isOpen = openIndex === index;

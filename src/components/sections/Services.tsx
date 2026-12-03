@@ -13,32 +13,32 @@ interface ProblemSolution {
 
 const PROBLEM_SOLUTIONS: ProblemSolution[] = [
   {
-    id: "manual-tasks",
-    title: "Repetitive Copy-Pasting & Manual Tasks",
-    target: "For Operations, Sales & Admin Teams",
-    problem: "Your team spends hours every week copying leads, updating spreadsheets, and moving details between apps by hand, which slows work down and causes avoidable mistakes.",
-    solution: "I set up automated workflows that read incoming leads, check the details, and update your spreadsheets and business tools for you without manual typing."
-  },
-  {
     id: "ai-crashing",
-    title: "Unreliable AI Tools Breaking Your Workflow",
-    target: "For Founders & Growing Teams",
-    problem: "Simple AI chat setups often misunderstand messy customer messages or reply in the wrong format, causing broken records and extra cleanup work for your staff.",
-    solution: "I build AI tools with built-in checks and backup rules so every output stays clean, accurate, and safe for your customer records and live workflows."
+    title: "AI Bots Giving Wrong Answers or Breaking",
+    target: "For Businesses Wanting Reliable AI",
+    problem: "Cheap AI setups often guess answers, misunderstand messy customer messages, or send broken replies that hurt trust with your buyers.",
+    solution: "I build AI agents with strict checks and backup rules so every reply sticks to your real business facts and finishes the job properly."
   },
   {
-    id: "tools-sync",
-    title: "Website, Store & Customer Lists Out of Sync",
-    target: "For Online Stores & Service Businesses",
-    problem: "Orders, contact form inquiries, and product updates get stuck in separate places when your website, checkout, and customer list do not talk to each other.",
-    solution: "I connect your website, store catalog, payments, and customer records together so every new order or inquiry updates automatically in one place."
+    id: "manual-tasks",
+    title: "Hours Wasted Sorting Leads & Copying Data",
+    target: "For Operations, Sales & Admin Teams",
+    problem: "Your staff loses valuable hours every day reading incoming inquiries, qualifying leads by hand, and typing details between tools.",
+    solution: "I set up AI agents that read new messages right away, sort qualified leads, update your sheets or records, and send follow-ups for you."
   },
   {
     id: "after-hours-leads",
-    title: "Visitors Struggling to Find Answers Quickly",
-    target: "For Product, Support & Docs Teams",
-    problem: "Clients and staff waste time scrolling through long manuals, PDFs, or multi-page guides whenever they just need one quick, clear answer.",
-    solution: "I add a smart assistant trained on your own company documents and guides so visitors can ask questions in plain language and get the right answer right away."
+    title: "Clients Waiting Too Long for Doc Answers",
+    target: "For Support, Training & Product Teams",
+    problem: "Customers and employees give up when they have to dig through huge PDFs, company guides, or manuals just to find one simple answer.",
+    solution: "I build a private AI search assistant trained on your own files so anyone can ask a plain question and get the exact answer with source pages."
+  },
+  {
+    id: "tools-sync",
+    title: "Web App & Customer Data Out of Sync",
+    target: "For Client Portals & Online Stores",
+    problem: "When your booking forms, checkout, and customer records sit in separate places, orders get missed and teams have to fix things manually.",
+    solution: "Where needed, I connect a clean web portal and payment flow at the front end so every new order or client inquiry saves cleanly in one place."
   }
 ];
 

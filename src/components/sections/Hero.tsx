@@ -86,7 +86,7 @@ const Hero = () => {
             Agents
           </h1>
           <p className="text-[13.5px] text-foreground/95 leading-relaxed font-sans max-w-[320px]">
-            I build fast websites, online stores, and practical AI assistants that handle busywork and keep your business running smoothly.
+            Tell me what slows your team down. I build AI agents that handle daily follow-ups, answer customer questions, and get real work done on time.
           </p>
         </motion.div>
 
@@ -185,7 +185,7 @@ const Hero = () => {
             </motion.span>
           </h1>
           <p className="text-[13.5px] text-foreground/90 leading-relaxed font-sans max-w-xs mx-auto">
-            I build fast websites, online stores, and practical AI assistants that handle busywork and keep your business running smoothly.
+            Tell me what slows your team down. I build AI agents that handle daily follow-ups, answer customer questions, and get real work done on time.
           </p>
         </div>
         <div className="flex gap-4 items-center">
@@ -221,7 +221,7 @@ const Hero = () => {
         {/* Middle: Animated status text */}
         <div className="h-6 flex items-center flex-grow px-0 md:px-6 overflow-hidden">
           <span className="font-mono text-[11px] text-secondary/95 tracking-wide block truncate font-bold uppercase animate-text-slide">
-            FOCUS: BUSINESS AUTOMATION • CUSTOM WEBSITES • AI ASSISTANTS • CLIENT PORTALS
+            FOCUS: CUSTOM AI AGENTS • WORKFLOW AUTOMATION • SMART SUPPORT BOTS • WEB APPS
           </span>
         </div>
         

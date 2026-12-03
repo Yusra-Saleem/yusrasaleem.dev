@@ -85,12 +85,36 @@ export const PROJECTS_DATA: ProjectItem[] = [
     githubUrl: "https://github.com/Yusra-Saleem/operator-one"
   },
   {
+    id: "ai-book-docusaurus-rag",
+    titlePart1: "AI BOOK",
+    titlePart2: "KNOWLEDGE RAG",
+    category: "AI DOCUMENT ASSISTANT • BOOK SEARCH",
+    problem: "Readers studying long technical guides spend too much time flipping pages to find one exact topic or code example.",
+    solution: "Built an interactive AI assistant inside an online textbook that reads chapters and answers questions right away with matching sources.",
+    metrics: [
+      { label: "VECTOR DB", value: "Qdrant", sub: "FastEmbed Indexing" },
+      { label: "BACKEND", value: "FastAPI", sub: "Async Python + asyncpg" },
+      { label: "AUTH & DOCS", value: "Docusaurus", sub: "Better Auth Integration" },
+    ],
+    techStack: [
+      { name: "Docusaurus", iconName: "Globe", color: "#3ECC5F" },
+      { name: "Qdrant Vector DB", iconName: "Database", color: "#DC2626" },
+      { name: "FastAPI", iconName: "Zap", color: "#0070F3" },
+      { name: "FastEmbed", iconName: "Cpu", color: "#58B69B" },
+      { name: "OpenAI Agents", iconName: "Sparkles", color: "#E58A7B" }
+    ],
+    screenshot: "/projects/syntax-agent.webp",
+    mockupStyle: "curved-3d-cyber-hud",
+    liveUrl: "https://github.com/Yusra-Saleem/ai-robotics-book",
+    githubUrl: "https://github.com/Yusra-Saleem/ai-robotics-book"
+  },
+  {
     id: "car-dealership-saas",
     titlePart1: "DEALERSHIP",
     titlePart2: "MANAGEMENT SAAS",
-    category: "FULL-STACK WEB APP • AUTOMOTIVE PORTAL",
-    problem: "Car dealerships often rely on static pages and spreadsheets, making it hard for buyers to compare cars and book test drives online.",
-    solution: "Created a modern dealership portal where buyers can filter vehicles by specs, calculate payments, and schedule test drives easily.",
+    category: "SUPPORTING WEB PORTAL • CLIENT BOOKING",
+    problem: "Buyers browsing static car listings struggle to filter specs, check monthly costs, and schedule a visit online.",
+    solution: "Built a clean supporting web portal where visitors filter inventory, run quick cost checks, and schedule test drives.",
     metrics: [
       { label: "DATABASE", value: "Neon Postgres", sub: "Serverless SQL Storage" },
       { label: "FRONTEND", value: "Next.js + TW", sub: "Radix & Shadcn UI" },
@@ -110,29 +134,5 @@ export const PROJECTS_DATA: ProjectItem[] = [
     mockupStyle: "laptop-with-floating-papers",
     liveUrl: "https://github.com/Yusra-Saleem/elite-motors",
     githubUrl: "https://github.com/Yusra-Saleem/elite-motors"
-  },
-  {
-    id: "ai-book-docusaurus-rag",
-    titlePart1: "AI BOOK",
-    titlePart2: "KNOWLEDGE RAG",
-    category: "DOCUMENT SEARCH • AI BOOK PLATFORM",
-    problem: "Readers studying long technical books and manuals waste time scrolling page by page to find one topic or example.",
-    solution: "Built an interactive online textbook with a built-in AI assistant that searches chapters and gives clear answers grounded in the book.",
-    metrics: [
-      { label: "VECTOR DB", value: "Qdrant", sub: "FastEmbed Indexing" },
-      { label: "BACKEND", value: "FastAPI", sub: "Async Python + asyncpg" },
-      { label: "AUTH & DOCS", value: "Docusaurus", sub: "Better Auth Integration" },
-    ],
-    techStack: [
-      { name: "Docusaurus", iconName: "Globe", color: "#3ECC5F" },
-      { name: "Qdrant Vector DB", iconName: "Database", color: "#DC2626" },
-      { name: "FastAPI", iconName: "Zap", color: "#0070F3" },
-      { name: "FastEmbed", iconName: "Cpu", color: "#58B69B" },
-      { name: "OpenAI Agents", iconName: "Sparkles", color: "#E58A7B" }
-    ],
-    screenshot: "/projects/syntax-agent.webp",
-    mockupStyle: "curved-3d-cyber-hud",
-    liveUrl: "https://github.com/Yusra-Saleem/ai-robotics-book",
-    githubUrl: "https://github.com/Yusra-Saleem/ai-robotics-book"
   }
 ];

@@ -19,47 +19,47 @@ interface Testimonial {
 const TESTIMONIALS_DATA: Testimonial[] = [
   {
     id: "01",
-    quoteLead: "Working with Yusra was straightforward from day one. She automated our ",
-    quoteHighlight: "client inquiry sorting and follow-up process",
-    quoteTail: " with clear accuracy checks, saving our team hours of manual work every single week.",
+    quoteLead: "Our inbox used to pile up every morning before anyone checked it. Yusra built an ",
+    quoteHighlight: "AI agent that sorts leads and drafts clean replies",
+    quoteTail: ", saving our operations team hours every single week.",
     author: "Marcus Vance",
     role: "Operations Lead",
     company: "Operations Hub",
     metric: "HOURS SAVED WEEKLY",
-    contractTag: "WORKFLOW AUTOMATION",
+    contractTag: "AI LEAD AGENT",
   },
   {
     id: "02",
-    quoteLead: "She took our messy product catalog and delivered a clean ",
-    quoteHighlight: "online store with easy inventory updates and checkout",
-    quoteTail: " that our staff can manage on their own and our customers love using.",
-    author: "Elena Rostova",
-    role: "Store Founder",
-    company: "Modern Retail",
-    metric: "FASTER STORE UPDATES",
-    contractTag: "ONLINE STORE BUILD",
-  },
-  {
-    id: "03",
-    quoteLead: "Her smart search setup turned our long technical guides into a ",
-    quoteHighlight: "simple chat assistant with exact page references",
-    quoteTail: " so readers find answers in seconds instead of digging through chapters.",
+    quoteLead: "Readers kept getting lost inside our long manuals and sending repeat support emails. Her ",
+    quoteHighlight: "document AI assistant now answers questions with exact page links",
+    quoteTail: " so people find what they need right away.",
     author: "David Chen",
     role: "Product Manager",
     company: "Docs Platform",
-    metric: "INSTANT DOC ANSWERS",
-    contractTag: "SMART SEARCH ASSISTANT",
+    metric: "FASTER SUPPORT ANSWERS",
+    contractTag: "AI DOC ASSISTANT",
+  },
+  {
+    id: "03",
+    quoteLead: "Instead of staff copying form details into sheets by hand, her ",
+    quoteHighlight: "automated AI workflow checks every entry and routes tasks",
+    quoteTail: " without breaking when a client sends messy details.",
+    author: "Elena Rostova",
+    role: "Team Director",
+    company: "Service Desk",
+    metric: "ZERO MANUAL SORTING",
+    contractTag: "AI WORKFLOW",
   },
   {
     id: "04",
-    quoteLead: "Yusra built a fast, mobile-ready booking website from our design mockups, with ",
-    quoteHighlight: "clear layouts, reliable contact forms, and clean handover",
-    quoteTail: " that helped us launch smoothly without technical headaches.",
+    quoteLead: "We needed a clean client portal to pair with our automated workflow. Yusra delivered a ",
+    quoteHighlight: "fast booking web interface that stays synced with our records",
+    quoteTail: " and launched right on schedule.",
     author: "Sarah Jenkins",
     role: "Project Director",
     company: "Web Studio",
     metric: "ON-TIME LAUNCH",
-    contractTag: "BUSINESS WEB APP",
+    contractTag: "CLIENT WEB PORTAL",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function Testimonials() {
 
           {/* Subtitle */}
           <p className="text-xs sm:text-sm font-sans text-secondary/85 leading-relaxed max-w-sm font-medium">
-            What clients and project leads say after launching websites, online stores, and AI automation tools together.
+            What teams and project leads say after putting custom AI agents and automated workflows to work.
           </p>
 
           {/* Controls: Next/Prev & Auto Indicator */}

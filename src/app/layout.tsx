@@ -18,10 +18,10 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   title: {
-    default: "Yusra Saleem | Full-Stack & AI Systems Developer",
+    default: "Yusra Saleem | AI Agents & Workflow Automation Developer",
     template: "%s | Yusra Saleem",
   },
-  description: "Yusra Saleem builds practical AI agent workflows, document RAG search systems, and full-stack web applications with Next.js, FastAPI, and PostgreSQL.",
+  description: "Yusra Saleem builds custom AI agents, workflow automation, and document search assistants that handle busywork for growing teams.",
   keywords: [
     "Yusra Saleem",
     "AI Systems Developer",

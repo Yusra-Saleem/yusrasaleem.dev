@@ -110,13 +110,13 @@ const About = () => {
           {/* Design Philosophy Quote */}
           <div className="relative pl-4 border-l-2 border-accent/40 py-1">
             <p className="text-sm italic font-sans text-foreground/90 leading-relaxed">
-              &ldquo;Good software should feel effortless for your customers while taking repetitive work off your team every single day.&rdquo;
+              &ldquo;You do not need more software to manage. You need AI that quietly finishes the work for you.&rdquo;
             </p>
           </div>
 
           {/* Biography */}
           <p className="text-[13.5px] text-foreground/90 leading-relaxed font-sans font-normal">
-            I help businesses and growing teams replace slow manual work with clean software. Whether you need a <span className="text-accent font-semibold">modern company website or online store</span> that brings in customers, or <span className="text-secondary font-bold">smart AI workflows</span> that sort inquiries, read documents, and update records for you, I build reliable systems that fit right into how you work.
+            Most teams lose half their week sorting messages, checking documents, and chasing follow-ups by hand. I build <span className="text-secondary font-bold">practical AI agents</span> that take over those daily bottlenecks, respond to customers accurately, and keep operations moving without mistakes. When needed, I also build clean web dashboards at the end to put everything in one place.
           </p>
 
           {/* ── Stat Chips: Experience + Availability ── */}
@@ -177,27 +177,12 @@ const About = () => {
               Autonomous Workflows
             </h3>
             <p className="text-xs text-foreground/90 leading-relaxed font-normal">
-              Switch between tabs to see how everyday business websites, error-checked AI assistants, and coordinated task helpers keep work moving smoothly.
+              Pick a mode below to see how safe AI workflows, multi-agent task handoffs, and web apps handle your work cleanly.
             </p>
           </div>
 
           {/* Mode Switcher Pill */}
           <div className="flex flex-nowrap border border-secondary/15 rounded-full p-1 bg-[#0C2220]/95 w-full max-w-md relative z-10 gap-0.5 sm:gap-1 overflow-x-auto no-scrollbar">
-            <button
-              onClick={() => setActiveMode("traditional")}
-              className={`flex-1 py-1.5 px-2 sm:px-3 rounded-full text-[9px] sm:text-[10.5px] font-mono tracking-wider uppercase transition-all duration-300 relative cursor-pointer text-center shrink-0 ${
-                activeMode === "traditional" ? "text-[#0B1F1D] font-extrabold" : "text-foreground/85 hover:text-foreground font-bold"
-              }`}
-            >
-              {activeMode === "traditional" && (
-                <motion.div
-                  layoutId="sandboxToggle"
-                  className="absolute inset-0 bg-secondary rounded-full -z-10"
-                  transition={{ type: "spring", stiffness: 380, damping: 30 }}
-                />
-              )}
-              Full-Stack SaaS
-            </button>
             <button
               onClick={() => setActiveMode("healing")}
               className={`flex-1 py-1.5 px-2 sm:px-3 rounded-full text-[9px] sm:text-[10.5px] font-mono tracking-wider uppercase transition-all duration-300 relative cursor-pointer text-center shrink-0 ${
@@ -227,6 +212,21 @@ const About = () => {
                 />
               )}
               Multi-Agent Teams
+            </button>
+            <button
+              onClick={() => setActiveMode("traditional")}
+              className={`flex-1 py-1.5 px-2 sm:px-3 rounded-full text-[9px] sm:text-[10.5px] font-mono tracking-wider uppercase transition-all duration-300 relative cursor-pointer text-center shrink-0 ${
+                activeMode === "traditional" ? "text-[#0B1F1D] font-extrabold" : "text-foreground/85 hover:text-foreground font-bold"
+              }`}
+            >
+              {activeMode === "traditional" && (
+                <motion.div
+                  layoutId="sandboxToggle"
+                  className="absolute inset-0 bg-secondary rounded-full -z-10"
+                  transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                />
+              )}
+              Full-Stack SaaS
             </button>
           </div>
 
@@ -769,7 +769,7 @@ const About = () => {
                     </span>
                   </div>
                   <p className="text-[13px] text-foreground/80 leading-[1.7] font-light pr-8">
-                    <span className="text-foreground font-semibold border-b border-accent/25 pb-[1px]">Connected website and payment flow</span> that works reliably for your customers. Visitors browse fast pages, complete checkouts securely, and every order is saved accurately.
+                    <span className="text-foreground font-semibold border-b border-accent/25 pb-[1px]">Clean web and payment flow</span> when your AI agents also need a customer dashboard, order page, or simple booking portal.
                   </p>
                 </motion.div>
               )}
@@ -797,7 +797,7 @@ const About = () => {
                     </span>
                   </div>
                   <p className="text-[13px] text-foreground/80 leading-[1.7] font-light pr-8">
-                    <span className="text-accent font-semibold border-b border-accent/25 pb-[1px]">Structured error handling</span> keeps AI workflows from failing on unexpected inputs. When a step returns bad data, validation checks catch it and trigger a retry loop so <span className="text-foreground font-semibold border-b border-accent/25 pb-[1px]">tasks finish cleanly</span> without breaking the app.
+                    <span className="text-accent font-semibold border-b border-accent/25 pb-[1px]">Built-in safety checks</span> stop bad AI replies before they reach your customers. If an answer looks off, automatic validation catches it and fixes the output right away.
                   </p>
                 </motion.div>
               )}
@@ -825,7 +825,7 @@ const About = () => {
                     </span>
                   </div>
                   <p className="text-[13px] text-foreground/80 leading-[1.7] font-light pr-8">
-                    <span className="text-[#52D3A2] font-semibold border-b border-[#52D3A2]/25 pb-[1px]">Focused AI teamwork</span> led by one smart coordinator. Separate helpers look up your info, prepare the reply or update, and run a <span className="text-foreground font-semibold border-b border-white/20 pb-[1px]">quick accuracy check</span> before finishing the job.
+                    <span className="text-[#52D3A2] font-semibold border-b border-[#52D3A2]/25 pb-[1px]">Teamwork between focused agents</span>. One reads your incoming request, another drafts the exact response, and a final check confirms <span className="text-foreground font-semibold border-b border-white/20 pb-[1px]">everything is right</span> before sending.
                   </p>
                 </motion.div>
               )}

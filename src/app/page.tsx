@@ -74,7 +74,7 @@ export default function Page() {
       <footer className="w-full border-t border-secondary/15 py-8 px-6 md:px-12 text-xs font-mono text-secondary/70">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="tracking-wide text-center sm:text-left">
-            &copy; {new Date().getFullYear()} <span className="text-[#E5EBEA] font-bold">Yusra Saleem</span> • Full-Stack &amp; AI Systems Developer
+            &copy; {new Date().getFullYear()} <span className="text-[#E5EBEA] font-bold">Yusra Saleem</span> • AI Agents &amp; Automation Developer
           </p>
           <div className="flex items-center gap-5 text-[11px] uppercase tracking-widest font-bold">
             <a href="https://github.com/Yusra-Saleem" target="_blank" rel="noreferrer" className="hover:text-[#7FAEA6] transition-colors">GitHub</a>
