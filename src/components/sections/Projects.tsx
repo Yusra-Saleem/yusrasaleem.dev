@@ -255,9 +255,6 @@ function Isometric3DTiltedDeckMockup({ project, onZoom }: ComponentProps) {
             onClick={() => onZoom(secondaryImg)}
             className="absolute -top-3.5 -left-4 sm:-left-5 w-full max-w-xs sm:max-w-sm mx-auto rounded-xl overflow-hidden bg-[#040e0d] border border-white/15 shadow-lg opacity-65 transform scale-[0.95] -rotate-2 cursor-pointer"
           >
-            <div className="bg-[#030a09] px-3 py-1 flex items-center justify-between border-b border-white/5 text-[8.5px] font-space text-foreground/50">
-              <span className="text-[#E09A8D] font-bold">SECONDARY CANVAS</span>
-            </div>
             <div className="relative aspect-[16/10] w-full bg-slate-950">
               <Image
                 src={secondaryImg}
@@ -276,15 +273,12 @@ function Isometric3DTiltedDeckMockup({ project, onZoom }: ComponentProps) {
             onClick={() => onZoom(project.screenshot)}
             className="relative max-w-xs sm:max-w-sm mx-auto rounded-xl overflow-hidden bg-[#061413] border border-white/20 shadow-xl z-20 cursor-pointer group/screen"
           >
-            <div className="bg-[#040e0d] px-3 py-1.5 flex items-center justify-between border-b border-white/10 text-[9px] font-space text-foreground/50">
-              <div className="flex gap-1">
+            <div className="bg-[#040e0d] px-3 py-2 flex items-center border-b border-white/10">
+              <div className="flex gap-1.5">
                 <span className="w-2 h-2 rounded-full bg-red-500/80" />
                 <span className="w-2 h-2 rounded-full bg-yellow-500/80" />
                 <span className="w-2 h-2 rounded-full bg-green-500/80" />
               </div>
-              <span className="text-[9px] font-space font-bold text-[#7FAEA6] uppercase tracking-widest flex items-center gap-1">
-                PREVIEW SCREEN ↗
-              </span>
             </div>
 
             <div className="relative aspect-[16/10] w-full bg-slate-950">
@@ -329,11 +323,8 @@ function LaptopWithMobileDuoMockup({ project, onZoom }: ComponentProps) {
             onClick={() => onZoom(project.screenshot)}
             className="relative rounded-t-xl overflow-hidden bg-[#071312] border border-[#7FAEA6]/40 shadow-xl p-1.5 pb-0 cursor-pointer"
           >
-            <div className="flex justify-between items-center px-2 pb-1">
+            <div className="flex justify-center items-center px-2 pb-1.5 pt-0.5">
               <span className="w-1.5 h-1.5 rounded-full bg-[#030a09] border border-white/20" />
-              <span className="text-[8px] font-space text-[#7FAEA6] uppercase tracking-wider font-bold">
-                PREVIEW SCREEN ↗
-              </span>
             </div>
 
             <div className="relative aspect-[16/10] w-full rounded-t-lg overflow-hidden bg-slate-950">
@@ -398,9 +389,6 @@ function LaptopWithFloatingPapersMockup({ project, onZoom }: ComponentProps) {
           onClick={() => onZoom(topPaperImg)}
           className="absolute top-2 right-1 sm:right-4 w-28 sm:w-36 bg-[#091A18] border border-[#7FAEA6]/40 rounded-lg p-1.5 shadow-lg z-10 transform rotate-3 cursor-pointer"
         >
-          <div className="text-[8px] font-space text-[#7FAEA6] font-bold uppercase tracking-wider mb-1">
-            SCREEN MOCKUP
-          </div>
             <div className="relative aspect-[16/9] w-full rounded overflow-hidden bg-slate-950">
               <Image src={topPaperImg} alt="Paper Card Top" fill sizes="(max-width: 640px) 100vw, 200px" quality={80} loading="lazy" className="object-cover object-center" />
             </div>
@@ -413,11 +401,8 @@ function LaptopWithFloatingPapersMockup({ project, onZoom }: ComponentProps) {
             onClick={() => onZoom(project.screenshot)}
             className="relative rounded-t-xl overflow-hidden bg-[#061413] border border-white/20 shadow-xl p-1.5 pb-0 cursor-pointer"
           >
-            <div className="flex justify-between items-center px-2 pb-1">
+            <div className="flex justify-center items-center px-2 pb-1.5 pt-0.5">
               <span className="w-1.5 h-1.5 rounded-full bg-slate-900 border border-white/20" />
-              <span className="text-[8px] font-space text-[#7FAEA6] uppercase tracking-wider font-bold">
-                PREVIEW SCREEN ↗
-              </span>
             </div>
 
             <div className="relative aspect-[16/10] w-full rounded-t-lg overflow-hidden bg-slate-950">
@@ -435,9 +420,6 @@ function LaptopWithFloatingPapersMockup({ project, onZoom }: ComponentProps) {
           onClick={() => onZoom(leftPaperImg)}
           className="absolute -bottom-4 -left-2 sm:left-1 w-32 sm:w-40 bg-[#091A18] border border-[#E09A8D]/40 rounded-lg p-1.5 shadow-lg z-30 transform -rotate-3 cursor-pointer"
         >
-          <div className="text-[8px] font-space text-[#E09A8D] font-bold uppercase tracking-wider mb-1">
-            WEB SCREEN
-          </div>
           <div className="relative aspect-[16/9] w-full rounded overflow-hidden bg-slate-950">
             <Image src={leftPaperImg} alt="Paper Card Left" fill sizes="(max-width: 640px) 100vw, 200px" quality={80} loading="lazy" className="object-cover object-bottom" />
           </div>
@@ -448,9 +430,6 @@ function LaptopWithFloatingPapersMockup({ project, onZoom }: ComponentProps) {
           onClick={() => onZoom(rightPaperImg)}
           className="absolute -bottom-5 -right-2 sm:right-0 w-32 sm:w-38 bg-[#091A18] border border-[#7FAEA6]/40 rounded-lg p-1.5 shadow-lg z-30 transform rotate-2 cursor-pointer"
         >
-          <div className="text-[8px] font-space text-[#7FAEA6] font-bold uppercase tracking-wider mb-1">
-            DETAIL VIEW
-          </div>
           <div className="relative aspect-[16/9] w-full rounded overflow-hidden bg-slate-950">
             <Image src={rightPaperImg} alt="Paper Card Right" fill sizes="(max-width: 640px) 100vw, 200px" quality={80} loading="lazy" className="object-cover object-center" />
           </div>
@@ -480,13 +459,12 @@ function Curved3DCyberHudMockup({ project, onZoom }: ComponentProps) {
             onClick={() => onZoom(project.screenshot)}
             className="relative rounded-xl overflow-hidden bg-[#040e0d] border border-[#7FAEA6]/40 shadow-xl cursor-pointer"
           >
-            <div className="bg-[#030a09] px-3 py-1.5 flex items-center justify-between border-b border-white/10 text-[9px] font-space text-foreground/50">
-              <span className="text-[#7FAEA6] font-bold uppercase tracking-wider">
-                PREDICTIVE RETENTION MONITOR
-              </span>
-              <span className="text-emerald-400 font-bold">
-                VIEW SCREEN ↗
-              </span>
+            <div className="bg-[#030a09] px-3 py-2 flex items-center border-b border-white/10">
+              <div className="flex gap-1.5">
+                <span className="w-2 h-2 rounded-full bg-red-500/80" />
+                <span className="w-2 h-2 rounded-full bg-yellow-500/80" />
+                <span className="w-2 h-2 rounded-full bg-green-500/80" />
+              </div>
             </div>
 
             <div className="relative aspect-[16/9] w-full bg-slate-950">

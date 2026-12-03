@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import InteractiveButton from "@/components/ui/InteractiveButton";
 
 interface NavItem {
   id: string;
@@ -12,8 +13,9 @@ const NAV_ITEMS: NavItem[] = [
   { id: "solutions", label: "About" },
   { id: "services", label: "Services" },
   { id: "projects", label: "Projects" },
-  { id: "contact", label: "Work Together" },
 ];
+
+const ALL_SECTIONS = [...NAV_ITEMS, { id: "contact", label: "Work Together" }];
 
 export default function TopNavbar() {
   const [activeSection, setActiveSection] = useState("");
@@ -40,6 +42,8 @@ export default function TopNavbar() {
       const el = document.getElementById(item.id);
       if (el) observer.observe(el);
     });
+    const contactEl = document.getElementById("contact");
+    if (contactEl) observer.observe(contactEl);
 
     let ticking = false;
     let lastScrolled = false;
@@ -142,10 +146,10 @@ export default function TopNavbar() {
           </span>
         </a>
 
-        {/* RIGHT (DESKTOP): CLEAN OPEN EDITORIAL LINKS */}
+        {/* RIGHT (DESKTOP): CLEAN LINKS + | DIVIDER + THEME BORDERED BUTTON */}
         <nav
           aria-label="Primary"
-          className="hidden md:flex items-center gap-8 relative isolate"
+          className="hidden md:flex items-center gap-7 relative isolate"
         >
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.id;
@@ -175,6 +179,20 @@ export default function TopNavbar() {
               </a>
             );
           })}
+
+          <span
+            aria-hidden="true"
+            className="h-4 w-[1.5px] bg-[#7FAEA6]/35 shrink-0"
+          />
+
+          <InteractiveButton
+            href="#contact"
+            onClick={(e) => handleNavClick(e as React.MouseEvent<HTMLAnchorElement>, "contact")}
+            label="Work Together"
+            hoverLabel="Work Together ↗"
+            variant="primary"
+            className="px-4 py-2 min-w-[140px]"
+          />
         </nav>
 
         {/* MOBILE MENU TOGGLE */}
@@ -213,7 +231,7 @@ export default function TopNavbar() {
             className="md:hidden bg-[#04100E] border-t border-white/10 border-b border-white/15 px-6 py-4 shadow-[0_16px_40px_rgba(0,0,0,0.65)]"
           >
             <div className="flex flex-col gap-1">
-              {NAV_ITEMS.map((item) => {
+              {ALL_SECTIONS.map((item) => {
                 const isActive = activeSection === item.id;
                 return (
                   <a

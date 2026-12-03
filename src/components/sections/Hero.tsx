@@ -10,7 +10,7 @@ const C = { accent: "#E09A8D", secondary: "#7FAEA6", bg: "#0B1F1D", deep: "#030C
 /* ─── Hero ───────────────────────────────────────────────────────────────────── */
 const Hero = () => {
   return (
-    <div className="w-full max-w-6xl mx-auto px-6 pt-1 pb-2 relative flex flex-col items-center overflow-visible">
+    <div className="w-full max-w-6xl mx-auto px-6 pt-2 pb-0 relative flex flex-col items-center overflow-visible">
 
       {/* ══════════════════════════════════════════════════════════════════════ */}
       {/*  ENHANCED GRADIENT MESH BACKGROUND                                  */}
@@ -65,7 +65,7 @@ const Hero = () => {
       {/* ══════════════════════════════════════════════════════════════════════ */}
 
       {/* Desktop grid */}
-      <div className="hidden lg:block relative w-full h-[475px] overflow-visible z-10">
+      <div className="hidden lg:block relative w-full h-[520px] overflow-visible z-10">
 
         {/* LEFT — opposing glide from left */}
         <motion.div
@@ -198,7 +198,7 @@ const Hero = () => {
       </div>
 
       {/* ENHANCED Status bar */}
-      <div className="w-full mt-4 p-4 sm:p-5 border border-secondary/15 rounded-md flex flex-col md:flex-row justify-between items-start md:items-center gap-4 z-40 bg-[#0C2220]/95 relative">
+      <div className="w-full mt-5 mb-2 p-4 sm:p-5 border border-secondary/15 rounded-md flex flex-col md:flex-row justify-between items-start md:items-center gap-4 z-40 bg-[#0C2220]/95 relative">
         <div className="absolute top-0 left-5 right-5 h-[1px] bg-gradient-to-r from-transparent via-secondary/10 to-transparent pointer-events-none" />
         
         {/* Left: Core Practice label */}
