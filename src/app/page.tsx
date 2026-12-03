@@ -71,31 +71,32 @@ export default function Page() {
 
       </main>
 
-      {/* Architectural Studio Footer (Plannior-inspired depth & watermark without nav links) */}
-      <footer className="relative w-full bg-[#030B0A] overflow-hidden pt-12 pb-8 px-6 md:px-12">
+      {/* Architectural Studio Footer (Compact with watermark & icon-only logo) */}
+      <footer className="relative w-full bg-[#030B0A] overflow-hidden pt-7 pb-5 px-6 md:px-12">
         {/* Top Glowing Gradient Hairline Divider */}
         <div
           aria-hidden="true"
-          className="max-w-4xl mx-auto h-[1px] bg-gradient-to-r from-transparent via-[#7FAEA6]/45 via-[#E09A8D]/40 to-transparent mb-12"
+          className="max-w-4xl mx-auto h-[1px] bg-gradient-to-r from-transparent via-[#7FAEA6]/45 via-[#E09A8D]/40 to-transparent mb-6"
         />
 
         {/* Subtle Atmospheric Top Radial Glow */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[780px] h-[220px] opacity-25"
+          className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[680px] h-[160px] opacity-25"
           style={{
             background:
               "radial-gradient(ellipse at top, rgba(127, 174, 166, 0.25) 0%, rgba(224, 154, 141, 0.08) 45%, transparent 75%)",
           }}
         />
 
-        <div className="relative z-10 max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-10">
-          {/* Left: Brand Signature + Short Line */}
-          <div className="space-y-3 max-w-sm">
-            <div className="flex items-center gap-3">
+        <div className="relative z-10 max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-5">
+          {/* Left: Icon-Only Logo + Short Line */}
+          <div className="space-y-2.5 max-w-sm">
+            <div className="flex items-center">
               <svg
                 viewBox="0 0 24 24"
-                className="w-5 h-5 fill-none stroke-current stroke-[2.2] text-[#7FAEA6] shrink-0"
+                className="w-6 h-6 fill-none stroke-current stroke-[2.2] text-[#7FAEA6] shrink-0"
+                aria-label="Yusra Logo"
               >
                 <path
                   d="M6 6L12 13.5L18 6"
@@ -108,13 +109,9 @@ export default function Page() {
                   className="stroke-[#E09A8D]"
                 />
               </svg>
-              <span aria-hidden="true" className="h-4 w-[1.5px] bg-[#7FAEA6]/35" />
-              <span className="font-space font-semibold text-[16px] tracking-[-0.02em] text-[#E5EBEA]">
-                Yusra Saleem
-              </span>
             </div>
 
-            <p className="text-[13px] text-[#E5EBEA]/60 leading-relaxed font-sans">
+            <p className="text-[12.5px] text-[#E5EBEA]/60 leading-relaxed font-sans">
               Reliable AI agents and automated workflows built to take daily busywork off your team.
             </p>
           </div>
@@ -149,22 +146,20 @@ export default function Page() {
           </div>
         </div>
 
-        {/* Giant Atmospheric Background Wordmark */}
+        {/* Compact Atmospheric Background Wordmark */}
         <div
           aria-hidden="true"
-          className="relative w-full overflow-hidden flex justify-center items-end select-none pointer-events-none pt-2 pb-1"
+          className="relative w-full overflow-hidden flex justify-center items-end select-none pointer-events-none pt-1 pb-0.5"
         >
-          <span className="font-space font-black uppercase tracking-[-0.03em] leading-[0.82] text-[12.5vw] sm:text-[10.5vw] md:text-[9.5vw] text-[#7FAEA6]/[0.07] whitespace-nowrap">
+          <span className="font-space font-black uppercase tracking-[-0.03em] leading-[0.8] text-[10vw] sm:text-[8.5vw] md:text-[7.5vw] text-[#7FAEA6]/[0.07] whitespace-nowrap">
             YUSRA SALEEM
           </span>
         </div>
 
         {/* Bottom Copyright Strip */}
-        <div className="relative z-10 max-w-6xl mx-auto pt-4 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-3 text-[11.5px] font-mono text-[#7FAEA6]/65 sm:pr-12">
+        <div className="relative z-10 max-w-6xl mx-auto pt-3 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-2 text-[11.5px] font-mono text-[#7FAEA6]/65 sm:pr-12">
           <p className="text-center sm:text-left">
-            &copy; {new Date().getFullYear()} Yusra Saleem &bull; Built by{" "}
-            <span className="text-[#E09A8D] font-semibold">Yusra Saleem</span>{" "}
-            &bull; All rights reserved
+            &copy; {new Date().getFullYear()} Yusra Saleem &bull; All rights reserved
           </p>
         </div>
       </footer>
