@@ -210,18 +210,29 @@ const Hero = () => {
       <div className="w-full mt-6 p-5 border border-secondary/15 rounded-md flex flex-col md:flex-row justify-between items-start md:items-center gap-4 z-40 bg-[#0C2220]/95 relative">
         <div className="absolute top-0 left-5 right-5 h-[1px] bg-gradient-to-r from-transparent via-secondary/10 to-transparent pointer-events-none" />
         
-        {/* Left: Core Focus label */}
+        {/* Left: Core Practice label */}
         <div className="flex items-center shrink-0">
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-emerald-400 font-bold">
-            AI WORKFLOW SYSTEMS
+            CORE CAPABILITIES
           </span>
         </div>
         
-        {/* Middle: Animated status text */}
-        <div className="h-6 flex items-center flex-grow px-0 md:px-6 overflow-hidden">
-          <span className="font-mono text-[11px] text-secondary/95 tracking-wide block truncate font-bold uppercase animate-text-slide">
-            FOCUS: CUSTOM AI AGENTS • WORKFLOW AUTOMATION • SMART SUPPORT BOTS • WEB APPS
-          </span>
+        {/* Middle: Seamless marquee specialty line */}
+        <div className="h-6 flex items-center flex-grow px-0 md:px-6 overflow-hidden relative">
+          <div
+            className="flex items-center whitespace-nowrap animate-infinite-slider-left"
+            style={{ "--slider-duration": "24s" } as React.CSSProperties}
+          >
+            <span className="font-mono text-[11px] text-secondary/95 tracking-wide font-bold uppercase pr-10">
+              SPECIALITY: AGENTIC AI ARCHITECTURE &bull; AUTONOMOUS WORKFLOWS &bull; VOICE &amp; RAG AGENTS &bull; SCALABLE WEB PLATFORMS
+            </span>
+            <span
+              aria-hidden="true"
+              className="font-mono text-[11px] text-secondary/95 tracking-wide font-bold uppercase pr-10"
+            >
+              SPECIALITY: AGENTIC AI ARCHITECTURE &bull; AUTONOMOUS WORKFLOWS &bull; VOICE &amp; RAG AGENTS &bull; SCALABLE WEB PLATFORMS
+            </span>
+          </div>
         </div>
         
         {/* Right: Animated waveform */}
