@@ -210,7 +210,7 @@ function ProjectDetails({
       {/* PROBLEM & SOLUTION: Clean, Crisp, Highly Legible */}
       <div className="space-y-2.5 font-sans pt-1">
         <p className="text-[13.5px] sm:text-sm text-foreground/90 leading-relaxed font-sans">
-          <span className="font-space font-bold uppercase tracking-wider text-[#E09A8D] text-xs mr-2 select-none inline-block">
+          <span className="font-space font-bold uppercase tracking-wider text-[#E09A8D] text-xs mr-2 inline-block">
             PROBLEM:
           </span>
           <span className="text-foreground/85 font-normal">
@@ -219,7 +219,7 @@ function ProjectDetails({
         </p>
 
         <p className="text-[13.5px] sm:text-sm text-foreground leading-relaxed font-sans">
-          <span className="font-space font-bold uppercase tracking-wider text-[#7FAEA6] text-xs mr-2 select-none inline-block">
+          <span className="font-space font-bold uppercase tracking-wider text-[#7FAEA6] text-xs mr-2 inline-block">
             SOLUTION:
           </span>
           <span className="text-foreground font-medium">

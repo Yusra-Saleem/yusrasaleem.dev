@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 export default function BrandReveal() {
   return (
     <section
-      className="w-full relative bg-[#EAF1ED] text-[#0B1F1D] overflow-hidden select-none border-y border-[#7FAEA6]/30"
+      className="w-full relative bg-[#EAF1ED] text-[#0B1F1D] overflow-hidden border-y border-[#7FAEA6]/30"
     >
       {/* Editorial Subtitle */}
       <div className="w-full text-center py-4 sm:py-5 border-b border-[#0B1F1D]/10 relative z-20 bg-[#EAF1ED]">
@@ -38,7 +38,7 @@ export default function BrandReveal() {
 
         {/* PRIMARY HEADLINE: LIGHTWEIGHT OPPOSING GLIDE */}
         <div className="relative z-20 flex flex-col items-center justify-center text-center px-4 max-w-6xl mx-auto w-full">
-          <div className="space-y-0 sm:space-y-1 select-none w-full">
+          <div className="space-y-0 sm:space-y-1 w-full">
             <motion.h2
               initial={{ opacity: 0, x: -75 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -66,7 +66,7 @@ export default function BrandReveal() {
           </div>
 
           {/* Clean Flat Editorial Sub-Line */}
-          <div className="mt-5 sm:mt-7 flex items-center justify-center select-none">
+          <div className="mt-5 sm:mt-7 flex items-center justify-center">
             <p className="text-[10px] sm:text-xs md:text-sm font-mono font-bold tracking-[0.25em] text-[#164E43] uppercase not-italic">
               FAST EXECUTION • CLEAN ARCHITECTURE • REAL RESULTS
             </p>

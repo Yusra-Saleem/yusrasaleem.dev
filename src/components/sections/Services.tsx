@@ -47,7 +47,7 @@ export default function Services() {
   const current = PROBLEM_SOLUTIONS[activeIdx];
 
   return (
-    <section className="w-full relative bg-[#EAF1ED] text-[#0B1F1D] py-10 sm:py-12 md:py-14 border-y border-[#7FAEA6]/25 overflow-hidden select-none">
+    <section className="w-full relative bg-[#EAF1ED] text-[#0B1F1D] py-10 sm:py-12 md:py-14 border-y border-[#7FAEA6]/25 overflow-hidden">
 
       <div className="w-full max-w-6xl mx-auto px-6 md:px-12 relative z-10">
 

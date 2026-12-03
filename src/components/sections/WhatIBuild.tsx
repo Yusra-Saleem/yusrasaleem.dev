@@ -161,7 +161,7 @@ export default function WhatIBuild() {
                 {TECH_ROW_1.map((tech, idx) => (
                   <span
                     key={`r1-${idx}`}
-                    className="inline-flex items-center px-3 py-1.5 rounded-[4px] bg-[#071917]/90 hover:bg-[#0E2825] border border-white/[0.08] hover:border-[#7FAEA6]/40 text-[11px] sm:text-[11.5px] font-sans font-medium text-foreground/85 hover:text-white transition-colors duration-150 shrink-0 cursor-default select-none tracking-normal"
+                    className="inline-flex items-center px-3 py-1.5 rounded-[4px] bg-[#071917]/90 hover:bg-[#0E2825] border border-white/[0.08] hover:border-[#7FAEA6]/40 text-[11px] sm:text-[11.5px] font-sans font-medium text-foreground/85 hover:text-white transition-colors duration-150 shrink-0 cursor-default tracking-normal"
                   >
                     {tech}
                   </span>
@@ -175,7 +175,7 @@ export default function WhatIBuild() {
                 {TECH_ROW_2.map((tech, idx) => (
                   <span
                     key={`r2-${idx}`}
-                    className="inline-flex items-center px-3 py-1.5 rounded-[4px] bg-[#071917]/90 hover:bg-[#0E2825] border border-white/[0.08] hover:border-[#7FAEA6]/40 text-[11px] sm:text-[11.5px] font-sans font-medium text-foreground/85 hover:text-white transition-colors duration-150 shrink-0 cursor-default select-none tracking-normal"
+                    className="inline-flex items-center px-3 py-1.5 rounded-[4px] bg-[#071917]/90 hover:bg-[#0E2825] border border-white/[0.08] hover:border-[#7FAEA6]/40 text-[11px] sm:text-[11.5px] font-sans font-medium text-foreground/85 hover:text-white transition-colors duration-150 shrink-0 cursor-default tracking-normal"
                   >
                     {tech}
                   </span>
@@ -189,7 +189,7 @@ export default function WhatIBuild() {
                 {TECH_ROW_3.map((tech, idx) => (
                   <span
                     key={`r3-${idx}`}
-                    className="inline-flex items-center px-3 py-1.5 rounded-[4px] bg-[#071917]/90 hover:bg-[#0E2825] border border-white/[0.08] hover:border-[#7FAEA6]/40 text-[11px] sm:text-[11.5px] font-sans font-medium text-foreground/85 hover:text-white transition-colors duration-150 shrink-0 cursor-default select-none tracking-normal"
+                    className="inline-flex items-center px-3 py-1.5 rounded-[4px] bg-[#071917]/90 hover:bg-[#0E2825] border border-white/[0.08] hover:border-[#7FAEA6]/40 text-[11px] sm:text-[11.5px] font-sans font-medium text-foreground/85 hover:text-white transition-colors duration-150 shrink-0 cursor-default tracking-normal"
                   >
                     {tech}
                   </span>

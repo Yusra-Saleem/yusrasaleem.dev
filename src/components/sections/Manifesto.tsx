@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 export default function Manifesto() {
   return (
-    <section className="w-full relative min-h-[660px] sm:min-h-[720px] md:min-h-[780px] lg:min-h-[820px] bg-[#EAF1ED] text-[#0B1F1D] overflow-hidden select-none border-y border-[#7FAEA6]/25">
+    <section className="w-full relative min-h-[660px] sm:min-h-[720px] md:min-h-[780px] lg:min-h-[820px] bg-[#EAF1ED] text-[#0B1F1D] overflow-hidden border-y border-[#7FAEA6]/25">
 
       {/* ══════════════════════════════════════════════════════════════════════ */}
       {/* LEFT SIDE: HEADLINE (ALIGNED TO TOP)                                  */}
@@ -72,7 +72,7 @@ export default function Manifesto() {
             <div className="absolute -right-10 sm:-right-16 md:-right-20 top-[18%] w-44 h-44 sm:w-56 sm:h-56 md:w-64 md:h-64 rounded-full border-[1.5px] border-dashed border-[#7FAEA6]/25 pointer-events-none" />
 
             {/* Pure Bold Heading */}
-            <div className="relative z-10 space-y-3 select-none pt-1">
+            <div className="relative z-10 space-y-3 pt-1">
 
               {/* Category Tag */}
               <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#7FAEA6] font-bold block">

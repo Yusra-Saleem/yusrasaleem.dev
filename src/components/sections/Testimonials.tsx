@@ -113,7 +113,7 @@ export default function Testimonials() {
   }, [isPaused, handleNext]);
 
   return (
-    <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 md:px-8 select-none font-sans">
+    <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 md:px-8 font-sans">
 
       {/* ── SPLIT LAYOUT ── */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
