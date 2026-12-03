@@ -89,9 +89,9 @@ const Hero = () => {
 
         {/* CENTRE: portrait — solid immediate appearance */}
         <div
-          className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[460px] h-[560px] pointer-events-none flex items-center justify-center overflow-visible"
+          className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[460px] h-[560px] pointer-events-none select-none flex items-center justify-center overflow-visible"
         >
-          <div className="w-[440px] h-[540px] flex items-center justify-center z-10 relative">
+          <div className="w-[440px] h-[540px] flex items-center justify-center z-10 relative pointer-events-none select-none">
             <Image
               src="/yusra_profile1.webp"
               alt="Yusra Saleem | Agentic AI Developer &amp; Systems Architect"
@@ -99,7 +99,8 @@ const Hero = () => {
               height={540}
               priority
               quality={85}
-              className="w-full h-full object-contain brightness-[0.94] contrast-[1.02]"
+              draggable={false}
+              className="w-full h-full object-contain brightness-[0.94] contrast-[1.02] select-none pointer-events-none"
             />
           </div>
         </div>
@@ -140,8 +141,8 @@ const Hero = () => {
 
       {/* Mobile & Tablet stack — instant clean rendering */}
       <div className="lg:hidden flex flex-col items-center gap-6 w-full pt-2 pb-6 z-10">
-        <div className="w-[270px] relative bg-transparent overflow-hidden" style={{ height: "20rem" }}>
-          <div className="absolute inset-0 rounded-full opacity-25" 
+        <div className="w-[270px] relative bg-transparent overflow-hidden pointer-events-none select-none" style={{ height: "20rem" }}>
+          <div className="absolute inset-0 rounded-full opacity-25 pointer-events-none" 
                style={{ background: `radial-gradient(circle at center, ${C.accent}44 0%, transparent 70%)` }} />
           <Image
             src="/yusra_profile1.webp"
@@ -150,7 +151,8 @@ const Hero = () => {
             height={320}
             priority
             quality={85}
-            className="w-full h-full object-contain brightness-[0.94] contrast-[1.02]"
+            draggable={false}
+            className="w-full h-full object-contain brightness-[0.94] contrast-[1.02] select-none pointer-events-none"
           />
         </div>
         <div className="w-full max-w-md text-center px-4 space-y-4 overflow-hidden">

@@ -190,7 +190,7 @@ export default function TopNavbar() {
             onClick={(e) => handleNavClick(e as React.MouseEvent<HTMLAnchorElement>, "contact")}
             label="Work Together"
             hoverLabel="Work Together ↗"
-            variant="primary"
+            variant="secondary"
             className="px-4 py-2 min-w-[140px]"
           />
         </nav>
